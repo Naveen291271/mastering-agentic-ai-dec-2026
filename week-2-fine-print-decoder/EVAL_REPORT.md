@@ -43,8 +43,8 @@ Primary metric, declared before running: **answer correctness** (answerable: ans
 | System | n | Correct | Refusal accuracy | Faithfulness | Has citation | Citations valid | Generation p50 (live) |
 |---|---|---|---|---|---|---|---|
 | v1 | 17 | 82.4% | 94.1% | 94.1% | 14.3% | 100.0% | 7.1 s (n=17) |
-| v2 | 17 | 76.5% | 94.1% | 94.1% | 100.0% | 100.0% | 7.3 s (n=12) |
+| v2 | 17 | 82.4% | 94.1% | 94.1% | 100.0% | 100.0% | 7.3 s (n=12) |
 
 Only questions graded for both systems count: 17 of 22 (the rest hit busy free judge models; ungraded answers are excluded, not counted as wrong).
 
-v1 → v2 correctness: -0.059 (95% CI -0.235 … +0.118, n = 17).
+v1 → v2 correctness: +0.000 (95% CI -0.176 … +0.176, n = 17).

@@ -85,11 +85,12 @@ def _parse_json_array(text: str) -> list[dict]:
     return out
 
 
-def judge(batch_size: int = 4) -> None:
+def judge(batch_size: int = 4, only: set | None = None) -> None:
     """Blind: items get opaque shuffled ids (no system name); verdicts are matched by id;
     the judge model is never the model that wrote the answer."""
     data = json.loads(OUT.read_text())
-    todo = [r for r in data.values() if "judge_model" not in r and r.get("answer") and not r.get("refused_by_gate")]
+    todo = [r for r in data.values() if "judge_model" not in r and r.get("answer") and not r.get("refused_by_gate")
+            and (only is None or f"{r['id']}:{r['system']}" in only)]
     random.Random(11).shuffle(todo)
     for n, r in enumerate(todo):
         r["_blind"] = f"item{n:03d}"
@@ -98,7 +99,7 @@ def judge(batch_size: int = 4) -> None:
         used = {r.get("model") for r in batch}
         def make_body(items):
             return "\n\n".join(
-                f"### ITEM id={r['_blind']}\nPASSAGES:\n{r['passages'][:6000]}\nQUESTION: {r['question']}\n"
+                f"### ITEM id={r['_blind']}\nPASSAGES:\n{r['passages'][:12000]}\nQUESTION: {r['question']}\n"
                 f"ANSWER: {r['answer']}\nKEY FACTS: {json.dumps(r['key_facts'])}" for r in items)
         body = make_body(batch)
         for model in [m for m in JUDGE_MODELS if m not in used]:

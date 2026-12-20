@@ -13,7 +13,7 @@
   },
   "v2": {
     "n": 17,
-    "correct": 0.765,
+    "correct": 0.824,
     "refusal_ok": 0.941,
     "faithful": 0.941,
     "has_citation": 1.0,

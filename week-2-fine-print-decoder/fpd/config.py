@@ -111,7 +111,8 @@ LLM_MODEL = "nvidia/nemotron-3-ultra-550b-a55b:free"  # pinned (most available f
 # answered is logged with every answer and eval row.
 LLM_FALLBACKS = ["nvidia/nemotron-3.5-super-vl:free", "google/gemma-4-26b-a4b-it:free", "google/gemma-4-31b-it:free", "z-ai/glm-5.3:free"]
 LLM_TEMPERATURE = 0.0
-LLM_MAX_TOKENS = 600
+LLM_MAX_TOKENS = 1500          # room for free 'thinking' models, which spend tokens reasoning first
+LLM_REASONING = {"effort": "low", "exclude": True}   # think briefly; don't return the reasoning text
 
 NOT_FOUND = "I couldn't find this in the documents."
 # Refusal gate: if the best reranked passage scores below this, refuse without calling the LLM.

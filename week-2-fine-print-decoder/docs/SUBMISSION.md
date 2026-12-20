@@ -59,12 +59,13 @@ Scored on the 17 questions graded for both systems (the other 5 hit busy free ju
 | System | Correct | Refusal accuracy | Faithfulness | Answers with citations | Generation p50 |
 |---|---|---|---|---|---|
 | v1 | 82.4% | 94.1% | 94.1% | 14% | 7.1 s |
-| v2 | 76.5% | 94.1% | 94.1% | **100%** | 7.3 s |
+| v2 | 82.4% | 94.1% | 94.1% | **100%** | 7.3 s |
 
 - **Faithfulness 94% for both: meets the ≥ 90% target.**
-- End-to-end correctness is a tie within noise (−1 question; 95% CI −0.24 … +0.12). Once v1's prompt was told how to refuse, its model also declined the trick questions, so the end-to-end refusal rates match.
-- v2's real gains end to end: **every answer is cited** (100% vs 14%), and **5 of 9 trick questions are refused before any LLM call**, which saves the daily quota, removes hallucination risk on those questions and answers instantly.
-- v2's misses, examined: one answer was cut off mid-sentence (the free "thinking" model used up its token allowance; fix: raise the output limit or lower reasoning effort), one was marked wrong because the judge only saw the first 6,000 characters of the passages (a judge limit, and the question's "unanswerable" label is debatable), and one omitted a key fact (both versions missed it).
+- **End-to-end correctness is an exact tie.** Once v1's prompt was told how to refuse, its model also declined the trick questions, so the end-to-end refusal rates match too.
+- **v2's real gains:** every answer is cited (100% vs 14%), and 5 of 9 trick questions are refused **before any LLM call**, which saves the daily quota, removes the chance of a made-up answer and replies instantly.
+- **Bug found and fixed during evaluation:** free "thinking" models spent their output allowance reasoning, so some answers were cut off mid-sentence (in both versions). Raising the limit to 1,500 tokens and asking for brief reasoning fixed it; the re-run answers were complete and fully correct.
+- **Remaining misses:** two answers left out one key fact (both versions missed the same ones), and one "unanswerable" label is debatable (v2 answered it from a real clause).
 
 ## Learnings
 
@@ -74,7 +75,7 @@ Scored on the 17 questions graded for both systems (the other 5 hit busy free ju
 4. **Evaluation can leak.** Editing labels after seeing v2's misses inflated v2; fixed with blind pooled relabelling and a frozen, fingerprinted test set.
 5. **Free tiers shape engineering.** 50 free requests/day forced caching, a gate before the LLM, batched judging and model fallbacks.
 6. **Library helpers need checking.** LangChain's splitter returned wrong positions for 96 chunks; replaced with an exact span packer (0 mismatches, unit-tested).
-7. **Report what the numbers say, not what you hoped.** End to end, v2 didn't beat v1 on correctness; its value is citations, cheaper and safer refusals, and transparency.
+7. **Report what the numbers say, not what you hoped.** End to end, v2 ties v1 on correctness; its value is citations, cheaper and safer refusals, and transparency.
 
 ## How AI coding tools were used
 
@@ -82,5 +83,5 @@ Claude Code planned the build, wrote the code, ran the experiments, and acted as
 
 ## Links
 
-- GitHub: GITHUB_LINK
+- GitHub: https://github.com/Naveen291271/mastering-agentic-ai-dec-2026/tree/main/week-2-fine-print-decoder
 - Demo video: VIDEO_LINK

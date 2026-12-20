@@ -39,6 +39,7 @@ def format_passages(hits: list[dict]) -> str:
 def _llm(model: str) -> ChatOpenAI:
     return ChatOpenAI(model=model, api_key=C.OPENROUTER_API_KEY, base_url=C.OPENROUTER_BASE_URL,
                       temperature=C.LLM_TEMPERATURE, max_tokens=C.LLM_MAX_TOKENS, timeout=45, max_retries=0,
+                      extra_body={"reasoning": C.LLM_REASONING},
                       default_headers={"X-Title": "Fine Print Decoder"})
 
 
@@ -60,7 +61,7 @@ def generate(question: str, hits: list[dict], prompt: str = PROMPT_V2, use_cache
     latency_ms covers the whole call (failed attempts and waits included)."""
     t_start = time.perf_counter()
     messages = [SystemMessage(prompt), HumanMessage(f"Passages:\n\n{format_passages(hits)}\n\nQuestion: {question}")]
-    key_src = json.dumps([m.content for m in messages])
+    key_src = json.dumps([m.content for m in messages]) + f"|max{C.LLM_MAX_TOKENS}"   # old, cut-off answers aren't reused
     models = [C.LLM_MODEL, *C.LLM_FALLBACKS]
     paths = {m: C.CACHE_DIR / "llm" / f"{hashlib.sha1((m + key_src).encode()).hexdigest()[:24]}.json" for m in models}
     if use_cache:                                  # any model's cached answer counts (no live call)
@@ -81,8 +82,11 @@ def generate(question: str, hits: list[dict], prompt: str = PROMPT_V2, use_cache
                 if not answer:
                     raise RuntimeError("empty answer")
                 out = {"answer": answer, "model": model, "latency_ms": int((time.perf_counter() - t_start) * 1000)}
-                path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(json.dumps(out))
+                if (msg.response_metadata or {}).get("finish_reason") == "length":
+                    out["truncated"] = True                     # hit the output limit: show it, but don't cache it
+                else:
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_text(json.dumps(out))
                 return {**out, "cached": False}
             except Exception as e:  # rate limit / provider error
                 last_err = e
