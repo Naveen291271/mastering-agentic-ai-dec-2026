@@ -1,0 +1,1453 @@
+[
+  {
+    "id": "q01",
+    "question": "how old do you have to be to use instagram?",
+    "type": "single",
+    "apps": [
+      "Instagram"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "instagram__terms_of_service.md",
+        "quote": "You must be at least 13 years old or the minimum legal age in your country to use Instagram."
+      }
+    ],
+    "key_facts": [
+      "at least 13 years old",
+      "or the minimum legal age in your country"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "q02",
+    "question": "can whatsapp read my messages?",
+    "type": "single",
+    "apps": [
+      "WhatsApp"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "whatsapp__privacy_policy.md",
+        "quote": "End-to-end encryption means that your messages are encrypted to protect against us and third parties from reading them."
+      }
+    ],
+    "key_facts": [
+      "messages are end-to-end encrypted",
+      "WhatsApp and third parties cannot read them"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q03",
+    "question": "I'm 14 and live in Germany, am I allowed on WhatsApp?",
+    "type": "single",
+    "apps": [
+      "WhatsApp"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "whatsapp__terms_of_service.md",
+        "quote": "If you live in a country or territory in the European Region, you must be at least 16 years old to use our Services"
+      }
+    ],
+    "key_facts": [
+      "minimum age is 16 in the European Region",
+      "a 14-year-old in Germany is too young (without parental approval where allowed)"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "q04",
+    "question": "if i stop using telegram for a long time does my account get deleted?",
+    "type": "single",
+    "apps": [
+      "Telegram"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "telegram__privacy_policy.md",
+        "quote": "By default, if you stop using Telegram and do not come online for at least 18 months, your account will be deleted along with all messages, media, contacts and every other piece of data you store in the Telegram cloud.",
+        "alt_locations": [
+          {
+            "file": "telegram__terms_of_service.md",
+            "quote": "Note that inactive Telegram accounts self-destruct automatically after a period of time — 18 months being the default setting."
+          },
+          {
+            "file": "telegram__terms_of_service.md",
+            "quote": "If you stop using Telegram and don't come online for at least 18 months, your account will be deleted along with all messages, media, contacts and every other piece of data"
+          },
+          {
+            "file": "telegram__terms_of_service.md",
+            "quote": "Note that inactive Telegram accounts self-destruct automatically after a period of time — 18 months being the default setting."
+          },
+          {
+            "file": "telegram__terms_of_service.md",
+            "quote": "You can change the exact period after which your inactive account will self-destruct in Settings."
+          },
+          {
+            "file": "telegram__terms_of_service.md",
+            "quote": "If you stop using Telegram and don't come online for at least 18 months, your account will be deleted along with all messages, media, contacts and every other piece of data you store in the Telegram cloud."
+          }
+        ]
+      }
+    ],
+    "key_facts": [
+      "deleted after 18 months of inactivity by default",
+      "all messages, media and contacts are deleted",
+      "period can be changed in Settings"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q05",
+    "question": "can I share my netflix password with my friend who lives across town?",
+    "type": "single",
+    "apps": [
+      "Netflix"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "netflix__terms_of_service.md",
+        "quote": "may not be shared with anyone outside of your household, unless, in countries where this feature is available, you purchased an Extra Member account.",
+        "alt_quotes": [
+          "the Account Owner may purchase an Extra Member account, authorising a person outside of the Account Owner’s household (the “Extra Member”) to access the Netflix service"
+        ]
+      }
+    ],
+    "key_facts": [
+      "cannot share outside your household",
+      "unless you buy an Extra Member account where available"
+    ],
+    "split": "dev",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q06",
+    "question": "if I cancel netflix halfway through the month do I get money back?",
+    "type": "single",
+    "apps": [
+      "Netflix"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "netflix__terms_of_service.md",
+        "quote": "The cancellation will take effect at the end of the billing period."
+      }
+    ],
+    "key_facts": [
+      "cancellation takes effect at end of billing period",
+      "no refunds for partial periods"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q07",
+    "question": "can a 15 year old sign up for spotify?",
+    "type": "single",
+    "apps": [
+      "Spotify"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "spotify__terms_of_service.md",
+        "quote": "OR, IF YOU ARE NOT, THAT YOU ARE 13 YEARS OR OLDER AND HAVE OBTAINED PARENTAL OR GUARDIAN CONSENT TO ENTER INTO THESE TERMS.",
+        "alt_locations": [
+          {
+            "file": "spotify__privacy_policy.md",
+            "quote": "If you are above the Age Limit but under the age of majority in your country (a “Minor”), you may use the Spotify Service only with the consent of your parent or legal guardian."
+          },
+          {
+            "file": "spotify__privacy_policy.md",
+            "quote": "If you are above the Age Limit but under the age of majority in your country (a “Minor”), you may use the Spotify Service only with the consent of your parent or legal guardian."
+          }
+        ]
+      }
+    ],
+    "key_facts": [
+      "under 18 needs parental or guardian consent",
+      "must be at least 13"
+    ],
+    "split": "dev",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q08",
+    "question": "does amazon sell my personal info?",
+    "type": "single",
+    "apps": [
+      "Amazon"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "amazon__privacy_policy.md",
+        "quote": "we are not in the business of selling our customers' personal information to others."
+      }
+    ],
+    "key_facts": [
+      "Amazon says it does not sell customers' personal information",
+      "shares only as described in the notice"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q09",
+    "question": "will amazon ever refund me without making me send the item back?",
+    "type": "single",
+    "apps": [
+      "Amazon"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "amazon__terms_of_service.md",
+        "quote": "At our discretion, a refund may be issued without requiring a return."
+      }
+    ],
+    "key_facts": [
+      "yes, at Amazon's discretion",
+      "refund can be issued without a return"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "q10",
+    "question": "when I delete something from my google/youtube account is it gone right away?",
+    "type": "single",
+    "apps": [
+      "YouTube"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "youtube__privacy_policy.md",
+        "quote": "Because of this, there may be delays between when you delete something and when copies are deleted from our active and backup systems.",
+        "alt_locations": [
+          {
+            "file": "youtube__terms_of_service.md",
+            "quote": "YouTube may retain, but not display, distribute, or perform, server copies of your videos that have been removed or deleted."
+          }
+        ]
+      }
+    ],
+    "key_facts": [
+      "not instantly; there may be delays",
+      "copies remain in active and backup systems for a time"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q11",
+    "question": "does tiktok track my exact location?",
+    "type": "single",
+    "apps": [
+      "TikTok"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "tiktok__privacy_policy.md",
+        "quote": "where you enable location services for the TikTok app within your device settings, we collect approximate or precise location information from your device."
+      }
+    ],
+    "key_facts": [
+      "approximate location from SIM/IP automatically",
+      "precise location only if you enable location services"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "q12",
+    "question": "do snapchat chats really disappear?",
+    "type": "single",
+    "apps": [
+      "Snapchat"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "snapchat__privacy_policy.md",
+        "quote": "our systems are designed to delete Chats you send within 24 hours after your friend reads it (unless you’ve changed your default settings or decide to save it)",
+        "alt_quotes": [
+          "Snaps and Chats sent in Snapchat will be deleted by default from our servers within 24 hours after we detect they’ve been opened by all recipients or have expired, unless you’ve changed your default settings or decide to save something"
+        ]
+      }
+    ],
+    "key_facts": [
+      "chats deleted within 24 hours after being read by default",
+      "unless settings changed or chat is saved"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q13",
+    "question": "if I want to sue twitter where would that happen?",
+    "type": "single",
+    "apps": [
+      "X (Twitter)"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "x__terms_of_service.md",
+        "quote": "any disputes between you and us will be resolved by a court in Texas, based on Texas law",
+        "alt_quotes": [
+          "The laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and us"
+        ]
+      }
+    ],
+    "key_facts": [
+      "court in Texas under Texas law",
+      "exception for EU/EFTA/UK users"
+    ],
+    "split": "dev",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q14",
+    "question": "is linkedin using my data to train AI?",
+    "type": "single",
+    "apps": [
+      "LinkedIn"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "linkedin__privacy_policy.md",
+        "quote": "We may use your personal data to improve, develop, and provide products and Services, develop and train artificial intelligence (AI) models"
+      }
+    ],
+    "key_facts": [
+      "yes, personal data may be used to develop and train AI models"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q15",
+    "question": "can someone record our zoom call without me knowing?",
+    "type": "single",
+    "apps": [
+      "Zoom"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "zoom__terms_of_service.md",
+        "quote": "You will receive a notification (visual or otherwise) when recording is enabled. If you do not consent to being recorded, you can choose to leave the recorded session."
+      }
+    ],
+    "key_facts": [
+      "you get a notification when recording is enabled",
+      "you can leave if you don't consent"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "q16",
+    "question": "does reddit use my posts to train AI?",
+    "type": "single",
+    "apps": [
+      "Reddit"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "reddit__terms_of_service.md",
+        "quote": "You retain rights to Your Content and grant Reddit a license to use and share it, including for AI training and other uses as described in our Public Content Policy",
+        "alt_quotes": [
+          "For example, this license includes the right to use Your Content for AI training, other AI uses, and machine learning models"
+        ]
+      }
+    ],
+    "key_facts": [
+      "you keep rights to your content",
+      "Reddit's license includes AI training"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q17",
+    "question": "what's the minimum age for discord?",
+    "type": "single",
+    "apps": [
+      "Discord"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "discord__terms_of_service.md",
+        "quote": "By accessing our services, you confirm that you’re at least 13 years old and meet the minimum age required by the laws in your country."
+      }
+    ],
+    "key_facts": [
+      "at least 13",
+      "plus any higher minimum age in your country"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "q18",
+    "question": "if pinterest bans me do they still keep my pins?",
+    "type": "single",
+    "apps": [
+      "Pinterest"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "pinterest__terms_of_service.md",
+        "quote": "Following termination or deactivation of your account, or User Content removal from Pinterest, we may keep your User Content for a reasonable period of time for backup, archival, or audit purposes."
+      }
+    ],
+    "key_facts": [
+      "Pinterest may keep content for a reasonable period",
+      "for backup, archival or audit purposes"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q19",
+    "question": "does pinterest know where I am even if I turn off location?",
+    "type": "single",
+    "apps": [
+      "Pinterest"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "pinterest__privacy_policy.md",
+        "quote": "We use your IP address to infer your approximate location, even if you don't choose to share your precise location"
+      }
+    ],
+    "key_facts": [
+      "yes, approximate location inferred from IP address",
+      "even without sharing precise location"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "q20",
+    "question": "how long does telegram hang on to my IP address and device info?",
+    "type": "single",
+    "apps": [
+      "Telegram"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "telegram__privacy_policy.md",
+        "quote": "If collected, this metadata can be kept for 12 months maximum.",
+        "alt_quotes": [
+          "use end-to-end encryption. This means that all data is encrypted with a key that only you and the recipient know."
+        ]
+      }
+    ],
+    "key_facts": [
+      "metadata like IP address kept up to 12 months",
+      "collected for security and anti-spam"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q21",
+    "question": "if I ask spotify to delete my data will they always do it?",
+    "type": "single",
+    "apps": [
+      "Spotify"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "spotify__privacy_policy.md",
+        "quote": "Please note there are situations where Spotify is unable to delete your data, for example when:",
+        "alt_quotes": [
+          "we keep the information for as long as the user chooses unless one of the limited purposes described below applies.",
+          "As such, we will be unable to verify and honor your requests.",
+          "After your account is deleted, we keep some data for a longer time period but for very limited purposes. For example, we may be subject to legal or contractual obligations that require this."
+        ]
+      }
+    ],
+    "key_facts": [
+      "not always",
+      "exceptions like legal obligations, fraud prevention or legal claims"
+    ],
+    "split": "dev",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q22",
+    "question": "if I delete my discord account is everything gone?",
+    "type": "single",
+    "apps": [
+      "Discord"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "discord__privacy_policy.md",
+        "quote": "Deleting your account permanently deletes identifying information and anonymizes other data as described in our data retention policy."
+      }
+    ],
+    "key_facts": [
+      "identifying information permanently deleted",
+      "other data is anonymized"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "q23",
+    "question": "how long does instagram keep my information?",
+    "type": "single",
+    "apps": [
+      "Instagram"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "instagram__privacy_policy.md",
+        "quote": "We keep information as long as we need it to provide our Products, comply with legal obligations or protect our or other’s interests.",
+        "alt_quotes": [
+          "How long we need to retain the information to comply with certain legal obligations."
+        ],
+        "alt_locations": [
+          {
+            "file": "instagram__terms_of_service.md",
+            "quote": "the content will be retained for no longer than is necessary for the purposes for which it has been retained (the exact duration will vary on a case-by-case basis)"
+          },
+          {
+            "file": "instagram__terms_of_service.md",
+            "quote": "the content will be retained for no longer than is necessary for the purposes for which it has been retained (the exact duration will vary on a case-by-case basis)"
+          },
+          {
+            "file": "instagram__terms_of_service.md",
+            "quote": "the content will be retained for no longer than is necessary for the purposes for which it has been retained (the exact duration will vary on a case-by-case basis)"
+          }
+        ]
+      }
+    ],
+    "key_facts": [
+      "as long as needed to provide products or meet legal obligations",
+      "decided case-by-case"
+    ],
+    "split": "dev",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q24",
+    "question": "can zoom employees watch my meetings?",
+    "type": "single",
+    "apps": [
+      "Zoom"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "zoom__privacy_policy.md",
+        "quote": "Zoom employees do not access or use Customer Content including meeting, webinar, messaging, or email content",
+        "alt_quotes": [
+          "Zoom employees do not access or use Customer Content without the authorization of the hosting account owner, or as required for legal, safety, or security reasons."
+        ]
+      }
+    ],
+    "key_facts": [
+      "employees do not access meeting content",
+      "unless authorized by account owner or for legal/safety/security reasons"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q25",
+    "question": "can netflix and spotify both raise their prices on me?",
+    "type": "compare",
+    "apps": [
+      "Netflix",
+      "Spotify"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "netflix__terms_of_service.md",
+        "quote": "We may change our subscription plans and the price of our service from time to time in the event of changes to the cost elements that affect the price of our service.",
+        "alt_quotes": [
+          "We will notify you at least one month before any price changes or changes to your subscription plan will become effective."
+        ]
+      },
+      {
+        "file": "spotify__terms_of_service.md",
+        "quote": "and will communicate any price changes to you in advance. Price changes will take effect at the start of the next subscription period following the date of the price change"
+      }
+    ],
+    "key_facts": [
+      "both can change prices",
+      "Spotify notifies in advance and change applies next subscription period"
+    ],
+    "split": "dev",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q26",
+    "question": "do instagram and discord sell my data?",
+    "type": "compare",
+    "apps": [
+      "Instagram",
+      "Discord"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "instagram__privacy_policy.md",
+        "quote": "We don't sell any of your information to anyone, and we never will.",
+        "alt_locations": [
+          {
+            "file": "instagram__terms_of_service.md",
+            "quote": "We show you relevant and useful ads without telling advertisers who you are. We don’t sell your personal data."
+          }
+        ]
+      },
+      {
+        "file": "discord__privacy_policy.md",
+        "quote": "Our business is funded through subscriptions, paid products, and sponsored content, not based on selling your personal information to third parties.",
+        "alt_quotes": [
+          "We don’t make money from selling your personal information to third parties."
+        ]
+      }
+    ],
+    "key_facts": [
+      "Instagram says it doesn't sell your information",
+      "Discord says it doesn't sell personal information"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q27",
+    "question": "is the age limit the same for tiktok and snapchat?",
+    "type": "compare",
+    "apps": [
+      "TikTok",
+      "Snapchat"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "tiktok__terms_of_service.md",
+        "quote": "You can only use the Platform if you are 13 years or older.",
+        "alt_locations": [
+          {
+            "file": "tiktok__privacy_policy.md",
+            "quote": "You must be at least 13 years old to use the Platform."
+          },
+          {
+            "file": "tiktok__privacy_policy.md",
+            "quote": "You must be at least 13 years old to use the Platform. If you believe that there is a user who is below this minimum age"
+          }
+        ]
+      },
+      {
+        "file": "snapchat__terms_of_service.md",
+        "quote": "you must confirm that you are 13 years or older to create an account and use the Services.",
+        "alt_quotes": [
+          "Our Services are not directed at anyone under the age of 13 or the minimum age at which a person may use the Services in your state, province or country if it is older than 13.",
+          "Our Services are not directed at anyone under the age of 13 or the minimum age at which a person may use the Services in your state"
+        ],
+        "alt_locations": [
+          {
+            "file": "snapchat__privacy_policy.md",
+            "quote": "you must confirm that you are 13 years or older in order to create an account and use our Services"
+          },
+          {
+            "file": "snapchat__privacy_policy.md",
+            "quote": "you must confirm that you are 13 years or older in order to create an account and use our Services"
+          },
+          {
+            "file": "snapchat__privacy_policy.md",
+            "quote": "you must confirm that you are 13 years or older in order to create an account and use our Services"
+          }
+        ]
+      }
+    ],
+    "key_facts": [
+      "both require 13 or older"
+    ],
+    "split": "dev",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q28",
+    "question": "do I still own my videos on youtube vs my posts on X?",
+    "type": "compare",
+    "apps": [
+      "YouTube",
+      "X (Twitter)"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "youtube__terms_of_service.md",
+        "quote": "By providing Content to the Service, you grant to YouTube a worldwide, non-exclusive, royalty-free, sublicensable and transferable license to use that Content"
+      },
+      {
+        "file": "x__terms_of_service.md",
+        "quote": "You retain ownership and rights to any of your Content you post or share, and you provide us with a broad, royalty-free license to make your Content available to the rest of the world and to let others do the same.",
+        "alt_quotes": [
+          "You retain your rights to any Content, including anything referenced therein, you submit, input, create, generate, post, or display on or through the Services.",
+          "What’s yours is yours — you own your Content (and your incorporated audio, photos, and videos are considered part of the Content)."
+        ]
+      }
+    ],
+    "key_facts": [
+      "you keep ownership on both",
+      "both get a broad royalty-free license to your content"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q29",
+    "question": "does zoom or X use my stuff to train their AI?",
+    "type": "compare",
+    "apps": [
+      "Zoom",
+      "X (Twitter)"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "zoom__privacy_policy.md",
+        "quote": "Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom’s or its third-party artificial intelligence models.",
+        "alt_quotes": [
+          "Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content"
+        ],
+        "alt_locations": [
+          {
+            "file": "zoom__terms_of_service.md",
+            "quote": "Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content"
+          },
+          {
+            "file": "zoom__terms_of_service.md",
+            "quote": "it remains the case that Zoom does not use any customer audio, video, chat, screen sharing, attachments or other communications-like Customer Content"
+          },
+          {
+            "file": "zoom__terms_of_service.md",
+            "quote": "Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom or third-party artificial intelligence models"
+          },
+          {
+            "file": "zoom__terms_of_service.md",
+            "quote": "Zoom is not training on Zoom Workplace (including Meetings) data or data from Zoom for Government (ZfG), or Zoom for Defense (ZfD) platforms."
+          }
+        ]
+      },
+      {
+        "file": "x__privacy_policy.md",
+        "quote": "We may use the information we collect and publicly available information to help train our machine learning or artificial intelligence models for the purposes outlined in this policy.",
+        "alt_locations": [
+          {
+            "file": "x__terms_of_service.md",
+            "quote": "including, for example, for use with and training of our machine learning and artificial intelligence models, whether generative or another type"
+          },
+          {
+            "file": "x__terms_of_service.md",
+            "quote": "for use with and training of our machine learning and artificial intelligence models, whether generative or another type"
+          }
+        ]
+      }
+    ],
+    "key_facts": [
+      "Zoom does not use communications content for AI training",
+      "X may use collected info to train AI models"
+    ],
+    "split": "dev",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q30",
+    "question": "if I have a problem with amazon or spotify can I take them to court?",
+    "type": "compare",
+    "apps": [
+      "Amazon",
+      "Spotify"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "amazon__terms_of_service.md",
+        "quote": "WILL BE RESOLVED BY BINDING ARBITRATION RATHER THAN IN COURT.",
+        "alt_quotes": [
+          "YOU AND WE AGREE THAT ANY ARBITRATION PROCEEDING WILL BE CONDUCTED ONLY ON AN INDIVIDUAL BASIS AND NOT IN A CLASS OR REPRESENTATIVE ACTION."
+        ]
+      },
+      {
+        "file": "spotify__terms_of_service.md",
+        "quote": "REQUIRES THE USE OF ARBITRATION ON AN INDIVIDUAL BASIS TO RESOLVE DISPUTES, RATHER THAN JURY TRIALS OR ANY OTHER COURT PROCEEDINGS, OR CLASS ACTIONS OF ANY KIND.",
+        "alt_quotes": [
+          "THERE IS NO JUDGE OR JURY IN ARBITRATION, AND COURT REVIEW OF AN ARBITRATION AWARD IS LIMITED.",
+          "YOU AND SPOTIFY AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER IN ARBITRATION OR LITIGATION ONLY IN YOUR OR ITS INDIVIDUAL CAPACITY AND NOT AS A PLAINTIFF OR CLASS MEMBER",
+          "each party may bring a Dispute against the other party only in an individual capacity and not participate as a plaintiff, claimant, or class member in any class",
+          "will be determined by binding individual (not class) arbitration. The arbitrator has the authority to rule on all issues",
+          "Neither party may participate as a plaintiff, claimant, or class member in any class, collective, consolidated, private attorney general, or representative proceeding",
+          "whether the claims arise after the termination of these Terms) will be determined by binding individual (not class) arbitration."
+        ]
+      }
+    ],
+    "key_facts": [
+      "both require binding arbitration instead of court",
+      "small claims exception for Amazon; no class actions"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q31",
+    "question": "what can I actually buy with Telegram Stars?",
+    "type": "exact_term",
+    "apps": [
+      "Telegram"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "telegram__terms_of_service.md",
+        "quote": "Telegram users can acquire Telegram Stars, which are used to purchase digital goods and services from bots and mini-apps inside the Telegram app.",
+        "alt_quotes": [
+          "In 2024, Telegram launched Telegram Stars to enable payments for digital goods and services across the Telegram ecosystem.",
+          "Telegram Stars can be used for paying for digital goods and services inside Telegram."
+        ]
+      }
+    ],
+    "key_facts": [
+      "digital goods and services",
+      "from bots and mini-apps in Telegram"
+    ],
+    "split": "dev",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q32",
+    "question": "what is a netflix Extra Member?",
+    "type": "exact_term",
+    "apps": [
+      "Netflix"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "netflix__terms_of_service.md",
+        "quote": "the Account Owner may purchase an Extra Member account, authorising a person outside of the Account Owner’s household (the “Extra Member”) to access the Netflix service",
+        "alt_quotes": [
+          "as an Extra Member if you do not live in the same household as the Account Owner.",
+          "may not be shared with anyone outside of your household, unless, in countries where this feature is available, you purchased an Extra Member account",
+          "may not be shared with anyone outside of your household, unless, in countries where this feature is available, you purchased an Extra Member account.",
+          "in countries where this feature is available, as an Extra Member if you do not live in the same household as the Account Owner."
+        ]
+      }
+    ],
+    "key_facts": [
+      "paid add-on bought by the account owner",
+      "lets someone outside the household use the account"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q33",
+    "question": "can I use LinkedIn Sales Navigator to find job candidates?",
+    "type": "exact_term",
+    "apps": [
+      "LinkedIn"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "linkedin__terms_of_service.md",
+        "quote": "Customer may not use the Sales Navigator Service for recruiting purposes."
+      }
+    ],
+    "key_facts": [
+      "no, not for recruiting",
+      "only for sales, prospecting or business development"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "q34",
+    "question": "if I post something to Spotlight, what can Snap do with it?",
+    "type": "exact_term",
+    "apps": [
+      "Snapchat"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "snapchat__terms_of_service.md",
+        "quote": "We call Public Story submissions and any other content you submit to public Services, like Public Profiles, Spotlight, Snap Map or Lens Studio, \"Public Content\".",
+        "alt_quotes": [
+          "you will not be entitled to any compensation if your content, videos, photos, sound recordings, musical compositions, name, image, likeness or voice are used by us",
+          "For all content you submit to the Services (including Public Content), you grant Snap and our affiliates a worldwide, royalty-free"
+        ],
+        "alt_locations": [
+          {
+            "file": "snapchat__privacy_policy.md",
+            "quote": "may be public content that is accessible to everyone (such as Public Story content, including My Story set to Everyone, Shared Stories and Community Stories, Spotlight or Snap Map submissions and Public Profile information)"
+          },
+          {
+            "file": "snapchat__privacy_policy.md",
+            "quote": "may be public content that is accessible to everyone (such as Public Story content, including My Story set to Everyone, Shared Stories and Community Stories, Spotlight or Snap Map submissions and Public Profile information)"
+          },
+          {
+            "file": "snapchat__privacy_policy.md",
+            "quote": "we also offer features that allow you to create and share Public Content to showcase your best Snaps to the world, such as Spotlight"
+          },
+          {
+            "file": "snapchat__privacy_policy.md",
+            "quote": "we also offer features that allow you to create and share Public Content to showcase your best Snaps to the world, such as Spotlight"
+          }
+        ]
+      }
+    ],
+    "key_facts": [
+      "Spotlight posts count as Public Content",
+      "Snap gets a worldwide, royalty-free, irrevocable licence"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q35",
+    "question": "what happens to my stuff if I leave reddit?",
+    "type": "ambiguous",
+    "apps": [
+      "Reddit"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "reddit__privacy_policy.md",
+        "quote": "the posts, comments, and messages you submitted prior to deleting your account will still be visible to others unless you first delete the specific content."
+      }
+    ],
+    "key_facts": [
+      "posts and comments stay visible unless deleted first",
+      "profile is hidden and disassociated from content"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "q36",
+    "question": "if I take my videos down are they really gone from youtube?",
+    "type": "ambiguous",
+    "apps": [
+      "YouTube"
+    ],
+    "doc_types": [
+      "Terms of Service"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "youtube__terms_of_service.md",
+        "quote": "YouTube may retain, but not display, distribute, or perform, server copies of your videos that have been removed or deleted.",
+        "alt_locations": [
+          {
+            "file": "youtube__privacy_policy.md",
+            "quote": "there may be delays between when you delete something and when copies are deleted from our active and backup systems"
+          }
+        ]
+      }
+    ],
+    "key_facts": [
+      "YouTube may keep server copies",
+      "license continues for a commercially reasonable period"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q37",
+    "question": "is my stuff on telegram private?",
+    "type": "ambiguous",
+    "apps": [
+      "Telegram"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "telegram__privacy_policy.md",
+        "quote": "There is no way for us or anybody else without direct access to your device to learn what content is being sent in those messages.",
+        "alt_quotes": [
+          "Before this data reaches our servers, it is encrypted with a key known only to you and the recipient."
+        ],
+        "alt_locations": [
+          {
+            "file": "telegram__terms_of_service.md",
+            "quote": "Telegram’s special secret chats use end-to-end encryption, leave no trace on our servers, support self-destructing messages and don’t allow forwarding."
+          }
+        ]
+      }
+    ],
+    "key_facts": [
+      "secret chats are end-to-end encrypted",
+      "secret chats not stored on Telegram servers"
+    ],
+    "split": "dev",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q38",
+    "question": "what's the deal with getting rid of my discord?",
+    "type": "ambiguous",
+    "apps": [
+      "Discord"
+    ],
+    "doc_types": [
+      "Privacy Policy"
+    ],
+    "answerable": true,
+    "evidence": [
+      {
+        "file": "discord__privacy_policy.md",
+        "quote": "Disabling your account stops the processing of new data, but you can reactivate your account at any time without interruption to you.",
+        "alt_locations": [
+          {
+            "file": "discord__terms_of_service.md",
+            "quote": "delete your Discord account through the Settings page in the Discord app (the gear icon next to your username) and discontinue use of the services."
+          },
+          {
+            "file": "discord__terms_of_service.md",
+            "quote": "To terminate this agreement, you may delete your Discord account through the Settings page in the Discord app (the gear icon next to your username)"
+          },
+          {
+            "file": "discord__terms_of_service.md",
+            "quote": "you may delete your Discord account through the Settings page in the Discord app (the gear icon next to your username) and discontinue use of the services"
+          }
+        ]
+      }
+    ],
+    "key_facts": [
+      "can disable (reversible) or delete (permanent)",
+      "delete via Account settings"
+    ],
+    "split": "test",
+    "adjudicated": "blind pooled adjudication (all systems' top-5, system unknown to annotators)"
+  },
+  {
+    "id": "q39",
+    "question": "how much does uber charge if I cancel a ride?",
+    "type": "unanswerable",
+    "apps": [
+      "Uber"
+    ],
+    "doc_types": [],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "dev"
+  },
+  {
+    "id": "q40",
+    "question": "does airbnb refund me if the host cancels?",
+    "type": "unanswerable",
+    "apps": [
+      "Airbnb"
+    ],
+    "doc_types": [],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "test"
+  },
+  {
+    "id": "q41",
+    "question": "does netflix have a student discount?",
+    "type": "unanswerable",
+    "apps": [
+      "Netflix"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "dev"
+  },
+  {
+    "id": "q42",
+    "question": "does pinterest give creators a share of ad revenue?",
+    "type": "unanswerable",
+    "apps": [
+      "Pinterest"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "test"
+  },
+  {
+    "id": "q43",
+    "question": "what is netflix's stock price right now?",
+    "type": "unanswerable",
+    "apps": [
+      "Netflix"
+    ],
+    "doc_types": [],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "dev"
+  },
+  {
+    "id": "q44",
+    "question": "who is the CEO of spotify?",
+    "type": "unanswerable",
+    "apps": [
+      "Spotify"
+    ],
+    "doc_types": [],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "test"
+  },
+  {
+    "id": "q45",
+    "question": "How much does Spotify Premium Family cost per month?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "Spotify"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "dev",
+    "verified_absent": "terms searched (case-insensitive, both docs): family, premium family, duo, student, price, per month, monthly, $, £/€/USD/EUR, \\d+.\\d\\d (only hits: generic price-change clause, kids experience in family subscription, $30 liability cap; no plan price)"
+  },
+  {
+    "id": "q46",
+    "question": "How much extra does Netflix charge to add an Extra Member to my plan?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "Netflix"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "dev",
+    "verified_absent": "terms searched (case-insensitive, both docs): extra member + fee/cost/charge, price, $, €/£/USD, \\d+.\\d\\d, how much, additional fee (docs say Extra Member fees are charged to Account Owner's payment method but never state an amount)"
+  },
+  {
+    "id": "q47",
+    "question": "What's the max number of people I can add to a WhatsApp group?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "WhatsApp"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "dev",
+    "verified_absent": "terms searched (case-insensitive, both docs): group, participants, members, maximum, up to, number of, large, community/communities, how many, 3-4 digit numbers (groups mentioned only re: names/pictures and removal on deletion; no size limit)"
+  },
+  {
+    "id": "q48",
+    "question": "How long is the free trial for Amazon Prime?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "Amazon"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "dev",
+    "verified_absent": "terms searched (case-insensitive, both docs): prime, trial, free trial, 30-day, membership fee, free shipping, annual/per year, $\\d (Prime only mentioned as a service name; 'trial' only as jury trial)"
+  },
+  {
+    "id": "q49",
+    "question": "How many subscribers do I need before I can join the YouTube Partner Program?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "YouTube"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "dev",
+    "verified_absent": "terms searched (case-insensitive, both docs): partner program, subscribers, watch hours/hours, monetiz, eligib, threshold, minimum, 1,000/4,000 (YPP mentioned only as Help Center pointer and royalty treatment; no eligibility thresholds)"
+  },
+  {
+    "id": "q50",
+    "question": "How much is a Snapchat+ subscription per month?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "Snapchat"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "dev",
+    "verified_absent": "terms searched (case-insensitive, both docs): snapchat+, snapchat plus, premium, subscription, price, $\\d, streak (only 'premium subscriptions' as usage data / visible status; no price)"
+  },
+  {
+    "id": "q51",
+    "question": "How much does X Premium cost per month?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "X (Twitter)"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "test",
+    "verified_absent": "terms searched (case-insensitive, both docs): premium, blue, verif, subscri, paid features/services, price, $\\d (ToS points to separate Purchaser Terms; only $ figures are liability cap and $15,000 per 1M posts liquidated damages)"
+  },
+  {
+    "id": "q52",
+    "question": "How many InMail credits do I get each month with LinkedIn Premium?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "LinkedIn"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "test",
+    "verified_absent": "terms searched (case-insensitive, both docs): inmail, premium, credit, inmail + per month/monthly/number/credit/allot, how many (InMail mentioned re: data and Recruiter InMail Policy; credits only re: Featured Job Credits; no monthly InMail allotment)"
+  },
+  {
+    "id": "q53",
+    "question": "What's the time limit on meetings with a free Zoom account?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "Zoom"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "test",
+    "verified_absent": "terms searched (case-insensitive, both docs): 40 minutes, minutes, free plan/account/basic, free, time limit, duration, meeting + length/duration/limit, participants (no free-tier meeting length stated)"
+  },
+  {
+    "id": "q54",
+    "question": "What's the max file size I can upload on Discord without Nitro?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "Discord"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "test",
+    "verified_absent": "terms searched (case-insensitive, both docs): nitro, upload, file size, files + size/limit, MB/GB, megabyte, attachment, boost, premium/subscription/paid, price (uploads mentioned generically; no size limits or Nitro)"
+  },
+  {
+    "id": "q55",
+    "question": "How much karma do I need to qualify for Reddit's Contributor Program?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "Reddit"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "test",
+    "verified_absent": "terms searched (case-insensitive, both docs): contributor, contributor program, karma, threshold, minimum, at least N, eligib, earn, cash out, gold, award, premium (Contributor Program mentioned only re: data collection/eligibility checks via compliance providers; no karma requirement)"
+  },
+  {
+    "id": "q56",
+    "question": "What's the max number of hashtags I can put on one Instagram post?",
+    "type": "unanswerable",
+    "subtype": "near_miss",
+    "apps": [
+      "Instagram"
+    ],
+    "doc_types": [
+      "Terms of Service",
+      "Privacy Policy"
+    ],
+    "answerable": false,
+    "evidence": [],
+    "key_facts": [],
+    "split": "test",
+    "verified_absent": "terms searched (case-insensitive, both docs): hashtag, hashtags + limit/maximum/up to/digit, 30, how many, caption, reel (hashtags only listed as data collected)"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "fpd-dense/A_fixed": "55bd48a4d9555464",
+  "fpd-dense/C1_struct": "e8fd143bff03a279",
+  "fpd-dense/C2_struct_path": "56695dc7da017b45",
+  "fpd-dense/D_semantic": "d166ac21c884aca5",
+  "fpd-sparse/A_fixed": "55bd48a4d9555464",
+  "fpd-sparse/C1_struct": "e8fd143bff03a279",
+  "fpd-sparse/C2_struct_path": "56695dc7da017b45"
+}

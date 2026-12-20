@@ -1,0 +1,25 @@
+{
+  "paired_questions": 17,
+  "total_questions": 22,
+  "v1": {
+    "n": 17,
+    "correct": 0.824,
+    "refusal_ok": 0.941,
+    "faithful": 0.941,
+    "has_citation": 0.143,
+    "citations_valid": 1.0,
+    "generation_p50_ms": 7064,
+    "generation_n_live": 17
+  },
+  "v2": {
+    "n": 17,
+    "correct": 0.765,
+    "refusal_ok": 0.941,
+    "faithful": 0.941,
+    "has_citation": 1.0,
+    "citations_valid": 1.0,
+    "generation_p50_ms": 7306,
+    "generation_n_live": 12
+  },
+  "golden_sha": "f76b0e1b49d6"
+}

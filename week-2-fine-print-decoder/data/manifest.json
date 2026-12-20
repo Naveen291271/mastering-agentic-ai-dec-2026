@@ -1,0 +1,302 @@
+[
+  {
+    "file": "instagram__terms_of_service.md",
+    "app": "Instagram",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Instagram/Terms%20of%20Service.md",
+    "version_date": "2026-12-14",
+    "chars": 24477,
+    "clean_chars": 22054,
+    "headings": 10
+  },
+  {
+    "file": "instagram__privacy_policy.md",
+    "app": "Instagram",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Instagram/Privacy%20Policy.md",
+    "version_date": "2026-12-07",
+    "chars": 67233,
+    "clean_chars": 49206,
+    "headings": 11
+  },
+  {
+    "file": "whatsapp__terms_of_service.md",
+    "app": "WhatsApp",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/WhatsApp/Terms%20of%20Service.md",
+    "version_date": "2025-09-23",
+    "chars": 25992,
+    "clean_chars": 23768,
+    "headings": 13
+  },
+  {
+    "file": "whatsapp__privacy_policy.md",
+    "app": "WhatsApp",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/WhatsApp/Privacy%20Policy.md",
+    "version_date": "2025-09-23",
+    "chars": 55475,
+    "clean_chars": 43921,
+    "headings": 32
+  },
+  {
+    "file": "telegram__terms_of_service.md",
+    "app": "Telegram",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Telegram/Terms%20of%20Service.md",
+    "version_date": "2026-11-21",
+    "chars": 152903,
+    "clean_chars": 113669,
+    "headings": 219
+  },
+  {
+    "file": "telegram__privacy_policy.md",
+    "app": "Telegram",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Telegram/Privacy%20Policy.md",
+    "version_date": "2026-12-11",
+    "chars": 40321,
+    "clean_chars": 34590,
+    "headings": 75
+  },
+  {
+    "file": "netflix__terms_of_service.md",
+    "app": "Netflix",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Netflix/Terms%20of%20Service.md",
+    "version_date": "2026-04-19",
+    "chars": 19116,
+    "clean_chars": 19026,
+    "headings": 5
+  },
+  {
+    "file": "netflix__privacy_policy.md",
+    "app": "Netflix",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Netflix/Privacy%20Policy.md",
+    "version_date": "2026-04-11",
+    "chars": 61416,
+    "clean_chars": 58366,
+    "headings": 37
+  },
+  {
+    "file": "spotify__terms_of_service.md",
+    "app": "Spotify",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Spotify/Terms%20of%20Service.md",
+    "version_date": "2026-09-15",
+    "chars": 59779,
+    "clean_chars": 55467,
+    "headings": 61
+  },
+  {
+    "file": "spotify__privacy_policy.md",
+    "app": "Spotify",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Spotify/Privacy%20Policy.md",
+    "version_date": "2026-07-01",
+    "chars": 46790,
+    "clean_chars": 44198,
+    "headings": 36
+  },
+  {
+    "file": "amazon__terms_of_service.md",
+    "app": "Amazon",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Amazon.com/Terms%20of%20Service.md",
+    "version_date": "2026-08-15",
+    "chars": 29785,
+    "clean_chars": 28422,
+    "headings": 28
+  },
+  {
+    "file": "amazon__privacy_policy.md",
+    "app": "Amazon",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Amazon.com/Privacy%20Policy.md",
+    "version_date": "2026-08-23",
+    "chars": 30190,
+    "clean_chars": 24898,
+    "headings": 19
+  },
+  {
+    "file": "youtube__terms_of_service.md",
+    "app": "YouTube",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/YouTube/Terms%20of%20Service.md",
+    "version_date": "2026-11-28",
+    "chars": 27329,
+    "clean_chars": 24110,
+    "headings": 52
+  },
+  {
+    "file": "youtube__privacy_policy.md",
+    "app": "YouTube",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/YouTube/Privacy%20Policy.md",
+    "version_date": "2026-12-14",
+    "chars": 69155,
+    "clean_chars": 56740,
+    "headings": 112
+  },
+  {
+    "file": "tiktok__terms_of_service.md",
+    "app": "TikTok",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/TikTok/Terms%20of%20Service.md",
+    "version_date": "2026-12-16",
+    "chars": 34243,
+    "clean_chars": 30888,
+    "headings": 24
+  },
+  {
+    "file": "tiktok__privacy_policy.md",
+    "app": "TikTok",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/TikTok/Privacy%20Policy.md",
+    "version_date": "2026-11-17",
+    "chars": 53548,
+    "clean_chars": 47218,
+    "headings": 27
+  },
+  {
+    "file": "snapchat__terms_of_service.md",
+    "app": "Snapchat",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Snapchat/Terms%20of%20Service.md",
+    "version_date": "2023-09-15",
+    "chars": 39928,
+    "clean_chars": 37052,
+    "headings": 26
+  },
+  {
+    "file": "snapchat__privacy_policy.md",
+    "app": "Snapchat",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Snapchat/Privacy%20Policy.md",
+    "version_date": "2026-12-11",
+    "chars": 38821,
+    "clean_chars": 34965,
+    "headings": 28
+  },
+  {
+    "file": "x__terms_of_service.md",
+    "app": "X (Twitter)",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Twitter/Terms%20of%20Service.md",
+    "version_date": "2026-10-10",
+    "chars": 66007,
+    "clean_chars": 61624,
+    "headings": 33
+  },
+  {
+    "file": "x__privacy_policy.md",
+    "app": "X (Twitter)",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Twitter/Privacy%20Policy.md",
+    "version_date": "2026-09-22",
+    "chars": 37084,
+    "clean_chars": 32978,
+    "headings": 24
+  },
+  {
+    "file": "linkedin__terms_of_service.md",
+    "app": "LinkedIn",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/LinkedIn/Terms%20of%20Service.md",
+    "version_date": "2026-08-07",
+    "chars": 26759,
+    "clean_chars": 26222,
+    "headings": 21
+  },
+  {
+    "file": "linkedin__privacy_policy.md",
+    "app": "LinkedIn",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/LinkedIn/Privacy%20Policy.md",
+    "version_date": "2026-02-20",
+    "chars": 53601,
+    "clean_chars": 43301,
+    "headings": 73
+  },
+  {
+    "file": "zoom__terms_of_service.md",
+    "app": "Zoom",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Zoom/Terms%20of%20Service.md",
+    "version_date": "2026-12-08",
+    "chars": 94785,
+    "clean_chars": 89372,
+    "headings": 37
+  },
+  {
+    "file": "zoom__privacy_policy.md",
+    "app": "Zoom",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Zoom/Privacy%20Policy.md",
+    "version_date": "2024-08-05",
+    "chars": 55752,
+    "clean_chars": 53608,
+    "headings": 23
+  },
+  {
+    "file": "reddit__terms_of_service.md",
+    "app": "Reddit",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Reddit/Terms%20of%20Service.md",
+    "version_date": "2026-12-16",
+    "chars": 60972,
+    "clean_chars": 52925,
+    "headings": 38
+  },
+  {
+    "file": "reddit__privacy_policy.md",
+    "app": "Reddit",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Reddit/Privacy%20Policy.md",
+    "version_date": "2026-01-15",
+    "chars": 41867,
+    "clean_chars": 38817,
+    "headings": 15
+  },
+  {
+    "file": "discord__terms_of_service.md",
+    "app": "Discord",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Discord/Terms%20of%20Service.md",
+    "version_date": "2026-11-25",
+    "chars": 63288,
+    "clean_chars": 60387,
+    "headings": 24
+  },
+  {
+    "file": "discord__privacy_policy.md",
+    "app": "Discord",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Discord/Privacy%20Policy.md",
+    "version_date": "2026-11-24",
+    "chars": 43585,
+    "clean_chars": 39364,
+    "headings": 31
+  },
+  {
+    "file": "pinterest__terms_of_service.md",
+    "app": "Pinterest",
+    "doc_type": "Terms of Service",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Pinterest/Terms%20of%20Service.md",
+    "version_date": "2026-11-13",
+    "chars": 36927,
+    "clean_chars": 33117,
+    "headings": 46
+  },
+  {
+    "file": "pinterest__privacy_policy.md",
+    "app": "Pinterest",
+    "doc_type": "Privacy Policy",
+    "source_url": "https://github.com/OpenTermsArchive/contrib-versions/blob/main/Pinterest/Privacy%20Policy.md",
+    "version_date": "2026-11-13",
+    "chars": 58679,
+    "clean_chars": 50983,
+    "headings": 51
+  }
+]

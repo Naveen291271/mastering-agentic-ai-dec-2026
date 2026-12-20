@@ -1,0 +1,4864 @@
+{
+  "A_fixed": {
+    "dev": {
+      "recall@1": 0.737,
+      "recall@3": 0.895,
+      "recall@5": 0.921,
+      "hit@5": 0.947,
+      "mrr@10": 0.868,
+      "ctx_tokens@5": 1748.789,
+      "correct_refusal": null,
+      "false_refusal": 0.0,
+      "retrieval_p50_ms": 1367,
+      "n": 19
+    },
+    "rows": [
+      {
+        "id": "q01",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 4347,
+        "best_rerank": 0.9735,
+        "apps": [
+          "Instagram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:instagram__terms_of_service:0004",
+            "app": "Instagram",
+            "section": "",
+            "start": 6252.0,
+            "end": 7950.0,
+            "score": 0.9735
+          },
+          {
+            "id": "A_fixed:instagram__terms_of_service:0005",
+            "app": "Instagram",
+            "section": "",
+            "start": 7670.0,
+            "end": 9498.0,
+            "score": 0.0113
+          },
+          {
+            "id": "A_fixed:instagram__terms_of_service:0000",
+            "app": "Instagram",
+            "section": "",
+            "start": 0.0,
+            "end": 1741.0,
+            "score": 0.0073
+          },
+          {
+            "id": "A_fixed:instagram__terms_of_service:0007",
+            "app": "Instagram",
+            "section": "",
+            "start": 10739.0,
+            "end": 12482.0,
+            "score": 0.0072
+          },
+          {
+            "id": "A_fixed:instagram__terms_of_service:0008",
+            "app": "Instagram",
+            "section": "",
+            "start": 12228.0,
+            "end": 13955.0,
+            "score": 0.0061
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q03",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1422,
+        "best_rerank": 0.0558,
+        "apps": [
+          "WhatsApp"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:whatsapp__terms_of_service:0002",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 3181.0,
+            "end": 4988.0,
+            "score": 0.0558
+          },
+          {
+            "id": "A_fixed:whatsapp__terms_of_service:0000",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 0.0,
+            "end": 1790.0,
+            "score": 0.0249
+          },
+          {
+            "id": "A_fixed:whatsapp__privacy_policy:0000",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 0.0,
+            "end": 1690.0,
+            "score": 0.0162
+          },
+          {
+            "id": "A_fixed:whatsapp__terms_of_service:0012",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 18410.0,
+            "end": 20208.0,
+            "score": 0.0131
+          },
+          {
+            "id": "A_fixed:whatsapp__terms_of_service:0009",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 13680.0,
+            "end": 15528.0,
+            "score": 0.0119
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q05",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1438,
+        "best_rerank": 0.0778,
+        "apps": [
+          "Netflix"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:netflix__privacy_policy:0018",
+            "app": "Netflix",
+            "section": "",
+            "start": 30012.0,
+            "end": 31771.0,
+            "score": 0.0778
+          },
+          {
+            "id": "A_fixed:netflix__terms_of_service:0001",
+            "app": "Netflix",
+            "section": "",
+            "start": 1540.0,
+            "end": 3356.0,
+            "score": 0.0611
+          },
+          {
+            "id": "A_fixed:netflix__privacy_policy:0024",
+            "app": "Netflix",
+            "section": "",
+            "start": 39459.0,
+            "end": 41342.0,
+            "score": 0.037
+          },
+          {
+            "id": "A_fixed:netflix__privacy_policy:0030",
+            "app": "Netflix",
+            "section": "",
+            "start": 49133.0,
+            "end": 51011.0,
+            "score": 0.0319
+          },
+          {
+            "id": "A_fixed:netflix__privacy_policy:0019",
+            "app": "Netflix",
+            "section": "",
+            "start": 31500.0,
+            "end": 33319.0,
+            "score": 0.0291
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q07",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 2655,
+        "best_rerank": 0.4469,
+        "apps": [
+          "Spotify"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:spotify__terms_of_service:0001",
+            "app": "Spotify",
+            "section": "",
+            "start": 1374.0,
+            "end": 2893.0,
+            "score": 0.4469
+          },
+          {
+            "id": "A_fixed:spotify__privacy_policy:0029",
+            "app": "Spotify",
+            "section": "",
+            "start": 41125.0,
+            "end": 42880.0,
+            "score": 0.4292
+          },
+          {
+            "id": "A_fixed:spotify__privacy_policy:0022",
+            "app": "Spotify",
+            "section": "",
+            "start": 30752.0,
+            "end": 32389.0,
+            "score": 0.3202
+          },
+          {
+            "id": "A_fixed:spotify__terms_of_service:0002",
+            "app": "Spotify",
+            "section": "",
+            "start": 2606.0,
+            "end": 4527.0,
+            "score": 0.271
+          },
+          {
+            "id": "A_fixed:spotify__privacy_policy:0012",
+            "app": "Spotify",
+            "section": "",
+            "start": 16921.0,
+            "end": 18596.0,
+            "score": 0.1341
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q09",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1419,
+        "best_rerank": 0.8899,
+        "apps": [
+          "Amazon"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:amazon__terms_of_service:0005",
+            "app": "Amazon",
+            "section": "",
+            "start": 7595.0,
+            "end": 9337.0,
+            "score": 0.8899
+          },
+          {
+            "id": "A_fixed:amazon__terms_of_service:0006",
+            "app": "Amazon",
+            "section": "",
+            "start": 9108.0,
+            "end": 10849.0,
+            "score": 0.0742
+          },
+          {
+            "id": "A_fixed:amazon__terms_of_service:0008",
+            "app": "Amazon",
+            "section": "",
+            "start": 12112.0,
+            "end": 13665.0,
+            "score": 0.0252
+          },
+          {
+            "id": "A_fixed:amazon__privacy_policy:0010",
+            "app": "Amazon",
+            "section": "",
+            "start": 16048.0,
+            "end": 17807.0,
+            "score": 0.0144
+          },
+          {
+            "id": "A_fixed:amazon__terms_of_service:0013",
+            "app": "Amazon",
+            "section": "",
+            "start": 19386.0,
+            "end": 21124.0,
+            "score": 0.012
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q11",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1540,
+        "best_rerank": 0.9477,
+        "apps": [
+          "TikTok"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:tiktok__privacy_policy:0003",
+            "app": "TikTok",
+            "section": "",
+            "start": 4522.0,
+            "end": 6338.0,
+            "score": 0.9477
+          },
+          {
+            "id": "A_fixed:tiktok__privacy_policy:0010",
+            "app": "TikTok",
+            "section": "",
+            "start": 15783.0,
+            "end": 17767.0,
+            "score": 0.4754
+          },
+          {
+            "id": "A_fixed:tiktok__privacy_policy:0001",
+            "app": "TikTok",
+            "section": "",
+            "start": 1432.0,
+            "end": 3218.0,
+            "score": 0.3416
+          },
+          {
+            "id": "A_fixed:tiktok__privacy_policy:0021",
+            "app": "TikTok",
+            "section": "",
+            "start": 33352.0,
+            "end": 35246.0,
+            "score": 0.2045
+          },
+          {
+            "id": "A_fixed:tiktok__privacy_policy:0004",
+            "app": "TikTok",
+            "section": "",
+            "start": 6105.0,
+            "end": 7931.0,
+            "score": 0.1939
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1751,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q13",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1266,
+        "best_rerank": 0.0472,
+        "apps": [
+          "X (Twitter)"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:x__terms_of_service:0020",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 28635.0,
+            "end": 30407.0,
+            "score": 0.0472
+          },
+          {
+            "id": "A_fixed:x__terms_of_service:0040",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 57970.0,
+            "end": 59691.0,
+            "score": 0.0414
+          },
+          {
+            "id": "A_fixed:x__terms_of_service:0003",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 4376.0,
+            "end": 5994.0,
+            "score": 0.0219
+          },
+          {
+            "id": "A_fixed:x__terms_of_service:0022",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 31684.0,
+            "end": 33399.0,
+            "score": 0.0198
+          },
+          {
+            "id": "A_fixed:x__terms_of_service:0039",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 56472.0,
+            "end": 58245.0,
+            "score": 0.0176
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1753,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q15",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1266,
+        "best_rerank": 0.4319,
+        "apps": [
+          "Zoom"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:zoom__terms_of_service:0008",
+            "app": "Zoom",
+            "section": "",
+            "start": 11685.0,
+            "end": 13401.0,
+            "score": 0.4319
+          },
+          {
+            "id": "A_fixed:zoom__privacy_policy:0011",
+            "app": "Zoom",
+            "section": "",
+            "start": 17838.0,
+            "end": 19726.0,
+            "score": 0.2719
+          },
+          {
+            "id": "A_fixed:zoom__privacy_policy:0007",
+            "app": "Zoom",
+            "section": "",
+            "start": 11287.0,
+            "end": 13170.0,
+            "score": 0.1918
+          },
+          {
+            "id": "A_fixed:zoom__privacy_policy:0002",
+            "app": "Zoom",
+            "section": "",
+            "start": 3326.0,
+            "end": 5162.0,
+            "score": 0.1488
+          },
+          {
+            "id": "A_fixed:zoom__privacy_policy:0012",
+            "app": "Zoom",
+            "section": "",
+            "start": 19465.0,
+            "end": 21329.0,
+            "score": 0.111
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q17",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1276,
+        "best_rerank": 0.9795,
+        "apps": [
+          "Discord"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:discord__terms_of_service:0001",
+            "app": "Discord",
+            "section": "",
+            "start": 1307.0,
+            "end": 2949.0,
+            "score": 0.9795
+          },
+          {
+            "id": "A_fixed:discord__terms_of_service:0002",
+            "app": "Discord",
+            "section": "",
+            "start": 2705.0,
+            "end": 4484.0,
+            "score": 0.4803
+          },
+          {
+            "id": "A_fixed:discord__privacy_policy:0003",
+            "app": "Discord",
+            "section": "",
+            "start": 4519.0,
+            "end": 6303.0,
+            "score": 0.0834
+          },
+          {
+            "id": "A_fixed:discord__terms_of_service:0005",
+            "app": "Discord",
+            "section": "",
+            "start": 7320.0,
+            "end": 9090.0,
+            "score": 0.0531
+          },
+          {
+            "id": "A_fixed:discord__privacy_policy:0014",
+            "app": "Discord",
+            "section": "",
+            "start": 21871.0,
+            "end": 23814.0,
+            "score": 0.0415
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q19",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1326,
+        "best_rerank": 0.7259,
+        "apps": [
+          "Pinterest"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:pinterest__privacy_policy:0004",
+            "app": "Pinterest",
+            "section": "",
+            "start": 6035.0,
+            "end": 7846.0,
+            "score": 0.7259
+          },
+          {
+            "id": "A_fixed:pinterest__privacy_policy:0009",
+            "app": "Pinterest",
+            "section": "",
+            "start": 13610.0,
+            "end": 15419.0,
+            "score": 0.5166
+          },
+          {
+            "id": "A_fixed:pinterest__privacy_policy:0025",
+            "app": "Pinterest",
+            "section": "",
+            "start": 37454.0,
+            "end": 39281.0,
+            "score": 0.461
+          },
+          {
+            "id": "A_fixed:pinterest__privacy_policy:0006",
+            "app": "Pinterest",
+            "section": "",
+            "start": 9108.0,
+            "end": 10793.0,
+            "score": 0.4266
+          },
+          {
+            "id": "A_fixed:pinterest__privacy_policy:0007",
+            "app": "Pinterest",
+            "section": "",
+            "start": 10555.0,
+            "end": 12331.0,
+            "score": 0.3758
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1751,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q21",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1333,
+        "best_rerank": 0.8097,
+        "apps": [
+          "Spotify"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:spotify__privacy_policy:0003",
+            "app": "Spotify",
+            "section": "",
+            "start": 4167.0,
+            "end": 5797.0,
+            "score": 0.8097
+          },
+          {
+            "id": "A_fixed:spotify__privacy_policy:0005",
+            "app": "Spotify",
+            "section": "",
+            "start": 6947.0,
+            "end": 8698.0,
+            "score": 0.7409
+          },
+          {
+            "id": "A_fixed:spotify__privacy_policy:0004",
+            "app": "Spotify",
+            "section": "",
+            "start": 5552.0,
+            "end": 7230.0,
+            "score": 0.6226
+          },
+          {
+            "id": "A_fixed:spotify__privacy_policy:0026",
+            "app": "Spotify",
+            "section": "",
+            "start": 36457.0,
+            "end": 38264.0,
+            "score": 0.6014
+          },
+          {
+            "id": "A_fixed:spotify__privacy_policy:0030",
+            "app": "Spotify",
+            "section": "",
+            "start": 42614.0,
+            "end": 44007.0,
+            "score": 0.341
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1751,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q23",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1367,
+        "best_rerank": 0.8824,
+        "apps": [
+          "Instagram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:instagram__privacy_policy:0005",
+            "app": "Instagram",
+            "section": "",
+            "start": 7873.0,
+            "end": 9653.0,
+            "score": 0.8824
+          },
+          {
+            "id": "A_fixed:instagram__terms_of_service:0010",
+            "app": "Instagram",
+            "section": "",
+            "start": 15244.0,
+            "end": 16994.0,
+            "score": 0.8508
+          },
+          {
+            "id": "A_fixed:instagram__terms_of_service:0009",
+            "app": "Instagram",
+            "section": "",
+            "start": 13705.0,
+            "end": 15506.0,
+            "score": 0.4191
+          },
+          {
+            "id": "A_fixed:instagram__privacy_policy:0006",
+            "app": "Instagram",
+            "section": "",
+            "start": 9429.0,
+            "end": 11202.0,
+            "score": 0.4109
+          },
+          {
+            "id": "A_fixed:instagram__privacy_policy:0007",
+            "app": "Instagram",
+            "section": "",
+            "start": 10950.0,
+            "end": 12703.0,
+            "score": 0.1984
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q25",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 2505,
+        "best_rerank": 0.0064,
+        "apps": [
+          "Netflix",
+          "Spotify"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:netflix__terms_of_service:0009",
+            "app": "Netflix",
+            "section": "",
+            "start": 13968.0,
+            "end": 15809.0,
+            "score": 0.0061
+          },
+          {
+            "id": "A_fixed:spotify__terms_of_service:0027",
+            "app": "Spotify",
+            "section": "",
+            "start": 39690.0,
+            "end": 41482.0,
+            "score": 0.0064
+          },
+          {
+            "id": "A_fixed:netflix__terms_of_service:0008",
+            "app": "Netflix",
+            "section": "",
+            "start": 12395.0,
+            "end": 14226.0,
+            "score": 0.0056
+          },
+          {
+            "id": "A_fixed:spotify__terms_of_service:0006",
+            "app": "Spotify",
+            "section": "",
+            "start": 8931.0,
+            "end": 10731.0,
+            "score": 0.0062
+          },
+          {
+            "id": "A_fixed:netflix__terms_of_service:0001",
+            "app": "Netflix",
+            "section": "",
+            "start": 1540.0,
+            "end": 3356.0,
+            "score": 0.0027
+          }
+        ],
+        "recall@1": 0.5,
+        "recall@3": 0.5,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1752,
+        "recall@budget": 0.5
+      },
+      {
+        "id": "q27",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 2367,
+        "best_rerank": 0.409,
+        "apps": [
+          "TikTok",
+          "Snapchat"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:tiktok__terms_of_service:0006",
+            "app": "TikTok",
+            "section": "",
+            "start": 8504.0,
+            "end": 10056.0,
+            "score": 0.409
+          },
+          {
+            "id": "A_fixed:snapchat__privacy_policy:0022",
+            "app": "Snapchat",
+            "section": "",
+            "start": 33376.0,
+            "end": 34965.0,
+            "score": 0.2509
+          },
+          {
+            "id": "A_fixed:tiktok__privacy_policy:0028",
+            "app": "TikTok",
+            "section": "",
+            "start": 44594.0,
+            "end": 46340.0,
+            "score": 0.0991
+          },
+          {
+            "id": "A_fixed:snapchat__terms_of_service:0002",
+            "app": "Snapchat",
+            "section": "",
+            "start": 2773.0,
+            "end": 4410.0,
+            "score": 0.1061
+          },
+          {
+            "id": "A_fixed:tiktok__privacy_policy:0018",
+            "app": "TikTok",
+            "section": "",
+            "start": 28649.0,
+            "end": 30479.0,
+            "score": 0.0394
+          }
+        ],
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1739,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q29",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1437,
+        "best_rerank": 0.4666,
+        "apps": [
+          "X (Twitter)"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:x__privacy_policy:0011",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 16647.0,
+            "end": 18503.0,
+            "score": 0.4666
+          },
+          {
+            "id": "A_fixed:x__privacy_policy:0007",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 10391.0,
+            "end": 12276.0,
+            "score": 0.1637
+          },
+          {
+            "id": "A_fixed:x__terms_of_service:0008",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 11536.0,
+            "end": 13331.0,
+            "score": 0.1003
+          },
+          {
+            "id": "A_fixed:x__terms_of_service:0029",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 41730.0,
+            "end": 43493.0,
+            "score": 0.0831
+          },
+          {
+            "id": "A_fixed:x__privacy_policy:0017",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 25731.0,
+            "end": 27491.0,
+            "score": 0.003
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1749,
+        "recall@budget": 0.5
+      },
+      {
+        "id": "q31",
+        "split": "dev",
+        "type": "exact_term",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1354,
+        "best_rerank": 0.9854,
+        "apps": [
+          "Telegram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:telegram__terms_of_service:0048",
+            "app": "Telegram",
+            "section": "",
+            "start": 67784.0,
+            "end": 69302.0,
+            "score": 0.9854
+          },
+          {
+            "id": "A_fixed:telegram__terms_of_service:0017",
+            "app": "Telegram",
+            "section": "",
+            "start": 25027.0,
+            "end": 26710.0,
+            "score": 0.9473
+          },
+          {
+            "id": "A_fixed:telegram__terms_of_service:0050",
+            "app": "Telegram",
+            "section": "",
+            "start": 70399.0,
+            "end": 71838.0,
+            "score": 0.9182
+          },
+          {
+            "id": "A_fixed:telegram__terms_of_service:0051",
+            "app": "Telegram",
+            "section": "",
+            "start": 71645.0,
+            "end": 73274.0,
+            "score": 0.816
+          },
+          {
+            "id": "A_fixed:telegram__terms_of_service:0052",
+            "app": "Telegram",
+            "section": "",
+            "start": 72986.0,
+            "end": 74710.0,
+            "score": 0.8064
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q33",
+        "split": "dev",
+        "type": "exact_term",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1296,
+        "best_rerank": 0.9745,
+        "apps": [
+          "LinkedIn"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:linkedin__terms_of_service:0008",
+            "app": "LinkedIn",
+            "section": "",
+            "start": 12224.0,
+            "end": 13973.0,
+            "score": 0.9745
+          },
+          {
+            "id": "A_fixed:linkedin__privacy_policy:0019",
+            "app": "LinkedIn",
+            "section": "",
+            "start": 28484.0,
+            "end": 30233.0,
+            "score": 0.8205
+          },
+          {
+            "id": "A_fixed:linkedin__privacy_policy:0011",
+            "app": "LinkedIn",
+            "section": "",
+            "start": 16364.0,
+            "end": 18243.0,
+            "score": 0.6471
+          },
+          {
+            "id": "A_fixed:linkedin__terms_of_service:0016",
+            "app": "LinkedIn",
+            "section": "",
+            "start": 24544.0,
+            "end": 26222.0,
+            "score": 0.2831
+          },
+          {
+            "id": "A_fixed:linkedin__terms_of_service:0003",
+            "app": "LinkedIn",
+            "section": "",
+            "start": 4583.0,
+            "end": 6407.0,
+            "score": 0.1534
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1731,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q35",
+        "split": "dev",
+        "type": "ambiguous",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1280,
+        "best_rerank": 0.2979,
+        "apps": [
+          "Reddit"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:reddit__terms_of_service:0034",
+            "app": "Reddit",
+            "section": "",
+            "start": 49690.0,
+            "end": 51412.0,
+            "score": 0.2979
+          },
+          {
+            "id": "A_fixed:reddit__privacy_policy:0015",
+            "app": "Reddit",
+            "section": "",
+            "start": 22440.0,
+            "end": 24213.0,
+            "score": 0.2313
+          },
+          {
+            "id": "A_fixed:reddit__terms_of_service:0017",
+            "app": "Reddit",
+            "section": "",
+            "start": 24681.0,
+            "end": 26356.0,
+            "score": 0.1821
+          },
+          {
+            "id": "A_fixed:reddit__terms_of_service:0025",
+            "app": "Reddit",
+            "section": "",
+            "start": 36259.0,
+            "end": 38012.0,
+            "score": 0.1399
+          },
+          {
+            "id": "A_fixed:reddit__terms_of_service:0006",
+            "app": "Reddit",
+            "section": "",
+            "start": 8692.0,
+            "end": 10506.0,
+            "score": 0.066
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q37",
+        "split": "dev",
+        "type": "ambiguous",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1254,
+        "best_rerank": 0.9693,
+        "apps": [
+          "Telegram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "A_fixed:telegram__terms_of_service:0020",
+            "app": "Telegram",
+            "section": "",
+            "start": 29247.0,
+            "end": 30971.0,
+            "score": 0.9693
+          },
+          {
+            "id": "A_fixed:telegram__privacy_policy:0000",
+            "app": "Telegram",
+            "section": "",
+            "start": 0.0,
+            "end": 1612.0,
+            "score": 0.9075
+          },
+          {
+            "id": "A_fixed:telegram__privacy_policy:0005",
+            "app": "Telegram",
+            "section": "",
+            "start": 6919.0,
+            "end": 8635.0,
+            "score": 0.9009
+          },
+          {
+            "id": "A_fixed:telegram__terms_of_service:0018",
+            "app": "Telegram",
+            "section": "",
+            "start": 26499.0,
+            "end": 28078.0,
+            "score": 0.8812
+          },
+          {
+            "id": "A_fixed:telegram__privacy_policy:0002",
+            "app": "Telegram",
+            "section": "",
+            "start": 2792.0,
+            "end": 4426.0,
+            "score": 0.8744
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "hit@5": 0.0,
+        "mrr@10": 0.0,
+        "ctx_tokens@5": 1750,
+        "recall@budget": 0.0
+      }
+    ]
+  },
+  "C1_struct": {
+    "dev": {
+      "recall@1": 0.737,
+      "recall@3": 0.921,
+      "recall@5": 0.921,
+      "hit@5": 0.947,
+      "mrr@10": 0.868,
+      "ctx_tokens@5": 1380.053,
+      "correct_refusal": null,
+      "false_refusal": 0.0,
+      "retrieval_p50_ms": 1282,
+      "n": 19
+    },
+    "rows": [
+      {
+        "id": "q01",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 653,
+        "best_rerank": 0.9845,
+        "apps": [
+          "Instagram"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:instagram__terms_of_service:0005",
+            "app": "Instagram",
+            "section": "4. Your Commitments",
+            "start": 6708.0,
+            "end": 8387.0,
+            "score": 0.9845
+          },
+          {
+            "id": "C1_struct:instagram__terms_of_service:0004",
+            "app": "Instagram",
+            "section": "2. How Our Service Is Funded",
+            "start": 4888.0,
+            "end": 6708.0,
+            "score": 0.0045
+          },
+          {
+            "id": "C1_struct:instagram__terms_of_service:0001",
+            "app": "Instagram",
+            "section": "1. The Instagram Service",
+            "start": 888.0,
+            "end": 2626.0,
+            "score": 0.0029
+          },
+          {
+            "id": "C1_struct:instagram__terms_of_service:0008",
+            "app": "Instagram",
+            "section": "4. Your Commitments",
+            "start": 10549.0,
+            "end": 11959.0,
+            "score": 0.0028
+          },
+          {
+            "id": "C1_struct:instagram__terms_of_service:0000",
+            "app": "Instagram",
+            "section": "",
+            "start": 0.0,
+            "end": 888.0,
+            "score": 0.0026
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1509,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q03",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 664,
+        "best_rerank": 0.2946,
+        "apps": [
+          "WhatsApp"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:whatsapp__terms_of_service:0003",
+            "app": "WhatsApp",
+            "section": "About Our Services",
+            "start": 4167.0,
+            "end": 5533.0,
+            "score": 0.2946
+          },
+          {
+            "id": "C1_struct:whatsapp__privacy_policy:0000",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 0.0,
+            "end": 1601.0,
+            "score": 0.0151
+          },
+          {
+            "id": "C1_struct:whatsapp__terms_of_service:0000",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 0.0,
+            "end": 1029.0,
+            "score": 0.0132
+          },
+          {
+            "id": "C1_struct:whatsapp__terms_of_service:0016",
+            "app": "WhatsApp",
+            "section": "Other",
+            "start": 18351.0,
+            "end": 20020.0,
+            "score": 0.0114
+          },
+          {
+            "id": "C1_struct:whatsapp__privacy_policy:0033",
+            "app": "WhatsApp",
+            "section": "Our Global Operations",
+            "start": 42025.0,
+            "end": 43921.0,
+            "score": 0.0092
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1494,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q05",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 776,
+        "best_rerank": 0.2344,
+        "apps": [
+          "Netflix"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:netflix__terms_of_service:0002",
+            "app": "Netflix",
+            "section": "1. The Netflix Service",
+            "start": 2525.0,
+            "end": 3846.0,
+            "score": 0.2344
+          },
+          {
+            "id": "C1_struct:netflix__privacy_policy:0019",
+            "app": "Netflix",
+            "section": "Section C: Access to Account and Profiles",
+            "start": 31140.0,
+            "end": 32903.0,
+            "score": 0.1992
+          },
+          {
+            "id": "C1_struct:netflix__privacy_policy:0026",
+            "app": "Netflix",
+            "section": "Section E: Other Important Privacy Disclosures",
+            "start": 40445.0,
+            "end": 41646.0,
+            "score": 0.0839
+          },
+          {
+            "id": "C1_struct:netflix__terms_of_service:0012",
+            "app": "Netflix",
+            "section": "3. Extra Members",
+            "start": 15848.0,
+            "end": 16862.0,
+            "score": 0.0285
+          },
+          {
+            "id": "C1_struct:netflix__terms_of_service:0011",
+            "app": "Netflix",
+            "section": "3. Extra Members",
+            "start": 14320.0,
+            "end": 15851.0,
+            "score": 0.0185
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1296,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q07",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 642,
+        "best_rerank": 0.5486,
+        "apps": [
+          "Spotify"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:spotify__terms_of_service:0002",
+            "app": "Spotify",
+            "section": "Service provider",
+            "start": 1775.0,
+            "end": 3377.0,
+            "score": 0.5486
+          },
+          {
+            "id": "C1_struct:spotify__privacy_policy:0034",
+            "app": "Spotify",
+            "section": "9. Children",
+            "start": 41057.0,
+            "end": 42720.0,
+            "score": 0.372
+          },
+          {
+            "id": "C1_struct:spotify__privacy_policy:0026",
+            "app": "Spotify",
+            "section": "Information we may disclose",
+            "start": 31034.0,
+            "end": 32399.0,
+            "score": 0.0626
+          },
+          {
+            "id": "C1_struct:spotify__privacy_policy:0008",
+            "app": "Spotify",
+            "section": "Tailored advertising controls",
+            "start": 10298.0,
+            "end": 11237.0,
+            "score": 0.0518
+          },
+          {
+            "id": "C1_struct:spotify__privacy_policy:0009",
+            "app": "Spotify",
+            "section": "3. Personal data we collect about you",
+            "start": 11237.0,
+            "end": 12526.0,
+            "score": 0.0377
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1449,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q09",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 647,
+        "best_rerank": 0.9271,
+        "apps": [
+          "Amazon"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:amazon__terms_of_service:0007",
+            "app": "Amazon",
+            "section": "INTELLECTUAL PROPERTY COMPLAINTS",
+            "start": 8140.0,
+            "end": 9288.0,
+            "score": 0.9271
+          },
+          {
+            "id": "C1_struct:amazon__terms_of_service:0008",
+            "app": "Amazon",
+            "section": "PRICING",
+            "start": 9288.0,
+            "end": 10849.0,
+            "score": 0.0278
+          },
+          {
+            "id": "C1_struct:amazon__terms_of_service:0010",
+            "app": "Amazon",
+            "section": "DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY",
+            "start": 11646.0,
+            "end": 12396.0,
+            "score": 0.0237
+          },
+          {
+            "id": "C1_struct:amazon__terms_of_service:0017",
+            "app": "Amazon",
+            "section": "APPLICABLE LAW",
+            "start": 20102.0,
+            "end": 21646.0,
+            "score": 0.014
+          },
+          {
+            "id": "C1_struct:amazon__terms_of_service:0011",
+            "app": "Amazon",
+            "section": "DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY",
+            "start": 12396.0,
+            "end": 13356.0,
+            "score": 0.013
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1240,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q11",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 603,
+        "best_rerank": 0.8688,
+        "apps": [
+          "TikTok"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:tiktok__privacy_policy:0003",
+            "app": "TikTok",
+            "section": "Automatically Collected Information",
+            "start": 4188.0,
+            "end": 5642.0,
+            "score": 0.8688
+          },
+          {
+            "id": "C1_struct:tiktok__privacy_policy:0004",
+            "app": "TikTok",
+            "section": "Automatically Collected Information",
+            "start": 5642.0,
+            "end": 6910.0,
+            "score": 0.497
+          },
+          {
+            "id": "C1_struct:tiktok__privacy_policy:0011",
+            "app": "TikTok",
+            "section": "Partners",
+            "start": 15053.0,
+            "end": 16708.0,
+            "score": 0.3626
+          },
+          {
+            "id": "C1_struct:tiktok__privacy_policy:0001",
+            "app": "TikTok",
+            "section": "Information You Provide",
+            "start": 873.0,
+            "end": 2566.0,
+            "score": 0.2063
+          },
+          {
+            "id": "C1_struct:tiktok__privacy_policy:0027",
+            "app": "TikTok",
+            "section": "Your Consent",
+            "start": 33336.0,
+            "end": 35009.0,
+            "score": 0.1465
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1452,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q13",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 653,
+        "best_rerank": 0.0448,
+        "apps": [
+          "X (Twitter)"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:x__terms_of_service:0049",
+            "app": "X (Twitter)",
+            "section": "6. General",
+            "start": 58054.0,
+            "end": 59356.0,
+            "score": 0.0448
+          },
+          {
+            "id": "C1_struct:x__terms_of_service:0025",
+            "app": "X (Twitter)",
+            "section": "6. General",
+            "start": 28697.0,
+            "end": 29999.0,
+            "score": 0.0314
+          },
+          {
+            "id": "C1_struct:x__terms_of_service:0050",
+            "app": "X (Twitter)",
+            "section": "6. General",
+            "start": 59356.0,
+            "end": 60666.0,
+            "score": 0.019
+          },
+          {
+            "id": "C1_struct:x__terms_of_service:0048",
+            "app": "X (Twitter)",
+            "section": "6. General",
+            "start": 56852.0,
+            "end": 58247.0,
+            "score": 0.0174
+          },
+          {
+            "id": "C1_struct:x__terms_of_service:0000",
+            "app": "X (Twitter)",
+            "section": "Summary of our Terms",
+            "start": 0.0,
+            "end": 1658.0,
+            "score": 0.0133
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1451,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q15",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 653,
+        "best_rerank": 0.3118,
+        "apps": [
+          "Zoom"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:zoom__terms_of_service:0010",
+            "app": "Zoom",
+            "section": "5. SYSTEM REQUIREMENTS; CHANGES",
+            "start": 11178.0,
+            "end": 12904.0,
+            "score": 0.3118
+          },
+          {
+            "id": "C1_struct:zoom__privacy_policy:0018",
+            "app": "Zoom",
+            "section": "Who Can See, Share, and Process My Personal Data When I Join Meetings and Use Other Zoom Products and Services?",
+            "start": 25768.0,
+            "end": 27399.0,
+            "score": 0.146
+          },
+          {
+            "id": "C1_struct:zoom__privacy_policy:0014",
+            "app": "Zoom",
+            "section": "Who Can See, Share, and Process My Personal Data When I Join Meetings and Use Other Zoom Products and Services?",
+            "start": 19374.0,
+            "end": 20998.0,
+            "score": 0.1422
+          },
+          {
+            "id": "C1_struct:zoom__privacy_policy:0012",
+            "app": "Zoom",
+            "section": "How Do We Share Personal Data?",
+            "start": 17003.0,
+            "end": 18795.0,
+            "score": 0.135
+          },
+          {
+            "id": "C1_struct:zoom__terms_of_service:0014",
+            "app": "Zoom",
+            "section": "10. DATA USAGE, LICENSES AND RESPONSIBILITIES",
+            "start": 16824.0,
+            "end": 18197.0,
+            "score": 0.1275
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1595,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q17",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 683,
+        "best_rerank": 0.9888,
+        "apps": [
+          "Discord"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:discord__terms_of_service:0002",
+            "app": "Discord",
+            "section": "Who we are",
+            "start": 2039.0,
+            "end": 3485.0,
+            "score": 0.9888
+          },
+          {
+            "id": "C1_struct:discord__privacy_policy:0003",
+            "app": "Discord",
+            "section": "The information we collect \u203a Information you provide to us",
+            "start": 4395.0,
+            "end": 5682.0,
+            "score": 0.0568
+          },
+          {
+            "id": "C1_struct:discord__privacy_policy:0016",
+            "app": "Discord",
+            "section": "How we disclose your information",
+            "start": 22213.0,
+            "end": 24060.0,
+            "score": 0.0469
+          },
+          {
+            "id": "C1_struct:discord__privacy_policy:0012",
+            "app": "Discord",
+            "section": "How we use your information \u203a For our legitimate business interests",
+            "start": 15363.0,
+            "end": 17214.0,
+            "score": 0.029
+          },
+          {
+            "id": "C1_struct:discord__terms_of_service:0005",
+            "app": "Discord",
+            "section": "What you can expect from us",
+            "start": 6579.0,
+            "end": 7933.0,
+            "score": 0.0173
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1500,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q19",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 607,
+        "best_rerank": 0.6088,
+        "apps": [
+          "Pinterest"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:pinterest__privacy_policy:0008",
+            "app": "Pinterest",
+            "section": "How we use the info we collect",
+            "start": 10519.0,
+            "end": 12025.0,
+            "score": 0.6088
+          },
+          {
+            "id": "C1_struct:pinterest__privacy_policy:0004",
+            "app": "Pinterest",
+            "section": "2. We also get technical information through our Services",
+            "start": 5654.0,
+            "end": 6710.0,
+            "score": 0.5718
+          },
+          {
+            "id": "C1_struct:pinterest__privacy_policy:0010",
+            "app": "Pinterest",
+            "section": "We also use your information to personalize the ads you see",
+            "start": 13099.0,
+            "end": 14695.0,
+            "score": 0.3902
+          },
+          {
+            "id": "C1_struct:pinterest__privacy_policy:0024",
+            "app": "Pinterest",
+            "section": "Information categories used",
+            "start": 31606.0,
+            "end": 33000.0,
+            "score": 0.2288
+          },
+          {
+            "id": "C1_struct:pinterest__privacy_policy:0002",
+            "app": "Pinterest",
+            "section": "1. When you give it to us or give us permission to obtain it",
+            "start": 2835.0,
+            "end": 4160.0,
+            "score": 0.2271
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1369,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q21",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 649,
+        "best_rerank": 0.8743,
+        "apps": [
+          "Spotify"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:spotify__privacy_policy:0004",
+            "app": "Spotify",
+            "section": "2. Your personal data rights and controls",
+            "start": 4825.0,
+            "end": 6187.0,
+            "score": 0.8743
+          },
+          {
+            "id": "C1_struct:spotify__privacy_policy:0006",
+            "app": "Spotify",
+            "section": "Verifying requests, generally",
+            "start": 7585.0,
+            "end": 8857.0,
+            "score": 0.7665
+          },
+          {
+            "id": "C1_struct:spotify__privacy_policy:0030",
+            "app": "Spotify",
+            "section": "6. Data retention",
+            "start": 36413.0,
+            "end": 37865.0,
+            "score": 0.573
+          },
+          {
+            "id": "C1_struct:spotify__privacy_policy:0031",
+            "app": "Spotify",
+            "section": "6. Data retention",
+            "start": 37808.0,
+            "end": 39036.0,
+            "score": 0.451
+          },
+          {
+            "id": "C1_struct:spotify__privacy_policy:0034",
+            "app": "Spotify",
+            "section": "9. Children",
+            "start": 41057.0,
+            "end": 42720.0,
+            "score": 0.261
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1406,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q23",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 649,
+        "best_rerank": 0.6923,
+        "apps": [
+          "Instagram"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:instagram__terms_of_service:0012",
+            "app": "Instagram",
+            "section": "6. Content Removal and Disabling or Terminating Your Account",
+            "start": 15091.0,
+            "end": 16828.0,
+            "score": 0.6923
+          },
+          {
+            "id": "C1_struct:instagram__privacy_policy:0008",
+            "app": "Instagram",
+            "section": "Highlights",
+            "start": 9200.0,
+            "end": 10546.0,
+            "score": 0.6308
+          },
+          {
+            "id": "C1_struct:instagram__privacy_policy:0009",
+            "app": "Instagram",
+            "section": "Highlights",
+            "start": 10546.0,
+            "end": 12269.0,
+            "score": 0.4129
+          },
+          {
+            "id": "C1_struct:instagram__terms_of_service:0013",
+            "app": "Instagram",
+            "section": "6. Content Removal and Disabling or Terminating Your Account",
+            "start": 16639.0,
+            "end": 17292.0,
+            "score": 0.4072
+          },
+          {
+            "id": "C1_struct:instagram__terms_of_service:0011",
+            "app": "Instagram",
+            "section": "6. Content Removal and Disabling or Terminating Your Account",
+            "start": 13675.0,
+            "end": 15309.0,
+            "score": 0.3463
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1409,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q25",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1289,
+        "best_rerank": 0.0227,
+        "apps": [
+          "Netflix",
+          "Spotify"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:netflix__terms_of_service:0010",
+            "app": "Netflix",
+            "section": "2. Subscription Terms",
+            "start": 13538.0,
+            "end": 14320.0,
+            "score": 0.007
+          },
+          {
+            "id": "C1_struct:spotify__terms_of_service:0009",
+            "app": "Spotify",
+            "section": "Price and tax changes",
+            "start": 9577.0,
+            "end": 10851.0,
+            "score": 0.0227
+          },
+          {
+            "id": "C1_struct:netflix__terms_of_service:0008",
+            "app": "Netflix",
+            "section": "2. Subscription Terms",
+            "start": 10700.0,
+            "end": 12386.0,
+            "score": 0.0016
+          },
+          {
+            "id": "C1_struct:spotify__terms_of_service:0033",
+            "app": "Spotify",
+            "section": "ARBITRATION AGREEMENT \u203a Exceptions to arbitration",
+            "start": 34657.0,
+            "end": 35943.0,
+            "score": 0.0079
+          },
+          {
+            "id": "C1_struct:netflix__terms_of_service:0001",
+            "app": "Netflix",
+            "section": "1. The Netflix Service",
+            "start": 765.0,
+            "end": 2525.0,
+            "score": 0.0016
+          }
+        ],
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1326,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q27",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1290,
+        "best_rerank": 0.2533,
+        "apps": [
+          "TikTok",
+          "Snapchat"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:tiktok__terms_of_service:0010",
+            "app": "TikTok",
+            "section": "4.3 Minimum age",
+            "start": 8769.0,
+            "end": 9664.0,
+            "score": 0.2533
+          },
+          {
+            "id": "C1_struct:snapchat__privacy_policy:0027",
+            "app": "Snapchat",
+            "section": "Our audience",
+            "start": 33331.0,
+            "end": 34965.0,
+            "score": 0.2108
+          },
+          {
+            "id": "C1_struct:tiktok__privacy_policy:0036",
+            "app": "TikTok",
+            "section": "Younger Users",
+            "start": 45746.0,
+            "end": 47218.0,
+            "score": 0.1019
+          },
+          {
+            "id": "C1_struct:snapchat__terms_of_service:0002",
+            "app": "Snapchat",
+            "section": "Welcome! \u203a 1. Who can Use the Services",
+            "start": 2891.0,
+            "end": 3685.0,
+            "score": 0.1054
+          },
+          {
+            "id": "C1_struct:tiktok__privacy_policy:0022",
+            "app": "TikTok",
+            "section": "Protect the Platform and defend legal rights",
+            "start": 28390.0,
+            "end": 29869.0,
+            "score": 0.0188
+          }
+        ],
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1323,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q29",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1282,
+        "best_rerank": 0.3986,
+        "apps": [
+          "X (Twitter)"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C1_struct:x__privacy_policy:0012",
+            "app": "X (Twitter)",
+            "section": "Before you scroll, read this \u203a 3. Sharing Information",
+            "start": 16825.0,
+            "end": 17977.0,
+            "score": 0.3986
+          },
+          {
+            "id": "C1_struct:x__privacy_policy:0007",
+            "app": "X (Twitter)",
+            "section": "Before you scroll, read this \u203a 2. How We Use Information",
+            "start": 10362.0,
+            "end": 11827.0,
+            "score": 0.2098
+          },
+          {
+            "id": "C1_struct:x__terms_of_service:0036",
+            "app": "X (Twitter)",
+            "section": "Your Rights and Grant of Rights in the Content",
+            "start": 42749.0,
+            "end": 44116.0,
+            "score": 0.0909
+          },
+          {
+            "id": "C1_struct:x__terms_of_service:0009",
+            "app": "X (Twitter)",
+            "section": "Your Rights and Grant of Rights in the Content",
+            "start": 11159.0,
+            "end": 12838.0,
+            "score": 0.0586
+          },
+          {
+            "id": "C1_struct:x__privacy_policy:0013",
+            "app": "X (Twitter)",
+            "section": "Before you scroll, read this \u203a 3. Sharing Information",
+            "start": 17977.0,
+            "end": 19348.0,
+            "score": 0.002
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1382,
+        "recall@budget": 0.5
+      },
+      {
+        "id": "q31",
+        "split": "dev",
+        "type": "exact_term",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 646,
+        "best_rerank": 0.994,
+        "apps": [
+          "Telegram"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:telegram__terms_of_service:0053",
+            "app": "Telegram",
+            "section": "Stars, Gifts and Payments \u203a Q: What are Telegram Stars?",
+            "start": 68154.0,
+            "end": 68975.0,
+            "score": 0.994
+          },
+          {
+            "id": "C1_struct:telegram__terms_of_service:0056",
+            "app": "Telegram",
+            "section": "Stars, Gifts and Payments \u203a Q: How do I buy or sell collectible gifts?",
+            "start": 71129.0,
+            "end": 72068.0,
+            "score": 0.9048
+          },
+          {
+            "id": "C1_struct:telegram__terms_of_service:0018",
+            "app": "Telegram",
+            "section": "General Questions \u203a Q: Will you have ads in my private chats and groups? Or sell my data? Or steal my beloved and enslave my children?",
+            "start": 24190.0,
+            "end": 25881.0,
+            "score": 0.8501
+          },
+          {
+            "id": "C1_struct:telegram__terms_of_service:0055",
+            "app": "Telegram",
+            "section": "Stars, Gifts and Payments \u203a Q: What are collectible gifts?",
+            "start": 69901.0,
+            "end": 71129.0,
+            "score": 0.8271
+          },
+          {
+            "id": "C1_struct:telegram__terms_of_service:0057",
+            "app": "Telegram",
+            "section": "Stars, Gifts and Payments \u203a Q: What are Star Messages?",
+            "start": 72068.0,
+            "end": 73514.0,
+            "score": 0.7256
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1347,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q33",
+        "split": "dev",
+        "type": "exact_term",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 648,
+        "best_rerank": 0.9825,
+        "apps": [
+          "LinkedIn"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:linkedin__terms_of_service:0010",
+            "app": "LinkedIn",
+            "section": "2. SALES SERVICES",
+            "start": 12720.0,
+            "end": 13399.0,
+            "score": 0.9825
+          },
+          {
+            "id": "C1_struct:linkedin__privacy_policy:0023",
+            "app": "LinkedIn",
+            "section": "4.  3. How We Share Information \u203a 3.1 Our Services \u203a Enterprise Accounts",
+            "start": 29233.0,
+            "end": 31052.0,
+            "score": 0.6865
+          },
+          {
+            "id": "C1_struct:linkedin__privacy_policy:0013",
+            "app": "LinkedIn",
+            "section": "3.  2. How We Use Your Data \u203a 2.2 Premium Services",
+            "start": 17719.0,
+            "end": 18877.0,
+            "score": 0.507
+          },
+          {
+            "id": "C1_struct:linkedin__terms_of_service:0019",
+            "app": "LinkedIn",
+            "section": "5. ADDITIONAL REQUIREMENTS",
+            "start": 24776.0,
+            "end": 26222.0,
+            "score": 0.288
+          },
+          {
+            "id": "C1_struct:linkedin__terms_of_service:0002",
+            "app": "LinkedIn",
+            "section": "1.2. Recruiter Professional",
+            "start": 1988.0,
+            "end": 3467.0,
+            "score": 0.0651
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1262,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q35",
+        "split": "dev",
+        "type": "ambiguous",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 725,
+        "best_rerank": 0.4022,
+        "apps": [
+          "Reddit"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:reddit__privacy_policy:0017",
+            "app": "Reddit",
+            "section": "Your Rights and Choices",
+            "start": 22620.0,
+            "end": 24007.0,
+            "score": 0.4022
+          },
+          {
+            "id": "C1_struct:reddit__terms_of_service:0044",
+            "app": "Reddit",
+            "section": "Reddit User Agreement if you live in the EEA, United Kingdom, or Switzerland \u203a 17. Termination",
+            "start": 49741.0,
+            "end": 50507.0,
+            "score": 0.1821
+          },
+          {
+            "id": "C1_struct:reddit__terms_of_service:0023",
+            "app": "Reddit",
+            "section": "Reddit User Agreement if you live in the United States or outside the EEA, United Kingdom, and Switzerland \u203a 17. Termination",
+            "start": 25689.0,
+            "end": 26471.0,
+            "score": 0.1767
+          },
+          {
+            "id": "C1_struct:reddit__terms_of_service:0033",
+            "app": "Reddit",
+            "section": "Reddit User Agreement if you live in the EEA, United Kingdom, or Switzerland \u203a 5. Your Content",
+            "start": 36523.0,
+            "end": 37510.0,
+            "score": 0.1586
+          },
+          {
+            "id": "C1_struct:reddit__terms_of_service:0008",
+            "app": "Reddit",
+            "section": "Reddit User Agreement if you live in the United States or outside the EEA, United Kingdom, and Switzerland \u203a 5. Your Content",
+            "start": 9052.0,
+            "end": 10820.0,
+            "score": 0.0827
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1173,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q37",
+        "split": "dev",
+        "type": "ambiguous",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 609,
+        "best_rerank": 0.9784,
+        "apps": [
+          "Telegram"
+        ],
+        "cache_hit": true,
+        "top": [
+          {
+            "id": "C1_struct:telegram__terms_of_service:0022",
+            "app": "Telegram",
+            "section": "General Questions \u203a Q: A bot or channel is infringing on my copyright. What do I do?",
+            "start": 29659.0,
+            "end": 30279.0,
+            "score": 0.9784
+          },
+          {
+            "id": "C1_struct:telegram__terms_of_service:0019",
+            "app": "Telegram",
+            "section": "General Questions \u203a Q: What are your thoughts on internet privacy?",
+            "start": 25881.0,
+            "end": 27144.0,
+            "score": 0.974
+          },
+          {
+            "id": "C1_struct:telegram__privacy_policy:0005",
+            "app": "Telegram",
+            "section": "3. What Personal Data We Use \u203a 3.3. Your Messages \u203a 3.3.4. Public Chats",
+            "start": 6970.0,
+            "end": 7695.0,
+            "score": 0.9424
+          },
+          {
+            "id": "C1_struct:telegram__privacy_policy:0000",
+            "app": "Telegram",
+            "section": "",
+            "start": 0.0,
+            "end": 1568.0,
+            "score": 0.9237
+          },
+          {
+            "id": "C1_struct:telegram__privacy_policy:0002",
+            "app": "Telegram",
+            "section": "3. What Personal Data We Use \u203a 3.1. Basic Account Data",
+            "start": 2783.0,
+            "end": 4319.0,
+            "score": 0.9017
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "hit@5": 0.0,
+        "mrr@10": 0.0,
+        "ctx_tokens@5": 1238,
+        "recall@budget": 0.0
+      }
+    ]
+  },
+  "C2_struct_path": {
+    "dev": {
+      "recall@1": 0.684,
+      "recall@3": 0.921,
+      "recall@5": 0.921,
+      "hit@5": 0.947,
+      "mrr@10": 0.833,
+      "ctx_tokens@5": 1389.053,
+      "correct_refusal": null,
+      "false_refusal": 0.0,
+      "retrieval_p50_ms": 1254,
+      "n": 19
+    },
+    "rows": [
+      {
+        "id": "q01",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1308,
+        "best_rerank": 0.9874,
+        "apps": [
+          "Instagram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:instagram__terms_of_service:0006",
+            "app": "Instagram",
+            "section": "4. Your Commitments",
+            "start": 6708.0,
+            "end": 8180.0,
+            "score": 0.9874
+          },
+          {
+            "id": "C2_struct_path:instagram__terms_of_service:0001",
+            "app": "Instagram",
+            "section": "1. The Instagram Service",
+            "start": 888.0,
+            "end": 2626.0,
+            "score": 0.0031
+          },
+          {
+            "id": "C2_struct_path:instagram__terms_of_service:0009",
+            "app": "Instagram",
+            "section": "4. Your Commitments",
+            "start": 10549.0,
+            "end": 11959.0,
+            "score": 0.0029
+          },
+          {
+            "id": "C2_struct_path:instagram__terms_of_service:0016",
+            "app": "Instagram",
+            "section": "7. Our Agreement and What Happens if We Disagree",
+            "start": 18653.0,
+            "end": 19968.0,
+            "score": 0.0027
+          },
+          {
+            "id": "C2_struct_path:instagram__privacy_policy:0027",
+            "app": "Instagram",
+            "section": "Highlights",
+            "start": 34737.0,
+            "end": 36436.0,
+            "score": 0.0026
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1598,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q03",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1231,
+        "best_rerank": 0.2415,
+        "apps": [
+          "WhatsApp"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:whatsapp__terms_of_service:0003",
+            "app": "WhatsApp",
+            "section": "About Our Services",
+            "start": 4167.0,
+            "end": 5533.0,
+            "score": 0.2415
+          },
+          {
+            "id": "C2_struct_path:whatsapp__privacy_policy:0000",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 0.0,
+            "end": 1601.0,
+            "score": 0.0152
+          },
+          {
+            "id": "C2_struct_path:whatsapp__terms_of_service:0000",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 0.0,
+            "end": 1029.0,
+            "score": 0.0133
+          },
+          {
+            "id": "C2_struct_path:whatsapp__terms_of_service:0016",
+            "app": "WhatsApp",
+            "section": "Other",
+            "start": 18351.0,
+            "end": 20020.0,
+            "score": 0.012
+          },
+          {
+            "id": "C2_struct_path:whatsapp__privacy_policy:0033",
+            "app": "WhatsApp",
+            "section": "Our Global Operations",
+            "start": 42025.0,
+            "end": 43859.0,
+            "score": 0.01
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1485,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q05",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1213,
+        "best_rerank": 0.1829,
+        "apps": [
+          "Netflix"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:netflix__privacy_policy:0021",
+            "app": "Netflix",
+            "section": "Section C: Access to Account and Profiles",
+            "start": 31140.0,
+            "end": 32903.0,
+            "score": 0.1829
+          },
+          {
+            "id": "C2_struct_path:netflix__privacy_policy:0028",
+            "app": "Netflix",
+            "section": "Section E: Other Important Privacy Disclosures",
+            "start": 40445.0,
+            "end": 41646.0,
+            "score": 0.089
+          },
+          {
+            "id": "C2_struct_path:netflix__terms_of_service:0002",
+            "app": "Netflix",
+            "section": "1. The Netflix Service",
+            "start": 1628.0,
+            "end": 3365.0,
+            "score": 0.0449
+          },
+          {
+            "id": "C2_struct_path:netflix__terms_of_service:0012",
+            "app": "Netflix",
+            "section": "3. Extra Members",
+            "start": 15848.0,
+            "end": 16862.0,
+            "score": 0.0375
+          },
+          {
+            "id": "C2_struct_path:netflix__privacy_policy:0031",
+            "app": "Netflix",
+            "section": "Sharing Functionality in our Service \u203a Changes to this Privacy Statement",
+            "start": 44526.0,
+            "end": 45872.0,
+            "score": 0.034
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.3333333333333333,
+        "ctx_tokens@5": 1371,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q07",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 922,
+        "best_rerank": 0.5532,
+        "apps": [
+          "Spotify"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:spotify__terms_of_service:0002",
+            "app": "Spotify",
+            "section": "Service provider",
+            "start": 1775.0,
+            "end": 3377.0,
+            "score": 0.5532
+          },
+          {
+            "id": "C2_struct_path:spotify__privacy_policy:0035",
+            "app": "Spotify",
+            "section": "9. Children",
+            "start": 41057.0,
+            "end": 42720.0,
+            "score": 0.3348
+          },
+          {
+            "id": "C2_struct_path:spotify__privacy_policy:0027",
+            "app": "Spotify",
+            "section": "Information we may disclose",
+            "start": 31034.0,
+            "end": 32399.0,
+            "score": 0.0663
+          },
+          {
+            "id": "C2_struct_path:spotify__privacy_policy:0009",
+            "app": "Spotify",
+            "section": "3. Personal data we collect about you",
+            "start": 11237.0,
+            "end": 12526.0,
+            "score": 0.0408
+          },
+          {
+            "id": "C2_struct_path:spotify__privacy_policy:0028",
+            "app": "Spotify",
+            "section": "Information we may disclose",
+            "start": 32399.0,
+            "end": 33869.0,
+            "score": 0.0383
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1592,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q09",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1254,
+        "best_rerank": 0.8899,
+        "apps": [
+          "Amazon"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:amazon__terms_of_service:0007",
+            "app": "Amazon",
+            "section": "INTELLECTUAL PROPERTY COMPLAINTS",
+            "start": 8140.0,
+            "end": 9288.0,
+            "score": 0.8899
+          },
+          {
+            "id": "C2_struct_path:amazon__terms_of_service:0010",
+            "app": "Amazon",
+            "section": "DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY",
+            "start": 11646.0,
+            "end": 12396.0,
+            "score": 0.0199
+          },
+          {
+            "id": "C2_struct_path:amazon__terms_of_service:0008",
+            "app": "Amazon",
+            "section": "PRICING",
+            "start": 9288.0,
+            "end": 10849.0,
+            "score": 0.0196
+          },
+          {
+            "id": "C2_struct_path:amazon__terms_of_service:0017",
+            "app": "Amazon",
+            "section": "APPLICABLE LAW",
+            "start": 20102.0,
+            "end": 21646.0,
+            "score": 0.0133
+          },
+          {
+            "id": "C2_struct_path:amazon__terms_of_service:0011",
+            "app": "Amazon",
+            "section": "DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY",
+            "start": 12396.0,
+            "end": 13356.0,
+            "score": 0.013
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1278,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q11",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1234,
+        "best_rerank": 0.8814,
+        "apps": [
+          "TikTok"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:tiktok__privacy_policy:0003",
+            "app": "TikTok",
+            "section": "Automatically Collected Information",
+            "start": 4188.0,
+            "end": 5642.0,
+            "score": 0.8814
+          },
+          {
+            "id": "C2_struct_path:tiktok__privacy_policy:0004",
+            "app": "TikTok",
+            "section": "Automatically Collected Information",
+            "start": 5642.0,
+            "end": 6910.0,
+            "score": 0.6209
+          },
+          {
+            "id": "C2_struct_path:tiktok__privacy_policy:0011",
+            "app": "TikTok",
+            "section": "Partners",
+            "start": 15053.0,
+            "end": 16708.0,
+            "score": 0.405
+          },
+          {
+            "id": "C2_struct_path:tiktok__privacy_policy:0001",
+            "app": "TikTok",
+            "section": "Information You Provide",
+            "start": 873.0,
+            "end": 2566.0,
+            "score": 0.2306
+          },
+          {
+            "id": "C2_struct_path:tiktok__privacy_policy:0028",
+            "app": "TikTok",
+            "section": "Your Consent",
+            "start": 33336.0,
+            "end": 35009.0,
+            "score": 0.1361
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1471,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q13",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1344,
+        "best_rerank": 0.0634,
+        "apps": [
+          "X (Twitter)"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:x__terms_of_service:0050",
+            "app": "X (Twitter)",
+            "section": "6. General",
+            "start": 58054.0,
+            "end": 59356.0,
+            "score": 0.0634
+          },
+          {
+            "id": "C2_struct_path:x__terms_of_service:0025",
+            "app": "X (Twitter)",
+            "section": "6. General",
+            "start": 28697.0,
+            "end": 29999.0,
+            "score": 0.0431
+          },
+          {
+            "id": "C2_struct_path:x__terms_of_service:0049",
+            "app": "X (Twitter)",
+            "section": "6. General",
+            "start": 56852.0,
+            "end": 58247.0,
+            "score": 0.022
+          },
+          {
+            "id": "C2_struct_path:x__terms_of_service:0051",
+            "app": "X (Twitter)",
+            "section": "6. General",
+            "start": 59356.0,
+            "end": 60666.0,
+            "score": 0.017
+          },
+          {
+            "id": "C2_struct_path:x__terms_of_service:0000",
+            "app": "X (Twitter)",
+            "section": "Summary of our Terms",
+            "start": 0.0,
+            "end": 1658.0,
+            "score": 0.0164
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1476,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q15",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1297,
+        "best_rerank": 0.5889,
+        "apps": [
+          "Zoom"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:zoom__terms_of_service:0011",
+            "app": "Zoom",
+            "section": "5. SYSTEM REQUIREMENTS; CHANGES",
+            "start": 12429.0,
+            "end": 12904.0,
+            "score": 0.5889
+          },
+          {
+            "id": "C2_struct_path:zoom__privacy_policy:0019",
+            "app": "Zoom",
+            "section": "Who Can See, Share, and Process My Personal Data When I Join Meetings and Use Other Zoom Products and Services?",
+            "start": 25768.0,
+            "end": 27399.0,
+            "score": 0.2839
+          },
+          {
+            "id": "C2_struct_path:zoom__privacy_policy:0018",
+            "app": "Zoom",
+            "section": "Who Can See, Share, and Process My Personal Data When I Join Meetings and Use Other Zoom Products and Services?",
+            "start": 24593.0,
+            "end": 25768.0,
+            "score": 0.1366
+          },
+          {
+            "id": "C2_struct_path:zoom__privacy_policy:0014",
+            "app": "Zoom",
+            "section": "Who Can See, Share, and Process My Personal Data When I Join Meetings and Use Other Zoom Products and Services?",
+            "start": 19374.0,
+            "end": 20998.0,
+            "score": 0.1348
+          },
+          {
+            "id": "C2_struct_path:zoom__privacy_policy:0038",
+            "app": "Zoom",
+            "section": "Who Can See, Share, and Process My Personal Data When I Join Meetings and Use Other Zoom Products and Services? \u203a California & Other U.S. State Privacy Rights",
+            "start": 47108.0,
+            "end": 48537.0,
+            "score": 0.1215
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1362,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q17",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1345,
+        "best_rerank": 0.9896,
+        "apps": [
+          "Discord"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:discord__terms_of_service:0002",
+            "app": "Discord",
+            "section": "Who we are",
+            "start": 2039.0,
+            "end": 3485.0,
+            "score": 0.9896
+          },
+          {
+            "id": "C2_struct_path:discord__privacy_policy:0003",
+            "app": "Discord",
+            "section": "The information we collect \u203a Information you provide to us",
+            "start": 4395.0,
+            "end": 5682.0,
+            "score": 0.0576
+          },
+          {
+            "id": "C2_struct_path:discord__privacy_policy:0019",
+            "app": "Discord",
+            "section": "How we disclose your information",
+            "start": 22213.0,
+            "end": 24060.0,
+            "score": 0.0333
+          },
+          {
+            "id": "C2_struct_path:discord__privacy_policy:0015",
+            "app": "Discord",
+            "section": "How we use your information \u203a To comply with our legal obligations",
+            "start": 18746.0,
+            "end": 20335.0,
+            "score": 0.0199
+          },
+          {
+            "id": "C2_struct_path:discord__privacy_policy:0012",
+            "app": "Discord",
+            "section": "How we use your information \u203a For our legitimate business interests",
+            "start": 15363.0,
+            "end": 16617.0,
+            "score": 0.0178
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1489,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q19",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1259,
+        "best_rerank": 0.5041,
+        "apps": [
+          "Pinterest"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:pinterest__privacy_policy:0008",
+            "app": "Pinterest",
+            "section": "How we use the info we collect",
+            "start": 10519.0,
+            "end": 12025.0,
+            "score": 0.5041
+          },
+          {
+            "id": "C2_struct_path:pinterest__privacy_policy:0004",
+            "app": "Pinterest",
+            "section": "2. We also get technical information through our Services",
+            "start": 5654.0,
+            "end": 6710.0,
+            "score": 0.4559
+          },
+          {
+            "id": "C2_struct_path:pinterest__privacy_policy:0010",
+            "app": "Pinterest",
+            "section": "We also use your information to personalize the ads you see",
+            "start": 13099.0,
+            "end": 14695.0,
+            "score": 0.3235
+          },
+          {
+            "id": "C2_struct_path:pinterest__privacy_policy:0026",
+            "app": "Pinterest",
+            "section": "Your Rights and Choices",
+            "start": 33000.0,
+            "end": 34603.0,
+            "score": 0.2304
+          },
+          {
+            "id": "C2_struct_path:pinterest__privacy_policy:0002",
+            "app": "Pinterest",
+            "section": "1. When you give it to us or give us permission to obtain it",
+            "start": 2835.0,
+            "end": 4160.0,
+            "score": 0.2098
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1473,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q21",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1207,
+        "best_rerank": 0.8425,
+        "apps": [
+          "Spotify"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:spotify__privacy_policy:0004",
+            "app": "Spotify",
+            "section": "2. Your personal data rights and controls",
+            "start": 4825.0,
+            "end": 6187.0,
+            "score": 0.8425
+          },
+          {
+            "id": "C2_struct_path:spotify__privacy_policy:0006",
+            "app": "Spotify",
+            "section": "Verifying requests, generally",
+            "start": 7585.0,
+            "end": 8857.0,
+            "score": 0.7383
+          },
+          {
+            "id": "C2_struct_path:spotify__privacy_policy:0031",
+            "app": "Spotify",
+            "section": "6. Data retention",
+            "start": 36413.0,
+            "end": 37865.0,
+            "score": 0.6094
+          },
+          {
+            "id": "C2_struct_path:spotify__privacy_policy:0032",
+            "app": "Spotify",
+            "section": "6. Data retention",
+            "start": 37808.0,
+            "end": 39036.0,
+            "score": 0.4497
+          },
+          {
+            "id": "C2_struct_path:spotify__privacy_policy:0036",
+            "app": "Spotify",
+            "section": "11. Privacy Request Metrics",
+            "start": 42720.0,
+            "end": 43794.0,
+            "score": 0.2736
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1389,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q23",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1216,
+        "best_rerank": 0.7063,
+        "apps": [
+          "Instagram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:instagram__privacy_policy:0008",
+            "app": "Instagram",
+            "section": "Highlights",
+            "start": 9200.0,
+            "end": 10546.0,
+            "score": 0.7063
+          },
+          {
+            "id": "C2_struct_path:instagram__terms_of_service:0013",
+            "app": "Instagram",
+            "section": "6. Content Removal and Disabling or Terminating Your Account",
+            "start": 15091.0,
+            "end": 16639.0,
+            "score": 0.6067
+          },
+          {
+            "id": "C2_struct_path:instagram__privacy_policy:0009",
+            "app": "Instagram",
+            "section": "Highlights",
+            "start": 10546.0,
+            "end": 12269.0,
+            "score": 0.4474
+          },
+          {
+            "id": "C2_struct_path:instagram__terms_of_service:0012",
+            "app": "Instagram",
+            "section": "6. Content Removal and Disabling or Terminating Your Account",
+            "start": 13675.0,
+            "end": 15309.0,
+            "score": 0.3151
+          },
+          {
+            "id": "C2_struct_path:instagram__terms_of_service:0014",
+            "app": "Instagram",
+            "section": "6. Content Removal and Disabling or Terminating Your Account",
+            "start": 16639.0,
+            "end": 17292.0,
+            "score": 0.3044
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1415,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q25",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 2007,
+        "best_rerank": 0.024,
+        "apps": [
+          "Netflix",
+          "Spotify"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:netflix__terms_of_service:0010",
+            "app": "Netflix",
+            "section": "2. Subscription Terms",
+            "start": 13538.0,
+            "end": 14320.0,
+            "score": 0.0083
+          },
+          {
+            "id": "C2_struct_path:spotify__terms_of_service:0009",
+            "app": "Spotify",
+            "section": "Price and tax changes",
+            "start": 9577.0,
+            "end": 10851.0,
+            "score": 0.024
+          },
+          {
+            "id": "C2_struct_path:netflix__terms_of_service:0002",
+            "app": "Netflix",
+            "section": "1. The Netflix Service",
+            "start": 1628.0,
+            "end": 3365.0,
+            "score": 0.0023
+          },
+          {
+            "id": "C2_struct_path:spotify__terms_of_service:0036",
+            "app": "Spotify",
+            "section": "Arbitration rules and fees",
+            "start": 40336.0,
+            "end": 41485.0,
+            "score": 0.0034
+          },
+          {
+            "id": "C2_struct_path:netflix__terms_of_service:0008",
+            "app": "Netflix",
+            "section": "2. Subscription Terms",
+            "start": 10700.0,
+            "end": 12386.0,
+            "score": 0.0013
+          }
+        ],
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1304,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q27",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 2384,
+        "best_rerank": 0.3014,
+        "apps": [
+          "TikTok",
+          "Snapchat"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:tiktok__terms_of_service:0010",
+            "app": "TikTok",
+            "section": "4.3 Minimum age",
+            "start": 8769.0,
+            "end": 9664.0,
+            "score": 0.3014
+          },
+          {
+            "id": "C2_struct_path:snapchat__privacy_policy:0028",
+            "app": "Snapchat",
+            "section": "Our audience",
+            "start": 33331.0,
+            "end": 34965.0,
+            "score": 0.2103
+          },
+          {
+            "id": "C2_struct_path:tiktok__privacy_policy:0037",
+            "app": "TikTok",
+            "section": "Younger Users",
+            "start": 45746.0,
+            "end": 47218.0,
+            "score": 0.0989
+          },
+          {
+            "id": "C2_struct_path:snapchat__terms_of_service:0002",
+            "app": "Snapchat",
+            "section": "Welcome! \u203a 1. Who can Use the Services",
+            "start": 2891.0,
+            "end": 3685.0,
+            "score": 0.1164
+          },
+          {
+            "id": "C2_struct_path:tiktok__privacy_policy:0023",
+            "app": "TikTok",
+            "section": "Protect the Platform and defend legal rights",
+            "start": 28390.0,
+            "end": 29869.0,
+            "score": 0.0233
+          }
+        ],
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1357,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q29",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1172,
+        "best_rerank": 0.3871,
+        "apps": [
+          "X (Twitter)"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:x__privacy_policy:0013",
+            "app": "X (Twitter)",
+            "section": "Before you scroll, read this \u203a 3. Sharing Information",
+            "start": 16825.0,
+            "end": 17977.0,
+            "score": 0.3871
+          },
+          {
+            "id": "C2_struct_path:x__privacy_policy:0008",
+            "app": "X (Twitter)",
+            "section": "Before you scroll, read this \u203a 2. How We Use Information",
+            "start": 10362.0,
+            "end": 11827.0,
+            "score": 0.2302
+          },
+          {
+            "id": "C2_struct_path:x__terms_of_service:0037",
+            "app": "X (Twitter)",
+            "section": "Your Rights and Grant of Rights in the Content",
+            "start": 42749.0,
+            "end": 44116.0,
+            "score": 0.0784
+          },
+          {
+            "id": "C2_struct_path:x__terms_of_service:0009",
+            "app": "X (Twitter)",
+            "section": "Your Rights and Grant of Rights in the Content",
+            "start": 11159.0,
+            "end": 12838.0,
+            "score": 0.0494
+          },
+          {
+            "id": "C2_struct_path:x__privacy_policy:0021",
+            "app": "X (Twitter)",
+            "section": "Before you scroll, read this \u203a 6. Your Rights And Ours",
+            "start": 25644.0,
+            "end": 26839.0,
+            "score": 0.0023
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1399,
+        "recall@budget": 0.5
+      },
+      {
+        "id": "q31",
+        "split": "dev",
+        "type": "exact_term",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1397,
+        "best_rerank": 0.9942,
+        "apps": [
+          "Telegram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:telegram__terms_of_service:0060",
+            "app": "Telegram",
+            "section": "Stars, Gifts and Payments \u203a Q: What are Telegram Stars?",
+            "start": 68154.0,
+            "end": 68975.0,
+            "score": 0.9942
+          },
+          {
+            "id": "C2_struct_path:telegram__terms_of_service:0063",
+            "app": "Telegram",
+            "section": "Stars, Gifts and Payments \u203a Q: How do I buy or sell collectible gifts?",
+            "start": 71129.0,
+            "end": 72068.0,
+            "score": 0.9358
+          },
+          {
+            "id": "C2_struct_path:telegram__terms_of_service:0020",
+            "app": "Telegram",
+            "section": "General Questions \u203a Q: How does Telegram make money?",
+            "start": 24343.0,
+            "end": 25881.0,
+            "score": 0.8598
+          },
+          {
+            "id": "C2_struct_path:telegram__terms_of_service:0062",
+            "app": "Telegram",
+            "section": "Stars, Gifts and Payments \u203a Q: What are collectible gifts?",
+            "start": 69901.0,
+            "end": 71129.0,
+            "score": 0.8561
+          },
+          {
+            "id": "C2_struct_path:telegram__terms_of_service:0064",
+            "app": "Telegram",
+            "section": "Stars, Gifts and Payments \u203a Q: What are Star Messages?",
+            "start": 72068.0,
+            "end": 73514.0,
+            "score": 0.78
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1379,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q33",
+        "split": "dev",
+        "type": "exact_term",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1197,
+        "best_rerank": 0.986,
+        "apps": [
+          "LinkedIn"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:linkedin__terms_of_service:0010",
+            "app": "LinkedIn",
+            "section": "2. SALES SERVICES",
+            "start": 12720.0,
+            "end": 13399.0,
+            "score": 0.986
+          },
+          {
+            "id": "C2_struct_path:linkedin__privacy_policy:0025",
+            "app": "LinkedIn",
+            "section": "4.  3. How We Share Information \u203a 3.1 Our Services \u203a Enterprise Accounts",
+            "start": 29233.0,
+            "end": 30481.0,
+            "score": 0.7569
+          },
+          {
+            "id": "C2_struct_path:linkedin__privacy_policy:0013",
+            "app": "LinkedIn",
+            "section": "3.  2. How We Use Your Data \u203a 2.2 Premium Services",
+            "start": 17719.0,
+            "end": 18877.0,
+            "score": 0.5657
+          },
+          {
+            "id": "C2_struct_path:linkedin__terms_of_service:0019",
+            "app": "LinkedIn",
+            "section": "5. ADDITIONAL REQUIREMENTS",
+            "start": 24776.0,
+            "end": 26222.0,
+            "score": 0.3971
+          },
+          {
+            "id": "C2_struct_path:linkedin__terms_of_service:0002",
+            "app": "LinkedIn",
+            "section": "1.2. Recruiter Professional",
+            "start": 1988.0,
+            "end": 3467.0,
+            "score": 0.0598
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1226,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q35",
+        "split": "dev",
+        "type": "ambiguous",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1247,
+        "best_rerank": 0.3835,
+        "apps": [
+          "Reddit"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:reddit__privacy_policy:0017",
+            "app": "Reddit",
+            "section": "Your Rights and Choices",
+            "start": 22620.0,
+            "end": 24007.0,
+            "score": 0.3835
+          },
+          {
+            "id": "C2_struct_path:reddit__terms_of_service:0024",
+            "app": "Reddit",
+            "section": "Reddit User Agreement if you live in the United States or outside the EEA, United Kingdom, and Switzerland \u203a 17. Termination",
+            "start": 25689.0,
+            "end": 26471.0,
+            "score": 0.3437
+          },
+          {
+            "id": "C2_struct_path:reddit__terms_of_service:0046",
+            "app": "Reddit",
+            "section": "Reddit User Agreement if you live in the EEA, United Kingdom, or Switzerland \u203a 17. Termination",
+            "start": 49741.0,
+            "end": 50507.0,
+            "score": 0.3232
+          },
+          {
+            "id": "C2_struct_path:reddit__terms_of_service:0034",
+            "app": "Reddit",
+            "section": "Reddit User Agreement if you live in the EEA, United Kingdom, or Switzerland \u203a 5. Your Content",
+            "start": 36523.0,
+            "end": 37510.0,
+            "score": 0.2055
+          },
+          {
+            "id": "C2_struct_path:reddit__terms_of_service:0009",
+            "app": "Reddit",
+            "section": "Reddit User Agreement if you live in the United States or outside the EEA, United Kingdom, and Switzerland \u203a 5. Your Content",
+            "start": 10205.0,
+            "end": 11009.0,
+            "score": 0.1463
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1090,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q37",
+        "split": "dev",
+        "type": "ambiguous",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1256,
+        "best_rerank": 0.9812,
+        "apps": [
+          "Telegram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "C2_struct_path:telegram__terms_of_service:0021",
+            "app": "Telegram",
+            "section": "General Questions \u203a Q: What are your thoughts on internet privacy?",
+            "start": 25881.0,
+            "end": 27144.0,
+            "score": 0.9812
+          },
+          {
+            "id": "C2_struct_path:telegram__privacy_policy:0005",
+            "app": "Telegram",
+            "section": "3. What Personal Data We Use \u203a 3.3. Your Messages \u203a 3.3.4. Public Chats",
+            "start": 6970.0,
+            "end": 7695.0,
+            "score": 0.9297
+          },
+          {
+            "id": "C2_struct_path:telegram__privacy_policy:0000",
+            "app": "Telegram",
+            "section": "",
+            "start": 0.0,
+            "end": 1568.0,
+            "score": 0.9232
+          },
+          {
+            "id": "C2_struct_path:telegram__privacy_policy:0012",
+            "app": "Telegram",
+            "section": "5. Processing Your Personal Data \u203a 5.6. No Ads Based on Contents of Chats or Contact Lists",
+            "start": 13864.0,
+            "end": 14763.0,
+            "score": 0.9043
+          },
+          {
+            "id": "C2_struct_path:telegram__terms_of_service:0067",
+            "app": "Telegram",
+            "section": "Security \u203a Q: Can Telegram protect me against everything?",
+            "start": 76392.0,
+            "end": 77426.0,
+            "score": 0.8751
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "hit@5": 0.0,
+        "mrr@10": 0.0,
+        "ctx_tokens@5": 1238,
+        "recall@budget": 0.0
+      }
+    ]
+  },
+  "D_semantic": {
+    "dev": {
+      "recall@1": 0.789,
+      "recall@3": 0.921,
+      "recall@5": 0.921,
+      "hit@5": 0.947,
+      "mrr@10": 0.895,
+      "ctx_tokens@5": 1447.842,
+      "correct_refusal": null,
+      "false_refusal": 0.0,
+      "retrieval_p50_ms": 1262,
+      "n": 19
+    },
+    "rows": [
+      {
+        "id": "q01",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1449,
+        "best_rerank": 0.9849,
+        "apps": [
+          "Instagram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:instagram__terms_of_service:0006",
+            "app": "Instagram",
+            "section": "",
+            "start": 6715.0,
+            "end": 8386.0,
+            "score": 0.9849
+          },
+          {
+            "id": "D_semantic:instagram__terms_of_service:0018",
+            "app": "Instagram",
+            "section": "",
+            "start": 20358.0,
+            "end": 22054.0,
+            "score": 0.0051
+          },
+          {
+            "id": "D_semantic:instagram__terms_of_service:0008",
+            "app": "Instagram",
+            "section": "",
+            "start": 10181.0,
+            "end": 11808.0,
+            "score": 0.0039
+          },
+          {
+            "id": "D_semantic:instagram__terms_of_service:0017",
+            "app": "Instagram",
+            "section": "",
+            "start": 18823.0,
+            "end": 20357.0,
+            "score": 0.0036
+          },
+          {
+            "id": "D_semantic:instagram__terms_of_service:0000",
+            "app": "Instagram",
+            "section": "",
+            "start": 0.0,
+            "end": 1185.0,
+            "score": 0.0035
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1602,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q03",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1331,
+        "best_rerank": 0.343,
+        "apps": [
+          "WhatsApp"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:whatsapp__terms_of_service:0004",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 4167.0,
+            "end": 5892.0,
+            "score": 0.343
+          },
+          {
+            "id": "D_semantic:whatsapp__terms_of_service:0001",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 15.0,
+            "end": 1654.0,
+            "score": 0.0208
+          },
+          {
+            "id": "D_semantic:whatsapp__terms_of_service:0016",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 19612.0,
+            "end": 21148.0,
+            "score": 0.0132
+          },
+          {
+            "id": "D_semantic:whatsapp__privacy_policy:0001",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 15.0,
+            "end": 1627.0,
+            "score": 0.0116
+          },
+          {
+            "id": "D_semantic:whatsapp__terms_of_service:0010",
+            "app": "WhatsApp",
+            "section": "",
+            "start": 13210.0,
+            "end": 14694.0,
+            "score": 0.0071
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1598,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q05",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1202,
+        "best_rerank": 0.3331,
+        "apps": [
+          "Netflix"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:netflix__terms_of_service:0002",
+            "app": "Netflix",
+            "section": "",
+            "start": 2530.0,
+            "end": 3850.0,
+            "score": 0.3331
+          },
+          {
+            "id": "D_semantic:netflix__privacy_policy:0025",
+            "app": "Netflix",
+            "section": "",
+            "start": 31186.0,
+            "end": 32925.0,
+            "score": 0.1722
+          },
+          {
+            "id": "D_semantic:netflix__privacy_policy:0032",
+            "app": "Netflix",
+            "section": "",
+            "start": 40459.0,
+            "end": 41334.0,
+            "score": 0.0589
+          },
+          {
+            "id": "D_semantic:netflix__terms_of_service:0013",
+            "app": "Netflix",
+            "section": "",
+            "start": 15851.0,
+            "end": 16868.0,
+            "score": 0.0296
+          },
+          {
+            "id": "D_semantic:netflix__terms_of_service:0012",
+            "app": "Netflix",
+            "section": "",
+            "start": 14347.0,
+            "end": 15849.0,
+            "score": 0.0255
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1229,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q07",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1325,
+        "best_rerank": 0.628,
+        "apps": [
+          "Spotify"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:spotify__terms_of_service:0004",
+            "app": "Spotify",
+            "section": "",
+            "start": 1797.0,
+            "end": 2902.0,
+            "score": 0.628
+          },
+          {
+            "id": "D_semantic:spotify__privacy_policy:0036",
+            "app": "Spotify",
+            "section": "",
+            "start": 41074.0,
+            "end": 42727.0,
+            "score": 0.3648
+          },
+          {
+            "id": "D_semantic:spotify__privacy_policy:0010",
+            "app": "Spotify",
+            "section": "",
+            "start": 10298.0,
+            "end": 11883.0,
+            "score": 0.1324
+          },
+          {
+            "id": "D_semantic:spotify__privacy_policy:0015",
+            "app": "Spotify",
+            "section": "",
+            "start": 16974.0,
+            "end": 18635.0,
+            "score": 0.0837
+          },
+          {
+            "id": "D_semantic:spotify__privacy_policy:0011",
+            "app": "Spotify",
+            "section": "",
+            "start": 11884.0,
+            "end": 12999.0,
+            "score": 0.0764
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1510,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q09",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1255,
+        "best_rerank": 0.9438,
+        "apps": [
+          "Amazon"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:amazon__terms_of_service:0007",
+            "app": "Amazon",
+            "section": "",
+            "start": 8724.0,
+            "end": 10104.0,
+            "score": 0.9438
+          },
+          {
+            "id": "D_semantic:amazon__terms_of_service:0006",
+            "app": "Amazon",
+            "section": "",
+            "start": 6998.0,
+            "end": 8723.0,
+            "score": 0.0814
+          },
+          {
+            "id": "D_semantic:amazon__terms_of_service:0011",
+            "app": "Amazon",
+            "section": "",
+            "start": 11990.0,
+            "end": 13367.0,
+            "score": 0.0241
+          },
+          {
+            "id": "D_semantic:amazon__terms_of_service:0016",
+            "app": "Amazon",
+            "section": "",
+            "start": 19543.0,
+            "end": 21264.0,
+            "score": 0.0137
+          },
+          {
+            "id": "D_semantic:amazon__terms_of_service:0012",
+            "app": "Amazon",
+            "section": "",
+            "start": 13369.0,
+            "end": 14896.0,
+            "score": 0.0091
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1598,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q11",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1245,
+        "best_rerank": 0.9425,
+        "apps": [
+          "TikTok"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:tiktok__privacy_policy:0004",
+            "app": "TikTok",
+            "section": "",
+            "start": 4229.0,
+            "end": 5288.0,
+            "score": 0.9425
+          },
+          {
+            "id": "D_semantic:tiktok__privacy_policy:0005",
+            "app": "TikTok",
+            "section": "",
+            "start": 5289.0,
+            "end": 6995.0,
+            "score": 0.312
+          },
+          {
+            "id": "D_semantic:tiktok__privacy_policy:0026",
+            "app": "TikTok",
+            "section": "",
+            "start": 34575.0,
+            "end": 36506.0,
+            "score": 0.3108
+          },
+          {
+            "id": "D_semantic:tiktok__privacy_policy:0002",
+            "app": "TikTok",
+            "section": "",
+            "start": 700.0,
+            "end": 2396.0,
+            "score": 0.181
+          },
+          {
+            "id": "D_semantic:tiktok__privacy_policy:0010",
+            "app": "TikTok",
+            "section": "",
+            "start": 14081.0,
+            "end": 16065.0,
+            "score": 0.084
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1561,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q13",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1277,
+        "best_rerank": 0.0448,
+        "apps": [
+          "X (Twitter)"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:x__terms_of_service:0047",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 58247.0,
+            "end": 59885.0,
+            "score": 0.0448
+          },
+          {
+            "id": "D_semantic:x__terms_of_service:0023",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 29166.0,
+            "end": 30806.0,
+            "score": 0.0358
+          },
+          {
+            "id": "D_semantic:x__terms_of_service:0046",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 56859.0,
+            "end": 58246.0,
+            "score": 0.0146
+          },
+          {
+            "id": "D_semantic:x__terms_of_service:0002",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 3321.0,
+            "end": 4957.0,
+            "score": 0.0088
+          },
+          {
+            "id": "D_semantic:x__terms_of_service:0000",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 0.0,
+            "end": 1695.0,
+            "score": 0.0084
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1633,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q15",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1205,
+        "best_rerank": 0.7227,
+        "apps": [
+          "Zoom"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:zoom__terms_of_service:0013",
+            "app": "Zoom",
+            "section": "",
+            "start": 12436.0,
+            "end": 12910.0,
+            "score": 0.7227
+          },
+          {
+            "id": "D_semantic:zoom__privacy_policy:0008",
+            "app": "Zoom",
+            "section": "",
+            "start": 11911.0,
+            "end": 13734.0,
+            "score": 0.3189
+          },
+          {
+            "id": "D_semantic:zoom__privacy_policy:0017",
+            "app": "Zoom",
+            "section": "",
+            "start": 26280.0,
+            "end": 27958.0,
+            "score": 0.1296
+          },
+          {
+            "id": "D_semantic:zoom__privacy_policy:0002",
+            "app": "Zoom",
+            "section": "",
+            "start": 3727.0,
+            "end": 5569.0,
+            "score": 0.1294
+          },
+          {
+            "id": "D_semantic:zoom__privacy_policy:0012",
+            "app": "Zoom",
+            "section": "",
+            "start": 18816.0,
+            "end": 20622.0,
+            "score": 0.1219
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1477,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q17",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1241,
+        "best_rerank": 0.9873,
+        "apps": [
+          "Discord"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:discord__terms_of_service:0007",
+            "app": "Discord",
+            "section": "",
+            "start": 2317.0,
+            "end": 4044.0,
+            "score": 0.9873
+          },
+          {
+            "id": "D_semantic:discord__privacy_policy:0005",
+            "app": "Discord",
+            "section": "",
+            "start": 3874.0,
+            "end": 5681.0,
+            "score": 0.0514
+          },
+          {
+            "id": "D_semantic:discord__terms_of_service:0006",
+            "app": "Discord",
+            "section": "",
+            "start": 2054.0,
+            "end": 2315.0,
+            "score": 0.0345
+          },
+          {
+            "id": "D_semantic:discord__privacy_policy:0018",
+            "app": "Discord",
+            "section": "",
+            "start": 21858.0,
+            "end": 23786.0,
+            "score": 0.0225
+          },
+          {
+            "id": "D_semantic:discord__terms_of_service:0010",
+            "app": "Discord",
+            "section": "",
+            "start": 7585.0,
+            "end": 9355.0,
+            "score": 0.0188
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1462,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q19",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1293,
+        "best_rerank": 0.5981,
+        "apps": [
+          "Pinterest"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:pinterest__privacy_policy:0004",
+            "app": "Pinterest",
+            "section": "",
+            "start": 5654.0,
+            "end": 6571.0,
+            "score": 0.5981
+          },
+          {
+            "id": "D_semantic:pinterest__privacy_policy:0011",
+            "app": "Pinterest",
+            "section": "",
+            "start": 13217.0,
+            "end": 14773.0,
+            "score": 0.4256
+          },
+          {
+            "id": "D_semantic:pinterest__privacy_policy:0030",
+            "app": "Pinterest",
+            "section": "",
+            "start": 37340.0,
+            "end": 38953.0,
+            "score": 0.366
+          },
+          {
+            "id": "D_semantic:pinterest__privacy_policy:0009",
+            "app": "Pinterest",
+            "section": "",
+            "start": 9714.0,
+            "end": 11474.0,
+            "score": 0.292
+          },
+          {
+            "id": "D_semantic:pinterest__privacy_policy:0026",
+            "app": "Pinterest",
+            "section": "",
+            "start": 32156.0,
+            "end": 33825.0,
+            "score": 0.2583
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1501,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q21",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1215,
+        "best_rerank": 0.8433,
+        "apps": [
+          "Spotify"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:spotify__privacy_policy:0006",
+            "app": "Spotify",
+            "section": "",
+            "start": 4731.0,
+            "end": 6007.0,
+            "score": 0.8433
+          },
+          {
+            "id": "D_semantic:spotify__privacy_policy:0008",
+            "app": "Spotify",
+            "section": "",
+            "start": 7620.0,
+            "end": 8706.0,
+            "score": 0.7308
+          },
+          {
+            "id": "D_semantic:spotify__privacy_policy:0031",
+            "app": "Spotify",
+            "section": "",
+            "start": 36420.0,
+            "end": 37993.0,
+            "score": 0.6102
+          },
+          {
+            "id": "D_semantic:spotify__privacy_policy:0007",
+            "app": "Spotify",
+            "section": "",
+            "start": 6008.0,
+            "end": 7618.0,
+            "score": 0.3444
+          },
+          {
+            "id": "D_semantic:spotify__privacy_policy:0032",
+            "app": "Spotify",
+            "section": "",
+            "start": 37994.0,
+            "end": 39042.0,
+            "score": 0.2835
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1347,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q23",
+        "split": "dev",
+        "type": "single",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1402,
+        "best_rerank": 0.6604,
+        "apps": [
+          "Instagram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:instagram__privacy_policy:0009",
+            "app": "Instagram",
+            "section": "",
+            "start": 9200.0,
+            "end": 9601.0,
+            "score": 0.6604
+          },
+          {
+            "id": "D_semantic:instagram__terms_of_service:0013",
+            "app": "Instagram",
+            "section": "",
+            "start": 15756.0,
+            "end": 16354.0,
+            "score": 0.4446
+          },
+          {
+            "id": "D_semantic:instagram__terms_of_service:0012",
+            "app": "Instagram",
+            "section": "",
+            "start": 14201.0,
+            "end": 15750.0,
+            "score": 0.4233
+          },
+          {
+            "id": "D_semantic:instagram__terms_of_service:0014",
+            "app": "Instagram",
+            "section": "",
+            "start": 16363.0,
+            "end": 17298.0,
+            "score": 0.39
+          },
+          {
+            "id": "D_semantic:instagram__privacy_policy:0013",
+            "app": "Instagram",
+            "section": "",
+            "start": 10551.0,
+            "end": 12267.0,
+            "score": 0.3451
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1045,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q25",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 2092,
+        "best_rerank": 0.0182,
+        "apps": [
+          "Netflix",
+          "Spotify"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:netflix__terms_of_service:0010",
+            "app": "Netflix",
+            "section": "",
+            "start": 13588.0,
+            "end": 14326.0,
+            "score": 0.004
+          },
+          {
+            "id": "D_semantic:spotify__terms_of_service:0010",
+            "app": "Spotify",
+            "section": "",
+            "start": 9824.0,
+            "end": 10420.0,
+            "score": 0.0182
+          },
+          {
+            "id": "D_semantic:netflix__terms_of_service:0009",
+            "app": "Netflix",
+            "section": "",
+            "start": 11834.0,
+            "end": 13587.0,
+            "score": 0.0024
+          },
+          {
+            "id": "D_semantic:spotify__terms_of_service:0033",
+            "app": "Spotify",
+            "section": "",
+            "start": 39147.0,
+            "end": 40788.0,
+            "score": 0.0087
+          },
+          {
+            "id": "D_semantic:netflix__terms_of_service:0007",
+            "app": "Netflix",
+            "section": "",
+            "start": 8311.0,
+            "end": 10071.0,
+            "score": 0.0019
+          }
+        ],
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1252,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q27",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 2392,
+        "best_rerank": 0.4419,
+        "apps": [
+          "TikTok",
+          "Snapchat"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:tiktok__terms_of_service:0006",
+            "app": "TikTok",
+            "section": "",
+            "start": 8606.0,
+            "end": 10125.0,
+            "score": 0.4419
+          },
+          {
+            "id": "D_semantic:snapchat__privacy_policy:0028",
+            "app": "Snapchat",
+            "section": "",
+            "start": 33331.0,
+            "end": 34244.0,
+            "score": 0.2546
+          },
+          {
+            "id": "D_semantic:tiktok__privacy_policy:0037",
+            "app": "TikTok",
+            "section": "",
+            "start": 44669.0,
+            "end": 46389.0,
+            "score": 0.0909
+          },
+          {
+            "id": "D_semantic:snapchat__terms_of_service:0002",
+            "app": "Snapchat",
+            "section": "",
+            "start": 2891.0,
+            "end": 4394.0,
+            "score": 0.0993
+          },
+          {
+            "id": "D_semantic:tiktok__privacy_policy:0020",
+            "app": "TikTok",
+            "section": "",
+            "start": 29562.0,
+            "end": 31177.0,
+            "score": 0.0473
+          }
+        ],
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1528,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q29",
+        "split": "dev",
+        "type": "compare",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1259,
+        "best_rerank": 0.3116,
+        "apps": [
+          "X (Twitter)"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:x__privacy_policy:0011",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 16244.0,
+            "end": 17994.0,
+            "score": 0.3116
+          },
+          {
+            "id": "D_semantic:x__privacy_policy:0007",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 10369.0,
+            "end": 12116.0,
+            "score": 0.1722
+          },
+          {
+            "id": "D_semantic:x__terms_of_service:0035",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 42749.0,
+            "end": 44390.0,
+            "score": 0.0947
+          },
+          {
+            "id": "D_semantic:x__terms_of_service:0009",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 10867.0,
+            "end": 12480.0,
+            "score": 0.0836
+          },
+          {
+            "id": "D_semantic:x__privacy_policy:0012",
+            "app": "X (Twitter)",
+            "section": "",
+            "start": 17995.0,
+            "end": 19648.0,
+            "score": 0.0029
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "hit@5": 1.0,
+        "mrr@10": 0.5,
+        "ctx_tokens@5": 1653,
+        "recall@budget": 0.5
+      },
+      {
+        "id": "q31",
+        "split": "dev",
+        "type": "exact_term",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1219,
+        "best_rerank": 0.9933,
+        "apps": [
+          "Telegram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:telegram__terms_of_service:0069",
+            "app": "Telegram",
+            "section": "",
+            "start": 68017.0,
+            "end": 69447.0,
+            "score": 0.9933
+          },
+          {
+            "id": "D_semantic:telegram__terms_of_service:0071",
+            "app": "Telegram",
+            "section": "",
+            "start": 70936.0,
+            "end": 72075.0,
+            "score": 0.9373
+          },
+          {
+            "id": "D_semantic:telegram__terms_of_service:0022",
+            "app": "Telegram",
+            "section": "",
+            "start": 24343.0,
+            "end": 26016.0,
+            "score": 0.8267
+          },
+          {
+            "id": "D_semantic:telegram__terms_of_service:0070",
+            "app": "Telegram",
+            "section": "",
+            "start": 69449.0,
+            "end": 70934.0,
+            "score": 0.7713
+          },
+          {
+            "id": "D_semantic:telegram__terms_of_service:0000",
+            "app": "Telegram",
+            "section": "",
+            "start": 0.0,
+            "end": 1665.0,
+            "score": 0.6406
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1615,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q33",
+        "split": "dev",
+        "type": "exact_term",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1315,
+        "best_rerank": 0.9808,
+        "apps": [
+          "LinkedIn"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:linkedin__terms_of_service:0011",
+            "app": "LinkedIn",
+            "section": "",
+            "start": 12727.0,
+            "end": 13379.0,
+            "score": 0.9808
+          },
+          {
+            "id": "D_semantic:linkedin__privacy_policy:0028",
+            "app": "LinkedIn",
+            "section": "",
+            "start": 29687.0,
+            "end": 31436.0,
+            "score": 0.6084
+          },
+          {
+            "id": "D_semantic:linkedin__privacy_policy:0017",
+            "app": "LinkedIn",
+            "section": "",
+            "start": 17719.0,
+            "end": 18899.0,
+            "score": 0.5142
+          },
+          {
+            "id": "D_semantic:linkedin__terms_of_service:0020",
+            "app": "LinkedIn",
+            "section": "",
+            "start": 24783.0,
+            "end": 26222.0,
+            "score": 0.3214
+          },
+          {
+            "id": "D_semantic:linkedin__terms_of_service:0002",
+            "app": "LinkedIn",
+            "section": "",
+            "start": 2138.0,
+            "end": 3861.0,
+            "score": 0.0759
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1303,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q35",
+        "split": "dev",
+        "type": "ambiguous",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1262,
+        "best_rerank": 0.3019,
+        "apps": [
+          "Reddit"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:reddit__privacy_policy:0019",
+            "app": "Reddit",
+            "section": "",
+            "start": 22792.0,
+            "end": 24485.0,
+            "score": 0.3019
+          },
+          {
+            "id": "D_semantic:reddit__terms_of_service:0020",
+            "app": "Reddit",
+            "section": "",
+            "start": 25699.0,
+            "end": 27420.0,
+            "score": 0.2232
+          },
+          {
+            "id": "D_semantic:reddit__terms_of_service:0040",
+            "app": "Reddit",
+            "section": "",
+            "start": 49751.0,
+            "end": 51456.0,
+            "score": 0.2229
+          },
+          {
+            "id": "D_semantic:reddit__terms_of_service:0028",
+            "app": "Reddit",
+            "section": "",
+            "start": 36336.0,
+            "end": 37518.0,
+            "score": 0.2162
+          },
+          {
+            "id": "D_semantic:reddit__terms_of_service:0008",
+            "app": "Reddit",
+            "section": "",
+            "start": 10018.0,
+            "end": 11017.0,
+            "score": 0.133
+          }
+        ],
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0,
+        "ctx_tokens@5": 1469,
+        "recall@budget": 1.0
+      },
+      {
+        "id": "q37",
+        "split": "dev",
+        "type": "ambiguous",
+        "answerable": true,
+        "refused": false,
+        "reason": "",
+        "latency_ms": 1251,
+        "best_rerank": 0.9799,
+        "apps": [
+          "Telegram"
+        ],
+        "cache_hit": false,
+        "top": [
+          {
+            "id": "D_semantic:telegram__terms_of_service:0029",
+            "app": "Telegram",
+            "section": "",
+            "start": 29667.0,
+            "end": 30277.0,
+            "score": 0.9799
+          },
+          {
+            "id": "D_semantic:telegram__privacy_policy:0016",
+            "app": "Telegram",
+            "section": "",
+            "start": 14062.0,
+            "end": 14775.0,
+            "score": 0.9496
+          },
+          {
+            "id": "D_semantic:telegram__terms_of_service:0024",
+            "app": "Telegram",
+            "section": "",
+            "start": 26310.0,
+            "end": 27830.0,
+            "score": 0.9411
+          },
+          {
+            "id": "D_semantic:telegram__privacy_policy:0007",
+            "app": "Telegram",
+            "section": "",
+            "start": 6983.0,
+            "end": 7705.0,
+            "score": 0.9402
+          },
+          {
+            "id": "D_semantic:telegram__privacy_policy:0000",
+            "app": "Telegram",
+            "section": "",
+            "start": 0.0,
+            "end": 1596.0,
+            "score": 0.9101
+          }
+        ],
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "hit@5": 0.0,
+        "mrr@10": 0.0,
+        "ctx_tokens@5": 1126,
+        "recall@budget": 0.0
+      }
+    ]
+  },
+  "winner": "D_semantic",
+  "golden_sha": "f76b0e1b49d6"
+}

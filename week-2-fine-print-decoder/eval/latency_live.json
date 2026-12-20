@@ -1,0 +1,14 @@
+{
+  "v1 baseline: fixed chunks, dense": {
+    "p50_ms": 646,
+    "max_ms": 2952,
+    "n": 10,
+    "golden_sha": "f76b0e1b49d6"
+  },
+  "v2": {
+    "p50_ms": 1310,
+    "max_ms": 1679,
+    "n": 10,
+    "golden_sha": "f76b0e1b49d6"
+  }
+}
