@@ -84,4 +84,4 @@ Claude Code planned the build, wrote the code, ran the experiments, and acted as
 ## Links
 
 - GitHub: https://github.com/Naveen291271/mastering-agentic-ai-dec-2026/tree/main/week-2-fine-print-decoder
-- Demo video: VIDEO_LINK
+- Demo video: https://drive.google.com/file/d/1o11BWcIPPUG-R89Ic4Dke-a_gDTE7-69/view?usp=sharing

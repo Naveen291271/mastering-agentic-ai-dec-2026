@@ -54,7 +54,9 @@ def safe_markdown(answer: str) -> str:
     """LLM output: drop images and links (prompt-injection hardening), bold the [n] citations."""
     answer = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", answer)
     answer = re.sub(r"\[([^\]]+)\]\((?:https?|javascript|data):[^)]*\)", r"\1", answer)
-    return re.sub(r"\[(\d{1,2})\]", r"**[\1]**", answer)
+    # bold each run of citations as one unit: "[1][3]" -> "**[1][3]**" (bolding each separately renders "****")
+    cite = r"\[\d{1,2}(?:,\s*\d{1,2})*\]"
+    return re.sub(rf"({cite}(?:\s*{cite})*)", r"**\1**", answer)
 
 
 def render_sources(hits: list[dict], cited: list[int], refused: bool) -> None:
