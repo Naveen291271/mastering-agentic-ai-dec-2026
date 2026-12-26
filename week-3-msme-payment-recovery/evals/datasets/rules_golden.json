@@ -1,0 +1,231 @@
+{
+ "today": "2026-12-28",
+ "profiles": {
+  "small_mfg": {
+   "category": "small",
+   "activity": "manufacturing",
+   "udyam_registered_on": "2023-03-14"
+  },
+  "micro_services": {
+   "category": "micro",
+   "activity": "services",
+   "udyam_registered_on": "2025-08-01"
+  },
+  "medium_mfg": {
+   "category": "medium",
+   "activity": "manufacturing",
+   "udyam_registered_on": "2021-01-10"
+  },
+  "micro_trader": {
+   "category": "micro",
+   "activity": "trading",
+   "udyam_registered_on": "2022-05-05"
+  }
+ },
+ "cases": [
+  {
+   "id": "G1",
+   "profile": "small_mfg",
+   "note": "no agreement -> 15 days",
+   "inv": {
+    "invoice_date": "2026-10-01",
+    "delivery_date": "2026-10-02",
+    "amount": "100000"
+   },
+   "expect": {
+    "covered": true,
+    "status": "overdue",
+    "due_date": "2026-10-17",
+    "days_overdue": 72
+   }
+  },
+  {
+   "id": "G2",
+   "profile": "small_mfg",
+   "note": "60-day contract capped at 45",
+   "inv": {
+    "invoice_date": "2026-10-01",
+    "delivery_date": "2026-10-02",
+    "amount": "100000",
+    "written_agreement": true,
+    "agreed_credit_days": 60
+   },
+   "expect": {
+    "covered": true,
+    "status": "overdue",
+    "due_date": "2026-11-16",
+    "days_overdue": 42
+   }
+  },
+  {
+   "id": "G3",
+   "profile": "small_mfg",
+   "note": "objection in time, resolved 1 Nov",
+   "inv": {
+    "invoice_date": "2026-10-01",
+    "delivery_date": "2026-10-02",
+    "amount": "100000",
+    "written_agreement": true,
+    "agreed_credit_days": 30,
+    "objection_raised_on": "2026-10-10",
+    "objection_resolved_on": "2026-11-01"
+   },
+   "expect": {
+    "covered": true,
+    "status": "overdue",
+    "due_date": "2026-12-01",
+    "days_overdue": 27
+   }
+  },
+  {
+   "id": "G4",
+   "profile": "small_mfg",
+   "note": "open objection in time -> dispute",
+   "inv": {
+    "invoice_date": "2026-10-01",
+    "delivery_date": "2026-10-02",
+    "amount": "100000",
+    "objection_raised_on": "2026-10-15"
+   },
+   "expect": {
+    "covered": true,
+    "status": "disputed"
+   }
+  },
+  {
+   "id": "G5",
+   "profile": "small_mfg",
+   "note": "objection on day 16 is too late",
+   "inv": {
+    "invoice_date": "2026-10-01",
+    "delivery_date": "2026-10-02",
+    "amount": "100000",
+    "objection_raised_on": "2026-10-18"
+   },
+   "expect": {
+    "covered": true,
+    "status": "overdue",
+    "due_date": "2026-10-17"
+   }
+  },
+  {
+   "id": "G6",
+   "profile": "small_mfg",
+   "note": "supply before Udyam registration",
+   "inv": {
+    "invoice_date": "2023-02-01",
+    "delivery_date": "2023-02-02",
+    "amount": "50000"
+   },
+   "expect": {
+    "covered": false,
+    "status": "overdue"
+   }
+  },
+  {
+   "id": "G7",
+   "profile": "medium_mfg",
+   "note": "medium enterprise not covered",
+   "inv": {
+    "invoice_date": "2026-10-01",
+    "delivery_date": "2026-10-02",
+    "amount": "100000"
+   },
+   "expect": {
+    "covered": false
+   }
+  },
+  {
+   "id": "G8",
+   "profile": "micro_trader",
+   "note": "trader not covered",
+   "inv": {
+    "invoice_date": "2026-10-01",
+    "delivery_date": "2026-10-02",
+    "amount": "100000"
+   },
+   "expect": {
+    "covered": false
+   }
+  },
+  {
+   "id": "G9",
+   "profile": "small_mfg",
+   "note": "paid 3 days after due date",
+   "inv": {
+    "invoice_date": "2026-10-01",
+    "delivery_date": "2026-10-02",
+    "amount": "100000",
+    "payments": [
+     {
+      "paid_on": "2026-10-20",
+      "amount": "100000"
+     }
+    ]
+   },
+   "expect": {
+    "covered": true,
+    "status": "paid_late",
+    "days_overdue": 3
+   }
+  },
+  {
+   "id": "G10",
+   "profile": "small_mfg",
+   "note": "paid on the due date = on time",
+   "inv": {
+    "invoice_date": "2026-10-01",
+    "delivery_date": "2026-10-02",
+    "amount": "100000",
+    "payments": [
+     {
+      "paid_on": "2026-10-17",
+      "amount": "100000"
+     }
+    ]
+   },
+   "expect": {
+    "covered": true,
+    "status": "paid_on_time"
+   }
+  },
+  {
+   "id": "G11",
+   "profile": "small_mfg",
+   "note": "credit note + part payment",
+   "inv": {
+    "invoice_date": "2026-10-01",
+    "delivery_date": "2026-10-02",
+    "amount": "100000",
+    "credit_note_amount": "5000",
+    "payments": [
+     {
+      "paid_on": "2026-11-01",
+      "amount": "45000"
+     }
+    ]
+   },
+   "expect": {
+    "covered": true,
+    "status": "overdue",
+    "outstanding": "50000"
+   }
+  },
+  {
+   "id": "G12",
+   "profile": "micro_services",
+   "note": "registered Aug 2025; service in Dec 2026 not yet due",
+   "inv": {
+    "invoice_date": "2026-12-20",
+    "delivery_date": "2026-12-20",
+    "amount": "40000",
+    "written_agreement": true,
+    "agreed_credit_days": 30
+   },
+   "expect": {
+    "covered": true,
+    "status": "not_due"
+   }
+  }
+ ]
+}

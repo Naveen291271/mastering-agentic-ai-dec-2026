@@ -1,0 +1,1094 @@
+{
+ "today": "2026-12-28",
+ "profiles": {
+  "small_mfg": {
+   "category": "small",
+   "activity": "manufacturing",
+   "udyam_registered_on": "2023-03-14"
+  },
+  "micro_services": {
+   "category": "micro",
+   "activity": "services",
+   "udyam_registered_on": "2025-08-01"
+  },
+  "medium_mfg": {
+   "category": "medium",
+   "activity": "manufacturing",
+   "udyam_registered_on": "2021-01-10"
+  },
+  "micro_trader": {
+   "category": "micro",
+   "activity": "trading",
+   "udyam_registered_on": "2022-05-05"
+  }
+ },
+ "cases": [
+  {
+   "id": "R00",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0000",
+    "buyer_id": "BX",
+    "invoice_date": "2025-06-26",
+    "delivery_date": "2025-06-28",
+    "amount": "330000",
+    "written_agreement": true,
+    "agreed_credit_days": 15,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2025-10-19",
+      "amount": "330000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R01",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0001",
+    "buyer_id": "BX",
+    "invoice_date": "2025-07-01",
+    "delivery_date": "2025-07-01",
+    "amount": "290000",
+    "written_agreement": true,
+    "agreed_credit_days": 15,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R02",
+   "profile": "micro_trader",
+   "inv": {
+    "invoice_no": "EV/0002",
+    "buyer_id": "BX",
+    "invoice_date": "2026-01-12",
+    "delivery_date": "2026-01-15",
+    "amount": "770500",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-04-16",
+      "amount": "770500"
+     }
+    ],
+    "objection_raised_on": "2026-01-28",
+    "objection_resolved_on": "2026-02-13"
+   }
+  },
+  {
+   "id": "R03",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0003",
+    "buyer_id": "BX",
+    "invoice_date": "2025-09-03",
+    "delivery_date": "2025-09-06",
+    "amount": "140500",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R04",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0004",
+    "buyer_id": "BX",
+    "invoice_date": "2026-06-23",
+    "delivery_date": "2026-06-23",
+    "amount": "720500",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R05",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0005",
+    "buyer_id": "BX",
+    "invoice_date": "2025-07-17",
+    "delivery_date": "2025-07-18",
+    "amount": "390000",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2025-08-17",
+      "amount": "156000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R06",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0006",
+    "buyer_id": "BX",
+    "invoice_date": "2026-05-30",
+    "delivery_date": "2026-05-31",
+    "amount": "870500",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "2000",
+    "payments": []
+   }
+  },
+  {
+   "id": "R07",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0007",
+    "buyer_id": "BX",
+    "invoice_date": "2025-11-15",
+    "delivery_date": "2025-11-18",
+    "amount": "500500",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R08",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0008",
+    "buyer_id": "BX",
+    "invoice_date": "2026-01-21",
+    "delivery_date": "2026-01-21",
+    "amount": "420500",
+    "written_agreement": true,
+    "agreed_credit_days": 30,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R09",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0009",
+    "buyer_id": "BX",
+    "invoice_date": "2026-10-25",
+    "delivery_date": "2026-10-28",
+    "amount": "840500",
+    "written_agreement": true,
+    "agreed_credit_days": 30,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2027-02-19",
+      "amount": "840500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R10",
+   "profile": "micro_trader",
+   "inv": {
+    "invoice_no": "EV/0010",
+    "buyer_id": "BX",
+    "invoice_date": "2026-06-06",
+    "delivery_date": "2026-06-07",
+    "amount": "192360",
+    "written_agreement": true,
+    "agreed_credit_days": 15,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-09-28",
+      "amount": "192360"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R11",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0011",
+    "buyer_id": "BX",
+    "invoice_date": "2026-06-30",
+    "delivery_date": "2026-07-03",
+    "amount": "780500",
+    "written_agreement": true,
+    "agreed_credit_days": 75,
+    "credit_note_amount": "1000",
+    "payments": []
+   }
+  },
+  {
+   "id": "R12",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0012",
+    "buyer_id": "BX",
+    "invoice_date": "2026-05-15",
+    "delivery_date": "2026-05-15",
+    "amount": "390500",
+    "written_agreement": true,
+    "agreed_credit_days": 15,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-09-25",
+      "amount": "390500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R13",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0013",
+    "buyer_id": "BX",
+    "invoice_date": "2026-11-02",
+    "delivery_date": "2026-11-02",
+    "amount": "820500",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2027-01-20",
+      "amount": "205125"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R14",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0014",
+    "buyer_id": "BX",
+    "invoice_date": "2026-04-28",
+    "delivery_date": "2026-05-01",
+    "amount": "40000",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-06-10",
+      "amount": "10000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R15",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0015",
+    "buyer_id": "BX",
+    "invoice_date": "2025-08-27",
+    "delivery_date": "2025-08-30",
+    "amount": "102360",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-01-17",
+      "amount": "102360"
+     }
+    ],
+    "objection_raised_on": "2025-09-30"
+   }
+  },
+  {
+   "id": "R16",
+   "profile": "micro_trader",
+   "inv": {
+    "invoice_no": "EV/0016",
+    "buyer_id": "BX",
+    "invoice_date": "2026-01-03",
+    "delivery_date": "2026-01-07",
+    "amount": "952360",
+    "written_agreement": true,
+    "agreed_credit_days": 45,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-03-15",
+      "amount": "476180"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R17",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0017",
+    "buyer_id": "BX",
+    "invoice_date": "2026-02-09",
+    "delivery_date": "2026-02-10",
+    "amount": "100500",
+    "written_agreement": true,
+    "agreed_credit_days": 75,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-03-02",
+      "amount": "100500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R18",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0018",
+    "buyer_id": "BX",
+    "invoice_date": "2025-08-09",
+    "delivery_date": "2025-08-09",
+    "amount": "440000",
+    "written_agreement": true,
+    "agreed_credit_days": 45,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2025-12-13",
+      "amount": "440000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R19",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0019",
+    "buyer_id": "BX",
+    "invoice_date": "2026-09-28",
+    "delivery_date": "2026-10-01",
+    "amount": "260000",
+    "written_agreement": true,
+    "agreed_credit_days": 60,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R20",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0020",
+    "buyer_id": "BX",
+    "invoice_date": "2025-09-09",
+    "delivery_date": "2025-09-09",
+    "amount": "532360",
+    "written_agreement": true,
+    "agreed_credit_days": 15,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2025-10-12",
+      "amount": "212944"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R21",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0021",
+    "buyer_id": "BX",
+    "invoice_date": "2026-09-17",
+    "delivery_date": "2026-09-18",
+    "amount": "110500",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "5000",
+    "payments": []
+   }
+  },
+  {
+   "id": "R22",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0022",
+    "buyer_id": "BX",
+    "invoice_date": "2026-01-29",
+    "delivery_date": "2026-01-30",
+    "amount": "540500",
+    "written_agreement": true,
+    "agreed_credit_days": 60,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-05-14",
+      "amount": "540500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R23",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0023",
+    "buyer_id": "BX",
+    "invoice_date": "2026-09-09",
+    "delivery_date": "2026-09-11",
+    "amount": "562360",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R24",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0024",
+    "buyer_id": "BX",
+    "invoice_date": "2025-12-12",
+    "delivery_date": "2025-12-14",
+    "amount": "290000",
+    "written_agreement": true,
+    "agreed_credit_days": 75,
+    "credit_note_amount": "0",
+    "payments": [],
+    "objection_raised_on": "2025-12-20",
+    "objection_resolved_on": "2026-01-10"
+   }
+  },
+  {
+   "id": "R25",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0025",
+    "buyer_id": "BX",
+    "invoice_date": "2025-07-29",
+    "delivery_date": "2025-08-02",
+    "amount": "120000",
+    "written_agreement": true,
+    "agreed_credit_days": 15,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2025-10-09",
+      "amount": "120000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R26",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0026",
+    "buyer_id": "BX",
+    "invoice_date": "2025-08-23",
+    "delivery_date": "2025-08-26",
+    "amount": "862360",
+    "written_agreement": true,
+    "agreed_credit_days": 45,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R27",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0027",
+    "buyer_id": "BX",
+    "invoice_date": "2026-02-27",
+    "delivery_date": "2026-03-02",
+    "amount": "182360",
+    "written_agreement": true,
+    "agreed_credit_days": 60,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-07-02",
+      "amount": "182360"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R28",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0028",
+    "buyer_id": "BX",
+    "invoice_date": "2025-08-15",
+    "delivery_date": "2025-08-19",
+    "amount": "292360",
+    "written_agreement": true,
+    "agreed_credit_days": 45,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2025-10-24",
+      "amount": "73090"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R29",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0029",
+    "buyer_id": "BX",
+    "invoice_date": "2026-11-24",
+    "delivery_date": "2026-11-24",
+    "amount": "872360",
+    "written_agreement": true,
+    "agreed_credit_days": 90,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2027-02-09",
+      "amount": "872360"
+     }
+    ],
+    "objection_raised_on": "2026-11-27",
+    "objection_resolved_on": "2026-12-03"
+   }
+  },
+  {
+   "id": "R30",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0030",
+    "buyer_id": "BX",
+    "invoice_date": "2026-05-18",
+    "delivery_date": "2026-05-19",
+    "amount": "892360",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R31",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0031",
+    "buyer_id": "BX",
+    "invoice_date": "2025-09-03",
+    "delivery_date": "2025-09-06",
+    "amount": "370000",
+    "written_agreement": true,
+    "agreed_credit_days": 30,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R32",
+   "profile": "micro_trader",
+   "inv": {
+    "invoice_no": "EV/0032",
+    "buyer_id": "BX",
+    "invoice_date": "2025-06-10",
+    "delivery_date": "2025-06-10",
+    "amount": "112360",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R33",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0033",
+    "buyer_id": "BX",
+    "invoice_date": "2026-08-15",
+    "delivery_date": "2026-08-16",
+    "amount": "70500",
+    "written_agreement": true,
+    "agreed_credit_days": 15,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-09-16",
+      "amount": "70500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R34",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0034",
+    "buyer_id": "BX",
+    "invoice_date": "2026-07-22",
+    "delivery_date": "2026-07-26",
+    "amount": "210000",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R35",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0035",
+    "buyer_id": "BX",
+    "invoice_date": "2025-12-01",
+    "delivery_date": "2025-12-03",
+    "amount": "542360",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R36",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0036",
+    "buyer_id": "BX",
+    "invoice_date": "2026-06-27",
+    "delivery_date": "2026-06-27",
+    "amount": "620000",
+    "written_agreement": true,
+    "agreed_credit_days": 60,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R37",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0037",
+    "buyer_id": "BX",
+    "invoice_date": "2025-06-25",
+    "delivery_date": "2025-06-26",
+    "amount": "530500",
+    "written_agreement": true,
+    "agreed_credit_days": 15,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R38",
+   "profile": "micro_trader",
+   "inv": {
+    "invoice_no": "EV/0038",
+    "buyer_id": "BX",
+    "invoice_date": "2026-12-02",
+    "delivery_date": "2026-12-04",
+    "amount": "50000",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R39",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0039",
+    "buyer_id": "BX",
+    "invoice_date": "2025-09-20",
+    "delivery_date": "2025-09-24",
+    "amount": "570500",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R40",
+   "profile": "micro_trader",
+   "inv": {
+    "invoice_no": "EV/0040",
+    "buyer_id": "BX",
+    "invoice_date": "2025-12-12",
+    "delivery_date": "2025-12-14",
+    "amount": "72360",
+    "written_agreement": true,
+    "agreed_credit_days": 75,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R41",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0041",
+    "buyer_id": "BX",
+    "invoice_date": "2026-06-08",
+    "delivery_date": "2026-06-11",
+    "amount": "102360",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-08-31",
+      "amount": "102360"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R42",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0042",
+    "buyer_id": "BX",
+    "invoice_date": "2026-07-24",
+    "delivery_date": "2026-07-26",
+    "amount": "532360",
+    "written_agreement": true,
+    "agreed_credit_days": 30,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-08-27",
+      "amount": "266180"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R43",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0043",
+    "buyer_id": "BX",
+    "invoice_date": "2026-07-21",
+    "delivery_date": "2026-07-25",
+    "amount": "20500",
+    "written_agreement": true,
+    "agreed_credit_days": 60,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-09-29",
+      "amount": "8200"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R44",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0044",
+    "buyer_id": "BX",
+    "invoice_date": "2026-11-06",
+    "delivery_date": "2026-11-09",
+    "amount": "232360",
+    "written_agreement": true,
+    "agreed_credit_days": 75,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2027-01-13",
+      "amount": "232360"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R45",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0045",
+    "buyer_id": "BX",
+    "invoice_date": "2026-01-17",
+    "delivery_date": "2026-01-18",
+    "amount": "200000",
+    "written_agreement": true,
+    "agreed_credit_days": 60,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-04-11",
+      "amount": "100000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R46",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0046",
+    "buyer_id": "BX",
+    "invoice_date": "2026-06-29",
+    "delivery_date": "2026-07-02",
+    "amount": "530000",
+    "written_agreement": true,
+    "agreed_credit_days": 90,
+    "credit_note_amount": "0",
+    "payments": [],
+    "objection_raised_on": "2026-07-15"
+   }
+  },
+  {
+   "id": "R47",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0047",
+    "buyer_id": "BX",
+    "invoice_date": "2025-11-28",
+    "delivery_date": "2025-12-02",
+    "amount": "610000",
+    "written_agreement": true,
+    "agreed_credit_days": 15,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R48",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0048",
+    "buyer_id": "BX",
+    "invoice_date": "2026-08-28",
+    "delivery_date": "2026-09-01",
+    "amount": "942360",
+    "written_agreement": true,
+    "agreed_credit_days": 75,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R49",
+   "profile": "micro_trader",
+   "inv": {
+    "invoice_no": "EV/0049",
+    "buyer_id": "BX",
+    "invoice_date": "2026-02-21",
+    "delivery_date": "2026-02-22",
+    "amount": "830500",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-03-18",
+      "amount": "830500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R50",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0050",
+    "buyer_id": "BX",
+    "invoice_date": "2026-01-27",
+    "delivery_date": "2026-01-29",
+    "amount": "440500",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-05-20",
+      "amount": "440500"
+     }
+    ],
+    "objection_raised_on": "2026-02-01",
+    "objection_resolved_on": "2026-02-26"
+   }
+  },
+  {
+   "id": "R51",
+   "profile": "micro_trader",
+   "inv": {
+    "invoice_no": "EV/0051",
+    "buyer_id": "BX",
+    "invoice_date": "2026-05-05",
+    "delivery_date": "2026-05-09",
+    "amount": "610500",
+    "written_agreement": true,
+    "agreed_credit_days": 60,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R52",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0052",
+    "buyer_id": "BX",
+    "invoice_date": "2026-06-25",
+    "delivery_date": "2026-06-28",
+    "amount": "20500",
+    "written_agreement": true,
+    "agreed_credit_days": 60,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-10-10",
+      "amount": "10250"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R53",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0053",
+    "buyer_id": "BX",
+    "invoice_date": "2026-10-13",
+    "delivery_date": "2026-10-14",
+    "amount": "360500",
+    "written_agreement": true,
+    "agreed_credit_days": 60,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2027-02-08",
+      "amount": "90125"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R54",
+   "profile": "micro_trader",
+   "inv": {
+    "invoice_no": "EV/0054",
+    "buyer_id": "BX",
+    "invoice_date": "2025-10-09",
+    "delivery_date": "2025-10-13",
+    "amount": "700000",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2026-02-04",
+      "amount": "700000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R55",
+   "profile": "micro_services",
+   "inv": {
+    "invoice_no": "EV/0055",
+    "buyer_id": "BX",
+    "invoice_date": "2026-09-16",
+    "delivery_date": "2026-09-17",
+    "amount": "80500",
+    "written_agreement": true,
+    "agreed_credit_days": 30,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  },
+  {
+   "id": "R56",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0056",
+    "buyer_id": "BX",
+    "invoice_date": "2026-08-06",
+    "delivery_date": "2026-08-08",
+    "amount": "120500",
+    "written_agreement": true,
+    "agreed_credit_days": 75,
+    "credit_note_amount": "0",
+    "payments": [],
+    "objection_raised_on": "2026-08-14",
+    "objection_resolved_on": "2026-08-19"
+   }
+  },
+  {
+   "id": "R57",
+   "profile": "small_mfg",
+   "inv": {
+    "invoice_no": "EV/0057",
+    "buyer_id": "BX",
+    "invoice_date": "2026-02-09",
+    "delivery_date": "2026-02-10",
+    "amount": "42360",
+    "written_agreement": true,
+    "agreed_credit_days": 30,
+    "credit_note_amount": "2000",
+    "payments": [
+     {
+      "paid_on": "2026-05-29",
+      "amount": "16144"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R58",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0058",
+    "buyer_id": "BX",
+    "invoice_date": "2025-11-19",
+    "delivery_date": "2025-11-23",
+    "amount": "792360",
+    "written_agreement": false,
+    "agreed_credit_days": null,
+    "credit_note_amount": "0",
+    "payments": [
+     {
+      "paid_on": "2025-12-06",
+      "amount": "396180"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R59",
+   "profile": "medium_mfg",
+   "inv": {
+    "invoice_no": "EV/0059",
+    "buyer_id": "BX",
+    "invoice_date": "2026-06-20",
+    "delivery_date": "2026-06-23",
+    "amount": "930000",
+    "written_agreement": true,
+    "agreed_credit_days": 90,
+    "credit_note_amount": "0",
+    "payments": []
+   }
+  }
+ ]
+}

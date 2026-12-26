@@ -1,0 +1,92 @@
+[
+ {
+  "q": "My customer is 3 months late. How much extra can I legally ask for?",
+  "expect": [
+   "s.16"
+  ]
+ },
+ {
+  "q": "Is there a maximum credit period the law allows?",
+  "expect": [
+   "s.15"
+  ]
+ },
+ {
+  "q": "The buyer rejected part of the goods in writing within a week. When does the payment clock start?",
+  "expect": [
+   "s.2(b)"
+  ]
+ },
+ {
+  "q": "Which body can I approach for unpaid dues as a small enterprise?",
+  "expect": [
+   "s.18",
+   "s.20"
+  ]
+ },
+ {
+  "q": "Will the council try conciliation first?",
+  "expect": [
+   "s.18"
+  ]
+ },
+ {
+  "q": "Must the buyer deposit money before challenging the council's decision?",
+  "expect": [
+   "s.19"
+  ]
+ },
+ {
+  "q": "Does my buyer have to report what it owes me in its audited accounts?",
+  "expect": [
+   "s.22"
+  ]
+ },
+ {
+  "q": "Is the delayed payment interest tax deductible for the buyer?",
+  "expect": [
+   "s.23"
+  ]
+ },
+ {
+  "q": "If the buyer pays me only next year, when can it claim the expense?",
+  "expect": [
+   "37(2)",
+   "37(2)(g)"
+  ]
+ },
+ {
+  "q": "Is interest payable even if the purchase order says interest-free credit?",
+  "expect": [
+   "s.16"
+  ]
+ },
+ {
+  "q": "Who is a buyer under the MSMED Act?",
+  "expect": [
+   "s.2(d)"
+  ]
+ },
+ {
+  "q": "Does the MSMED Act protect wholesale traders against late payment?",
+  "expect": [
+   "RBI circular"
+  ]
+ },
+ {
+  "q": "How do I trademark my brand name?",
+  "expect": null
+ },
+ {
+  "q": "What documents do I need for a GST refund?",
+  "expect": null
+ },
+ {
+  "q": "How much is the EPF contribution for employees?",
+  "expect": null
+ },
+ {
+  "q": "Which bank gives the cheapest working capital loan?",
+  "expect": null
+ }
+]

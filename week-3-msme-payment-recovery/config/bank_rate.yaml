@@ -1,0 +1,10 @@
+# RBI Bank Rate history. The MSMED Act s.16 interest rate = 3 x the Bank Rate.
+# Bank Rate moves with the MSF rate (repo + 0.25%). Sources: RBI Monetary Policy Statements / press releases.
+# Assumption (documented in docs/ARCHITECTURE.md): the rate in force at the start of each monthly rest applies.
+rates:
+  - {effective_from: 2025-02-07, bank_rate: 6.50, source: "RBI MPC 7 Feb 2025: repo 6.25%"}
+  - {effective_from: 2025-04-09, bank_rate: 6.25, source: "RBI MPC 9 Apr 2025: repo 6.00%"}
+  - {effective_from: 2025-06-06, bank_rate: 5.75, source: "RBI MPC 6 Jun 2025: repo 5.50%"}
+  - {effective_from: 2025-12-05, bank_rate: 5.50, source: "RBI MPC 5 Dec 2025: repo 5.25%; Bank Rate 5.50% (held Feb/Apr/Jun/Aug 2026)"}
+  - {effective_from: 2026-10-07, bank_rate: 5.75, source: "RBI MPC 7 Oct 2026: repo 5.50%"}
+  - {effective_from: 2026-12-04, bank_rate: 6.25, source: "RBI MPC 4 Dec 2026: repo 6.00%; MSF and Bank Rate 6.25%"}

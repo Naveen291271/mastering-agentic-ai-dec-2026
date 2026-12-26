@@ -1,0 +1,4 @@
+# local state: database, checkpoints, AI/rerank caches, generated ODR packs, logs
+runtime/
+.streamlit/secrets.toml
+data/law/index_manifest.json

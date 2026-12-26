@@ -1,0 +1,182 @@
+[
+ {
+  "q": "What interest can I charge if my buyer pays late?",
+  "expect": [
+   "s.16"
+  ]
+ },
+ {
+  "q": "How many days does a buyer have to pay if we have no written agreement?",
+  "expect": [
+   "s.15",
+   "s.2(b)"
+  ]
+ },
+ {
+  "q": "Can we agree on 90 days credit with a buyer?",
+  "expect": [
+   "s.15"
+  ]
+ },
+ {
+  "q": "When is my supply considered accepted if the buyer says nothing?",
+  "expect": [
+   "s.2(b)"
+  ]
+ },
+ {
+  "q": "What if the buyer objects to the goods within 15 days?",
+  "expect": [
+   "s.2(b)"
+  ]
+ },
+ {
+  "q": "Where can I file a case against a buyer who doesn't pay?",
+  "expect": [
+   "s.18"
+  ]
+ },
+ {
+  "q": "Can the facilitation council do arbitration?",
+  "expect": [
+   "s.18"
+  ]
+ },
+ {
+  "q": "How long does the council take to decide a reference?",
+  "expect": [
+   "s.18"
+  ]
+ },
+ {
+  "q": "Can the buyer appeal the council's award without paying?",
+  "expect": [
+   "s.19"
+  ]
+ },
+ {
+  "q": "Does the buyer have to disclose unpaid MSME dues in its accounts?",
+  "expect": [
+   "s.22"
+  ]
+ },
+ {
+  "q": "Can the buyer claim the MSME interest as a tax deduction?",
+  "expect": [
+   "s.23"
+  ]
+ },
+ {
+  "q": "Does a late-paying buyer lose its income tax deduction for the purchase?",
+  "expect": [
+   "37(2)",
+   "37(2)(g)"
+  ]
+ },
+ {
+  "q": "Can a buyer get the deduction if it pays after the year ends but before filing the return?",
+  "expect": [
+   "37(2)(g) and (3)",
+   "37(2)"
+  ]
+ },
+ {
+  "q": "What is the current RBI bank rate?",
+  "expect": [
+   "RBI Monetary Policy"
+  ]
+ },
+ {
+  "q": "Who counts as a supplier under the MSMED Act?",
+  "expect": [
+   "s.2(n)"
+  ]
+ },
+ {
+  "q": "Are retail and wholesale traders treated as MSMEs?",
+  "expect": [
+   "RBI circular"
+  ]
+ },
+ {
+  "q": "Do the delayed payment provisions override other laws?",
+  "expect": [
+   "s.24"
+  ]
+ },
+ {
+  "q": "Is the buyer liable to pay the amount with interest?",
+  "expect": [
+   "s.17",
+   "s.16"
+  ]
+ },
+ {
+  "q": "What is the appointed day?",
+  "expect": [
+   "s.2(b)"
+  ]
+ },
+ {
+  "q": "How is the facilitation council constituted?",
+  "expect": [
+   "s.21"
+  ]
+ },
+ {
+  "q": "Who sets up the Micro and Small Enterprises Facilitation Council?",
+  "expect": [
+   "s.20"
+  ]
+ },
+ {
+  "q": "Does compound interest apply even if our contract says no interest?",
+  "expect": [
+   "s.16"
+  ]
+ },
+ {
+  "q": "What is a micro enterprise?",
+  "expect": [
+   "s.2(h)"
+  ]
+ },
+ {
+  "q": "What is a medium enterprise?",
+  "expect": [
+   "s.2(g)"
+  ]
+ },
+ {
+  "q": "What is the GST rate on corrugated boxes?",
+  "expect": null
+ },
+ {
+  "q": "How do I register a private limited company?",
+  "expect": null
+ },
+ {
+  "q": "What is the penalty for late filing of GSTR-3B?",
+  "expect": null
+ },
+ {
+  "q": "Can I get a bank loan under the Mudra scheme?",
+  "expect": null
+ },
+ {
+  "q": "What is the capital of Tamil Nadu?",
+  "expect": null
+ },
+ {
+  "q": "How do I apply for an import export code?",
+  "expect": null
+ },
+ {
+  "q": "What is the minimum wage in Chennai?",
+  "expect": null
+ },
+ {
+  "q": "How do I file an income tax return online?",
+  "expect": null
+ }
+]

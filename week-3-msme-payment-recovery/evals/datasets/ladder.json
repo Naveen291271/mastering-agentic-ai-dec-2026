@@ -1,0 +1,725 @@
+{
+ "today": "2026-12-28",
+ "cases": [
+  {
+   "id": "L01",
+   "situation": {
+    "max_days_overdue": 5,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 0,
+    "last_step_on": null,
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 1
+  },
+  {
+   "id": "L02",
+   "situation": {
+    "max_days_overdue": 40,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 0,
+    "last_step_on": null,
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 1
+  },
+  {
+   "id": "L03",
+   "situation": {
+    "max_days_overdue": 200,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 0,
+    "last_step_on": null,
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 1
+  },
+  {
+   "id": "L04",
+   "situation": {
+    "max_days_overdue": 20,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 1,
+    "last_step_on": "2026-12-10",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L05",
+   "situation": {
+    "max_days_overdue": 10,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 1,
+    "last_step_on": "2026-12-10",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 1
+  },
+  {
+   "id": "L06",
+   "situation": {
+    "max_days_overdue": 50,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 3
+  },
+  {
+   "id": "L07",
+   "situation": {
+    "max_days_overdue": 50,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 1,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L08",
+   "situation": {
+    "max_days_overdue": 80,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 3,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 4
+  },
+  {
+   "id": "L09",
+   "situation": {
+    "max_days_overdue": 80,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 3
+  },
+  {
+   "id": "L10",
+   "situation": {
+    "max_days_overdue": 130,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 4,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 5
+  },
+  {
+   "id": "L11",
+   "situation": {
+    "max_days_overdue": 130,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 4,
+    "last_step_on": "2026-12-20",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": "hold_notice_period"
+  },
+  {
+   "id": "L12",
+   "situation": {
+    "max_days_overdue": 130,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 3,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 4
+  },
+  {
+   "id": "L13",
+   "situation": {
+    "max_days_overdue": 60,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-24",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": "hold_recent_contact"
+  },
+  {
+   "id": "L14",
+   "situation": {
+    "max_days_overdue": 60,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-22",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": "hold_recent_contact"
+  },
+  {
+   "id": "L15",
+   "situation": {
+    "max_days_overdue": 60,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-21",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 3
+  },
+  {
+   "id": "L16",
+   "situation": {
+    "max_days_overdue": 60,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": "2027-01-05",
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": "hold_promise"
+  },
+  {
+   "id": "L17",
+   "situation": {
+    "max_days_overdue": 60,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": "2026-12-28",
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": "hold_promise"
+  },
+  {
+   "id": "L18",
+   "situation": {
+    "max_days_overdue": 30,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": "2026-12-20",
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 3
+  },
+  {
+   "id": "L19",
+   "situation": {
+    "max_days_overdue": 10,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 1,
+    "last_step_on": "2026-12-01",
+    "promise_date": "2026-12-15",
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L20",
+   "situation": {
+    "max_days_overdue": 120,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": true,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L21",
+   "situation": {
+    "max_days_overdue": 120,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": true,
+    "is_company": true,
+    "last_step": 1,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L22",
+   "situation": {
+    "max_days_overdue": 120,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": true,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": true
+   },
+   "expect": 3
+  },
+  {
+   "id": "L23",
+   "situation": {
+    "max_days_overdue": 200,
+    "covered_unpaid": false,
+    "uncovered_unpaid": true,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L24",
+   "situation": {
+    "max_days_overdue": 200,
+    "covered_unpaid": false,
+    "uncovered_unpaid": true,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 1,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L25",
+   "situation": {
+    "max_days_overdue": 200,
+    "covered_unpaid": false,
+    "uncovered_unpaid": true,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 0,
+    "last_step_on": null,
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 1
+  },
+  {
+   "id": "L26",
+   "situation": {
+    "max_days_overdue": 70,
+    "covered_unpaid": false,
+    "uncovered_unpaid": false,
+    "interest_only": true,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 0,
+    "last_step_on": null,
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L27",
+   "situation": {
+    "max_days_overdue": 90,
+    "covered_unpaid": false,
+    "uncovered_unpaid": false,
+    "interest_only": true,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 4
+  },
+  {
+   "id": "L28",
+   "situation": {
+    "max_days_overdue": 30,
+    "covered_unpaid": false,
+    "uncovered_unpaid": false,
+    "interest_only": true,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L29",
+   "situation": {
+    "max_days_overdue": 30,
+    "covered_unpaid": false,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": true,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 0,
+    "last_step_on": null,
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": "hold_dispute"
+  },
+  {
+   "id": "L30",
+   "situation": {
+    "max_days_overdue": 30,
+    "covered_unpaid": false,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 0,
+    "last_step_on": null,
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": "nothing_due"
+  },
+  {
+   "id": "L31",
+   "situation": {
+    "max_days_overdue": 1,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 0,
+    "last_step_on": null,
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 1
+  },
+  {
+   "id": "L32",
+   "situation": {
+    "max_days_overdue": 16,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 1,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L33",
+   "situation": {
+    "max_days_overdue": 15,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 1,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 1
+  },
+  {
+   "id": "L34",
+   "situation": {
+    "max_days_overdue": 46,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 3
+  },
+  {
+   "id": "L35",
+   "situation": {
+    "max_days_overdue": 45,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 2,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 2
+  },
+  {
+   "id": "L36",
+   "situation": {
+    "max_days_overdue": 76,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 3,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 4
+  },
+  {
+   "id": "L37",
+   "situation": {
+    "max_days_overdue": 75,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 3,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 3
+  },
+  {
+   "id": "L38",
+   "situation": {
+    "max_days_overdue": 121,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 3,
+    "last_step_on": "2026-12-01",
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 4
+  },
+  {
+   "id": "L39",
+   "situation": {
+    "max_days_overdue": 30,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": true,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 0,
+    "last_step_on": null,
+    "promise_date": null,
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 1
+  },
+  {
+   "id": "L40",
+   "situation": {
+    "max_days_overdue": 300,
+    "covered_unpaid": true,
+    "uncovered_unpaid": false,
+    "interest_only": false,
+    "has_open_dispute": false,
+    "strategic": false,
+    "is_company": true,
+    "last_step": 4,
+    "last_step_on": "2026-11-01",
+    "promise_date": "2026-11-20",
+    "promise_kept": null,
+    "owner_override_strategic": false
+   },
+   "expect": 5
+  }
+ ]
+}

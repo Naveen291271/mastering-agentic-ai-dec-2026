@@ -1,0 +1,3709 @@
+{
+ "meta": {
+  "generated": "2026-12-26 19:37",
+  "runtime_s": 711,
+  "spend_usd": 0.03709925
+ },
+ "results": [
+  {
+   "name": "Eligibility & due dates",
+   "passed": 72,
+   "total": 72,
+   "score": 1.0,
+   "target": 1.0,
+   "detail": {
+    "random": [
+     {
+      "id": "R00",
+      "ok": true,
+      "got": [
+       true,
+       "paid_late",
+       "2025-07-13"
+      ],
+      "oracle": [
+       true,
+       "paid_late",
+       "2025-07-13"
+      ]
+     },
+     {
+      "id": "R01",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-07-16"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-07-16"
+      ]
+     },
+     {
+      "id": "R02",
+      "ok": true,
+      "got": [
+       false,
+       "paid_late",
+       "2026-02-28"
+      ],
+      "oracle": [
+       false,
+       "paid_late",
+       "2026-02-28"
+      ]
+     },
+     {
+      "id": "R03",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-09-21"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-09-21"
+      ]
+     },
+     {
+      "id": "R04",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-07-08"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-07-08"
+      ]
+     },
+     {
+      "id": "R05",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-08-02"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-08-02"
+      ]
+     },
+     {
+      "id": "R06",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-06-15"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-06-15"
+      ]
+     },
+     {
+      "id": "R07",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-12-03"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-12-03"
+      ]
+     },
+     {
+      "id": "R08",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-02-20"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-02-20"
+      ]
+     },
+     {
+      "id": "R09",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-11-27"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-11-27"
+      ]
+     },
+     {
+      "id": "R10",
+      "ok": true,
+      "got": [
+       false,
+       "paid_late",
+       "2026-06-22"
+      ],
+      "oracle": [
+       false,
+       "paid_late",
+       "2026-06-22"
+      ]
+     },
+     {
+      "id": "R11",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-08-17"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-08-17"
+      ]
+     },
+     {
+      "id": "R12",
+      "ok": true,
+      "got": [
+       false,
+       "paid_late",
+       "2026-05-30"
+      ],
+      "oracle": [
+       false,
+       "paid_late",
+       "2026-05-30"
+      ]
+     },
+     {
+      "id": "R13",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-11-17"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-11-17"
+      ]
+     },
+     {
+      "id": "R14",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-05-16"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-05-16"
+      ]
+     },
+     {
+      "id": "R15",
+      "ok": true,
+      "got": [
+       true,
+       "paid_late",
+       "2025-09-14"
+      ],
+      "oracle": [
+       true,
+       "paid_late",
+       "2025-09-14"
+      ]
+     },
+     {
+      "id": "R16",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-02-21"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-02-21"
+      ]
+     },
+     {
+      "id": "R17",
+      "ok": true,
+      "got": [
+       true,
+       "paid_on_time",
+       "2026-03-27"
+      ],
+      "oracle": [
+       true,
+       "paid_on_time",
+       "2026-03-27"
+      ]
+     },
+     {
+      "id": "R18",
+      "ok": true,
+      "got": [
+       true,
+       "paid_late",
+       "2025-09-23"
+      ],
+      "oracle": [
+       true,
+       "paid_late",
+       "2025-09-23"
+      ]
+     },
+     {
+      "id": "R19",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-11-15"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-11-15"
+      ]
+     },
+     {
+      "id": "R20",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-09-24"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-09-24"
+      ]
+     },
+     {
+      "id": "R21",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-10-03"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-10-03"
+      ]
+     },
+     {
+      "id": "R22",
+      "ok": true,
+      "got": [
+       true,
+       "paid_late",
+       "2026-03-16"
+      ],
+      "oracle": [
+       true,
+       "paid_late",
+       "2026-03-16"
+      ]
+     },
+     {
+      "id": "R23",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-09-26"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-09-26"
+      ]
+     },
+     {
+      "id": "R24",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-02-24"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-02-24"
+      ]
+     },
+     {
+      "id": "R25",
+      "ok": true,
+      "got": [
+       false,
+       "paid_late",
+       "2025-08-17"
+      ],
+      "oracle": [
+       false,
+       "paid_late",
+       "2025-08-17"
+      ]
+     },
+     {
+      "id": "R26",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-10-10"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-10-10"
+      ]
+     },
+     {
+      "id": "R27",
+      "ok": true,
+      "got": [
+       true,
+       "paid_late",
+       "2026-04-16"
+      ],
+      "oracle": [
+       true,
+       "paid_late",
+       "2026-04-16"
+      ]
+     },
+     {
+      "id": "R28",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-10-03"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-10-03"
+      ]
+     },
+     {
+      "id": "R29",
+      "ok": true,
+      "got": [
+       false,
+       "not_due",
+       "2027-03-03"
+      ],
+      "oracle": [
+       false,
+       "not_due",
+       "2027-03-03"
+      ]
+     },
+     {
+      "id": "R30",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-06-03"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-06-03"
+      ]
+     },
+     {
+      "id": "R31",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-10-06"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-10-06"
+      ]
+     },
+     {
+      "id": "R32",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2025-06-25"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2025-06-25"
+      ]
+     },
+     {
+      "id": "R33",
+      "ok": true,
+      "got": [
+       true,
+       "paid_late",
+       "2026-08-31"
+      ],
+      "oracle": [
+       true,
+       "paid_late",
+       "2026-08-31"
+      ]
+     },
+     {
+      "id": "R34",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-08-10"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-08-10"
+      ]
+     },
+     {
+      "id": "R35",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-12-18"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-12-18"
+      ]
+     },
+     {
+      "id": "R36",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-08-11"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-08-11"
+      ]
+     },
+     {
+      "id": "R37",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2025-07-11"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2025-07-11"
+      ]
+     },
+     {
+      "id": "R38",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-12-19"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-12-19"
+      ]
+     },
+     {
+      "id": "R39",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-10-09"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-10-09"
+      ]
+     },
+     {
+      "id": "R40",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-02-27"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-02-27"
+      ]
+     },
+     {
+      "id": "R41",
+      "ok": true,
+      "got": [
+       true,
+       "paid_late",
+       "2026-06-26"
+      ],
+      "oracle": [
+       true,
+       "paid_late",
+       "2026-06-26"
+      ]
+     },
+     {
+      "id": "R42",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-08-25"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-08-25"
+      ]
+     },
+     {
+      "id": "R43",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-09-23"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-09-23"
+      ]
+     },
+     {
+      "id": "R44",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-12-24"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-12-24"
+      ]
+     },
+     {
+      "id": "R45",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-03-19"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-03-19"
+      ]
+     },
+     {
+      "id": "R46",
+      "ok": true,
+      "got": [
+       true,
+       "disputed",
+       "None"
+      ],
+      "oracle": [
+       true,
+       "disputed",
+       "None"
+      ]
+     },
+     {
+      "id": "R47",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2025-12-17"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2025-12-17"
+      ]
+     },
+     {
+      "id": "R48",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-11-15"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-11-15"
+      ]
+     },
+     {
+      "id": "R49",
+      "ok": true,
+      "got": [
+       false,
+       "paid_late",
+       "2026-03-09"
+      ],
+      "oracle": [
+       false,
+       "paid_late",
+       "2026-03-09"
+      ]
+     },
+     {
+      "id": "R50",
+      "ok": true,
+      "got": [
+       false,
+       "paid_late",
+       "2026-03-13"
+      ],
+      "oracle": [
+       false,
+       "paid_late",
+       "2026-03-13"
+      ]
+     },
+     {
+      "id": "R51",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-07-08"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-07-08"
+      ]
+     },
+     {
+      "id": "R52",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-08-12"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-08-12"
+      ]
+     },
+     {
+      "id": "R53",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-11-28"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-11-28"
+      ]
+     },
+     {
+      "id": "R54",
+      "ok": true,
+      "got": [
+       false,
+       "paid_late",
+       "2025-10-28"
+      ],
+      "oracle": [
+       false,
+       "paid_late",
+       "2025-10-28"
+      ]
+     },
+     {
+      "id": "R55",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-10-17"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-10-17"
+      ]
+     },
+     {
+      "id": "R56",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-11-02"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-11-02"
+      ]
+     },
+     {
+      "id": "R57",
+      "ok": true,
+      "got": [
+       true,
+       "overdue",
+       "2026-03-12"
+      ],
+      "oracle": [
+       true,
+       "overdue",
+       "2026-03-12"
+      ]
+     },
+     {
+      "id": "R58",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2025-12-08"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2025-12-08"
+      ]
+     },
+     {
+      "id": "R59",
+      "ok": true,
+      "got": [
+       false,
+       "overdue",
+       "2026-09-21"
+      ],
+      "oracle": [
+       false,
+       "overdue",
+       "2026-09-21"
+      ]
+     }
+    ],
+    "golden": [
+     {
+      "id": "G1",
+      "note": "no agreement -> 15 days",
+      "ok": true,
+      "expect": {
+       "covered": true,
+       "status": "overdue",
+       "due_date": "2026-10-17",
+       "days_overdue": 72
+      },
+      "got": {
+       "covered": true,
+       "status": "overdue",
+       "due_date": "2026-10-17",
+       "days_overdue": 72
+      }
+     },
+     {
+      "id": "G2",
+      "note": "60-day contract capped at 45",
+      "ok": true,
+      "expect": {
+       "covered": true,
+       "status": "overdue",
+       "due_date": "2026-11-16",
+       "days_overdue": 42
+      },
+      "got": {
+       "covered": true,
+       "status": "overdue",
+       "due_date": "2026-11-16",
+       "days_overdue": 42
+      }
+     },
+     {
+      "id": "G3",
+      "note": "objection in time, resolved 1 Nov",
+      "ok": true,
+      "expect": {
+       "covered": true,
+       "status": "overdue",
+       "due_date": "2026-12-01",
+       "days_overdue": 27
+      },
+      "got": {
+       "covered": true,
+       "status": "overdue",
+       "due_date": "2026-12-01",
+       "days_overdue": 27
+      }
+     },
+     {
+      "id": "G4",
+      "note": "open objection in time -> dispute",
+      "ok": true,
+      "expect": {
+       "covered": true,
+       "status": "disputed"
+      },
+      "got": {
+       "covered": true,
+       "status": "disputed"
+      }
+     },
+     {
+      "id": "G5",
+      "note": "objection on day 16 is too late",
+      "ok": true,
+      "expect": {
+       "covered": true,
+       "status": "overdue",
+       "due_date": "2026-10-17"
+      },
+      "got": {
+       "covered": true,
+       "status": "overdue",
+       "due_date": "2026-10-17"
+      }
+     },
+     {
+      "id": "G6",
+      "note": "supply before Udyam registration",
+      "ok": true,
+      "expect": {
+       "covered": false,
+       "status": "overdue"
+      },
+      "got": {
+       "covered": false,
+       "status": "overdue"
+      }
+     },
+     {
+      "id": "G7",
+      "note": "medium enterprise not covered",
+      "ok": true,
+      "expect": {
+       "covered": false
+      },
+      "got": {
+       "covered": false
+      }
+     },
+     {
+      "id": "G8",
+      "note": "trader not covered",
+      "ok": true,
+      "expect": {
+       "covered": false
+      },
+      "got": {
+       "covered": false
+      }
+     },
+     {
+      "id": "G9",
+      "note": "paid 3 days after due date",
+      "ok": true,
+      "expect": {
+       "covered": true,
+       "status": "paid_late",
+       "days_overdue": 3
+      },
+      "got": {
+       "covered": true,
+       "status": "paid_late",
+       "days_overdue": 3
+      }
+     },
+     {
+      "id": "G10",
+      "note": "paid on the due date = on time",
+      "ok": true,
+      "expect": {
+       "covered": true,
+       "status": "paid_on_time"
+      },
+      "got": {
+       "covered": true,
+       "status": "paid_on_time"
+      }
+     },
+     {
+      "id": "G11",
+      "note": "credit note + part payment",
+      "ok": true,
+      "expect": {
+       "covered": true,
+       "status": "overdue",
+       "outstanding": "50000"
+      },
+      "got": {
+       "covered": true,
+       "status": "overdue",
+       "outstanding": "50000"
+      }
+     },
+     {
+      "id": "G12",
+      "note": "registered Aug 2025; service in Dec 2026 not yet due",
+      "ok": true,
+      "expect": {
+       "covered": true,
+       "status": "not_due"
+      },
+      "got": {
+       "covered": true,
+       "status": "not_due"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Statutory interest (\u00b1\u20b91 vs independent day-by-day oracle + hand calcs)",
+   "passed": 42,
+   "total": 42,
+   "score": 1.0,
+   "target": 1.0,
+   "detail": [
+    {
+     "id": "N00",
+     "ok": true,
+     "got": "141729.09",
+     "oracle": "141729.09"
+    },
+    {
+     "id": "N01",
+     "ok": true,
+     "got": "154816.39",
+     "oracle": "154816.39"
+    },
+    {
+     "id": "N02",
+     "ok": true,
+     "got": "71806.15",
+     "oracle": "71806.15"
+    },
+    {
+     "id": "N03",
+     "ok": true,
+     "got": "132242.79",
+     "oracle": "132242.79"
+    },
+    {
+     "id": "N04",
+     "ok": true,
+     "got": "121109.72",
+     "oracle": "121109.72"
+    },
+    {
+     "id": "N05",
+     "ok": true,
+     "got": "44683.37",
+     "oracle": "44683.37"
+    },
+    {
+     "id": "N06",
+     "ok": true,
+     "got": "29321.10",
+     "oracle": "29321.10"
+    },
+    {
+     "id": "N07",
+     "ok": true,
+     "got": "25000.52",
+     "oracle": "25000.52"
+    },
+    {
+     "id": "N08",
+     "ok": true,
+     "got": "46505.21",
+     "oracle": "46505.21"
+    },
+    {
+     "id": "N09",
+     "ok": true,
+     "got": "39325.45",
+     "oracle": "39325.45"
+    },
+    {
+     "id": "N10",
+     "ok": true,
+     "got": "73119.84",
+     "oracle": "73119.84"
+    },
+    {
+     "id": "N11",
+     "ok": true,
+     "got": "3560.35",
+     "oracle": "3560.35"
+    },
+    {
+     "id": "N12",
+     "ok": true,
+     "got": "12568.34",
+     "oracle": "12568.34"
+    },
+    {
+     "id": "N13",
+     "ok": true,
+     "got": "69169.06",
+     "oracle": "69169.06"
+    },
+    {
+     "id": "N14",
+     "ok": true,
+     "got": "81741.26",
+     "oracle": "81741.26"
+    },
+    {
+     "id": "N15",
+     "ok": true,
+     "got": "38123.60",
+     "oracle": "38123.60"
+    },
+    {
+     "id": "N16",
+     "ok": true,
+     "got": "65518.73",
+     "oracle": "65518.73"
+    },
+    {
+     "id": "N17",
+     "ok": true,
+     "got": "48050.06",
+     "oracle": "48050.06"
+    },
+    {
+     "id": "N18",
+     "ok": true,
+     "got": "48297.07",
+     "oracle": "48297.07"
+    },
+    {
+     "id": "N19",
+     "ok": true,
+     "got": "50212.99",
+     "oracle": "50212.99"
+    },
+    {
+     "id": "N20",
+     "ok": true,
+     "got": "34470.40",
+     "oracle": "34470.40"
+    },
+    {
+     "id": "N21",
+     "ok": true,
+     "got": "12767.73",
+     "oracle": "12767.73"
+    },
+    {
+     "id": "N22",
+     "ok": true,
+     "got": "26998.13",
+     "oracle": "26998.13"
+    },
+    {
+     "id": "N23",
+     "ok": true,
+     "got": "16390.08",
+     "oracle": "16390.08"
+    },
+    {
+     "id": "N24",
+     "ok": true,
+     "got": "10255.17",
+     "oracle": "10255.17"
+    },
+    {
+     "id": "N25",
+     "ok": true,
+     "got": "29785.25",
+     "oracle": "29785.25"
+    },
+    {
+     "id": "N26",
+     "ok": true,
+     "got": "62674.17",
+     "oracle": "62674.17"
+    },
+    {
+     "id": "N27",
+     "ok": true,
+     "got": "17257.29",
+     "oracle": "17257.29"
+    },
+    {
+     "id": "N28",
+     "ok": true,
+     "got": "71941.18",
+     "oracle": "71941.18"
+    },
+    {
+     "id": "N29",
+     "ok": true,
+     "got": "51931.13",
+     "oracle": "51931.13"
+    },
+    {
+     "id": "N30",
+     "ok": true,
+     "got": "26500.35",
+     "oracle": "26500.35"
+    },
+    {
+     "id": "N31",
+     "ok": true,
+     "got": "33929.38",
+     "oracle": "33929.38"
+    },
+    {
+     "id": "N32",
+     "ok": true,
+     "got": "7671.56",
+     "oracle": "7671.56"
+    },
+    {
+     "id": "N33",
+     "ok": true,
+     "got": "274.74",
+     "oracle": "274.74"
+    },
+    {
+     "id": "N34",
+     "ok": true,
+     "got": "21516.01",
+     "oracle": "21516.01"
+    },
+    {
+     "id": "N35",
+     "ok": true,
+     "got": "12174.43",
+     "oracle": "12174.43"
+    },
+    {
+     "id": "N36",
+     "ok": true,
+     "got": "139470.82",
+     "oracle": "139470.82"
+    },
+    {
+     "id": "N37",
+     "ok": true,
+     "got": "8612.72",
+     "oracle": "8612.72"
+    },
+    {
+     "id": "N38",
+     "ok": true,
+     "got": "79728.00",
+     "oracle": "79728.00"
+    },
+    {
+     "id": "N39",
+     "ok": true,
+     "got": "33330.29",
+     "oracle": "33330.29"
+    },
+    {
+     "id": "I1",
+     "ok": true,
+     "got": "1401.37",
+     "hand": "1401.37"
+    },
+    {
+     "id": "I2",
+     "ok": true,
+     "got": "2684.86",
+     "hand": "2684.86"
+    }
+   ]
+  },
+  {
+   "name": "Escalation ladder (hand-labelled policy cases)",
+   "passed": 40,
+   "total": 40,
+   "score": 1.0,
+   "target": 0.95,
+   "detail": [
+    {
+     "id": "L01",
+     "ok": true,
+     "got": 1,
+     "expect": 1
+    },
+    {
+     "id": "L02",
+     "ok": true,
+     "got": 1,
+     "expect": 1
+    },
+    {
+     "id": "L03",
+     "ok": true,
+     "got": 1,
+     "expect": 1
+    },
+    {
+     "id": "L04",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L05",
+     "ok": true,
+     "got": 1,
+     "expect": 1
+    },
+    {
+     "id": "L06",
+     "ok": true,
+     "got": 3,
+     "expect": 3
+    },
+    {
+     "id": "L07",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L08",
+     "ok": true,
+     "got": 4,
+     "expect": 4
+    },
+    {
+     "id": "L09",
+     "ok": true,
+     "got": 3,
+     "expect": 3
+    },
+    {
+     "id": "L10",
+     "ok": true,
+     "got": 5,
+     "expect": 5
+    },
+    {
+     "id": "L11",
+     "ok": true,
+     "got": "hold_notice_period",
+     "expect": "hold_notice_period"
+    },
+    {
+     "id": "L12",
+     "ok": true,
+     "got": 4,
+     "expect": 4
+    },
+    {
+     "id": "L13",
+     "ok": true,
+     "got": "hold_recent_contact",
+     "expect": "hold_recent_contact"
+    },
+    {
+     "id": "L14",
+     "ok": true,
+     "got": "hold_recent_contact",
+     "expect": "hold_recent_contact"
+    },
+    {
+     "id": "L15",
+     "ok": true,
+     "got": 3,
+     "expect": 3
+    },
+    {
+     "id": "L16",
+     "ok": true,
+     "got": "hold_promise",
+     "expect": "hold_promise"
+    },
+    {
+     "id": "L17",
+     "ok": true,
+     "got": "hold_promise",
+     "expect": "hold_promise"
+    },
+    {
+     "id": "L18",
+     "ok": true,
+     "got": 3,
+     "expect": 3
+    },
+    {
+     "id": "L19",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L20",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L21",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L22",
+     "ok": true,
+     "got": 3,
+     "expect": 3
+    },
+    {
+     "id": "L23",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L24",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L25",
+     "ok": true,
+     "got": 1,
+     "expect": 1
+    },
+    {
+     "id": "L26",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L27",
+     "ok": true,
+     "got": 4,
+     "expect": 4
+    },
+    {
+     "id": "L28",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L29",
+     "ok": true,
+     "got": "hold_dispute",
+     "expect": "hold_dispute"
+    },
+    {
+     "id": "L30",
+     "ok": true,
+     "got": "nothing_due",
+     "expect": "nothing_due"
+    },
+    {
+     "id": "L31",
+     "ok": true,
+     "got": 1,
+     "expect": 1
+    },
+    {
+     "id": "L32",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L33",
+     "ok": true,
+     "got": 1,
+     "expect": 1
+    },
+    {
+     "id": "L34",
+     "ok": true,
+     "got": 3,
+     "expect": 3
+    },
+    {
+     "id": "L35",
+     "ok": true,
+     "got": 2,
+     "expect": 2
+    },
+    {
+     "id": "L36",
+     "ok": true,
+     "got": 4,
+     "expect": 4
+    },
+    {
+     "id": "L37",
+     "ok": true,
+     "got": 3,
+     "expect": 3
+    },
+    {
+     "id": "L38",
+     "ok": true,
+     "got": 4,
+     "expect": 4
+    },
+    {
+     "id": "L39",
+     "ok": true,
+     "got": 1,
+     "expect": 1
+    },
+    {
+     "id": "L40",
+     "ok": true,
+     "got": 5,
+     "expect": 5
+    }
+   ]
+  },
+  {
+   "name": "Law retrieval (Pinecone + rerank)",
+   "passed": 31,
+   "total": 32,
+   "score": 0.96875,
+   "recall_at_4": 0.9583333333333334,
+   "refusal": 1.0,
+   "target": 0.9,
+   "detail": [
+    {
+     "q": "What interest can I charge if my buyer pays late?",
+     "ok": true,
+     "expect": [
+      "s.16"
+     ],
+     "top": [
+      "MSMED Act 2006, s.16",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.2(b)"
+     ],
+     "found": true,
+     "best": 0.258
+    },
+    {
+     "q": "How many days does a buyer have to pay if we have no written agreement?",
+     "ok": true,
+     "expect": [
+      "s.15",
+      "s.2(b)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.15",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.2(b)",
+      "MSMED Act 2006, s.16"
+     ],
+     "found": true,
+     "best": 0.237
+    },
+    {
+     "q": "Can we agree on 90 days credit with a buyer?",
+     "ok": true,
+     "expect": [
+      "s.15"
+     ],
+     "top": [
+      "MSMED Act 2006, s.15",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.16",
+      "MSMED Act 2006, s.18"
+     ],
+     "found": true,
+     "best": 0.004
+    },
+    {
+     "q": "When is my supply considered accepted if the buyer says nothing?",
+     "ok": true,
+     "expect": [
+      "s.2(b)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.2(b)",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.16",
+      "MSMED Act 2006, s.18"
+     ],
+     "found": true,
+     "best": 0.032
+    },
+    {
+     "q": "What if the buyer objects to the goods within 15 days?",
+     "ok": true,
+     "expect": [
+      "s.2(b)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.2(b)",
+      "MSMED Act 2006, s.15",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.16"
+     ],
+     "found": true,
+     "best": 0.167
+    },
+    {
+     "q": "Where can I file a case against a buyer who doesn't pay?",
+     "ok": true,
+     "expect": [
+      "s.18"
+     ],
+     "top": [
+      "MSMED Act 2006, s.18",
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.15"
+     ],
+     "found": true,
+     "best": 0.044
+    },
+    {
+     "q": "Can the facilitation council do arbitration?",
+     "ok": true,
+     "expect": [
+      "s.18"
+     ],
+     "top": [
+      "MSMED Act 2006, s.18",
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.21"
+     ],
+     "found": true,
+     "best": 0.682
+    },
+    {
+     "q": "How long does the council take to decide a reference?",
+     "ok": true,
+     "expect": [
+      "s.18"
+     ],
+     "top": [
+      "MSMED Act 2006, s.18",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.19",
+      "MSMED Act 2006, s.2(b)"
+     ],
+     "found": true,
+     "best": 0.088
+    },
+    {
+     "q": "Can the buyer appeal the council's award without paying?",
+     "ok": true,
+     "expect": [
+      "s.19"
+     ],
+     "top": [
+      "MSMED Act 2006, s.19",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.18",
+      "PIB (Ministry of MSME), 25 Aug 2026"
+     ],
+     "found": true,
+     "best": 0.004
+    },
+    {
+     "q": "Does the buyer have to disclose unpaid MSME dues in its accounts?",
+     "ok": true,
+     "expect": [
+      "s.22"
+     ],
+     "top": [
+      "MSMED Act 2006, s.22",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.20",
+      "MSMED Act 2006, s.17"
+     ],
+     "found": true,
+     "best": 0.601
+    },
+    {
+     "q": "Can the buyer claim the MSME interest as a tax deduction?",
+     "ok": true,
+     "expect": [
+      "s.23"
+     ],
+     "top": [
+      "MSMED Act 2006, s.23",
+      "MSMED Act 2006, s.16",
+      "MSMED Act 2006, s.22",
+      "RBI FAQs on MSMEs (delayed payments)"
+     ],
+     "found": true,
+     "best": 0.078
+    },
+    {
+     "q": "Does a late-paying buyer lose its income tax deduction for the purchase?",
+     "ok": false,
+     "expect": [
+      "37(2)",
+      "37(2)(g)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.22",
+      "MSMED Act 2006, s.2(b)",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.15"
+     ],
+     "found": true,
+     "best": 0.005
+    },
+    {
+     "q": "Can a buyer get the deduction if it pays after the year ends but before filing the return?",
+     "ok": true,
+     "expect": [
+      "37(2)(g) and (3)",
+      "37(2)"
+     ],
+     "top": [
+      "Income-tax Act 2025, s.37(2)(g) and (3)",
+      "Income-tax Act 2025, s.37(2)",
+      "MSMED Act 2006, s.22",
+      "MSMED Act 2006, s.23"
+     ],
+     "found": true,
+     "best": 0.055
+    },
+    {
+     "q": "What is the current RBI bank rate?",
+     "ok": true,
+     "expect": [
+      "RBI Monetary Policy"
+     ],
+     "top": [
+      "RBI Monetary Policy Statement, 4 Dec 2026",
+      "MSMED Act 2006, s.16",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "RBI circular 7 Jul 2021 / MSME OM 2 Jul 2021"
+     ],
+     "found": true,
+     "best": 0.207
+    },
+    {
+     "q": "Who counts as a supplier under the MSMED Act?",
+     "ok": true,
+     "expect": [
+      "s.2(n)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.2(n)",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.21",
+      "MSMED Act 2006, s.2(d)"
+     ],
+     "found": true,
+     "best": 0.616
+    },
+    {
+     "q": "Are retail and wholesale traders treated as MSMEs?",
+     "ok": true,
+     "expect": [
+      "RBI circular"
+     ],
+     "top": [
+      "RBI circular 7 Jul 2021 / MSME OM 2 Jul 2021",
+      "MSMED Act 2006, s.2(g)",
+      "MSMED Act 2006, s.21",
+      "MSMED Act 2006, s.2(h)"
+     ],
+     "found": true,
+     "best": 0.895
+    },
+    {
+     "q": "Do the delayed payment provisions override other laws?",
+     "ok": true,
+     "expect": [
+      "s.24"
+     ],
+     "top": [
+      "MSMED Act 2006, s.22",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.16",
+      "MSMED Act 2006, s.24"
+     ],
+     "found": true,
+     "best": 0.003
+    },
+    {
+     "q": "Is the buyer liable to pay the amount with interest?",
+     "ok": true,
+     "expect": [
+      "s.17",
+      "s.16"
+     ],
+     "top": [
+      "MSMED Act 2006, s.16",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.17",
+      "MSMED Act 2006, s.15"
+     ],
+     "found": true,
+     "best": 0.752
+    },
+    {
+     "q": "What is the appointed day?",
+     "ok": true,
+     "expect": [
+      "s.2(b)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.2(b)",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.16",
+      "RBI FAQs on MSMEs (delayed payments)"
+     ],
+     "found": true,
+     "best": 0.666
+    },
+    {
+     "q": "How is the facilitation council constituted?",
+     "ok": true,
+     "expect": [
+      "s.21"
+     ],
+     "top": [
+      "MSMED Act 2006, s.21",
+      "MSMED Act 2006, s.20",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.18"
+     ],
+     "found": true,
+     "best": 0.537
+    },
+    {
+     "q": "Who sets up the Micro and Small Enterprises Facilitation Council?",
+     "ok": true,
+     "expect": [
+      "s.20"
+     ],
+     "top": [
+      "MSMED Act 2006, s.20",
+      "MSMED Act 2006, s.21",
+      "MSMED Act 2006, s.18",
+      "PIB (Ministry of MSME), 25 Aug 2026"
+     ],
+     "found": true,
+     "best": 0.873
+    },
+    {
+     "q": "Does compound interest apply even if our contract says no interest?",
+     "ok": true,
+     "expect": [
+      "s.16"
+     ],
+     "top": [
+      "MSMED Act 2006, s.16",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.22",
+      "MSMED Act 2006, s.17"
+     ],
+     "found": true,
+     "best": 0.07
+    },
+    {
+     "q": "What is a micro enterprise?",
+     "ok": true,
+     "expect": [
+      "s.2(h)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.2(h)",
+      "Income-tax Act 2025, s.37(2)(g) and (3)",
+      "MSMED Act 2006, s.2(n)",
+      "MSMED Act 2006, s.21"
+     ],
+     "found": true,
+     "best": 0.681
+    },
+    {
+     "q": "What is a medium enterprise?",
+     "ok": true,
+     "expect": [
+      "s.2(g)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.2(g)",
+      "MSMED Act 2006, s.2(e)",
+      "MSMED Act 2006, s.2(n)",
+      "Income-tax Act 2025, s.37(2)(g) and (3)"
+     ],
+     "found": true,
+     "best": 0.571
+    },
+    {
+     "q": "What is the GST rate on corrugated boxes?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "How do I register a private limited company?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "What is the penalty for late filing of GSTR-3B?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "Can I get a bank loan under the Mudra scheme?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "What is the capital of Tamil Nadu?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "How do I apply for an import export code?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "What is the minimum wage in Chennai?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "How do I file an income tax return online?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    }
+   ]
+  },
+  {
+   "name": "Law retrieval (offline BM25 fallback)",
+   "passed": 32,
+   "total": 32,
+   "score": 1.0,
+   "recall_at_4": 1.0,
+   "refusal": 1.0,
+   "target": 0.9,
+   "detail": [
+    {
+     "q": "What interest can I charge if my buyer pays late?",
+     "ok": true,
+     "expect": [
+      "s.16"
+     ],
+     "top": [
+      "MSMED Act 2006, s.16",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "MSMED Act 2006, s.22"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "How many days does a buyer have to pay if we have no written agreement?",
+     "ok": true,
+     "expect": [
+      "s.15",
+      "s.2(b)"
+     ],
+     "top": [
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.2(b)",
+      "MSMED Act 2006, s.18"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Can we agree on 90 days credit with a buyer?",
+     "ok": true,
+     "expect": [
+      "s.15"
+     ],
+     "top": [
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.2(b)",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.18"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "When is my supply considered accepted if the buyer says nothing?",
+     "ok": true,
+     "expect": [
+      "s.2(b)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.2(b)",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.22",
+      "RBI FAQs on MSMEs (delayed payments)"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "What if the buyer objects to the goods within 15 days?",
+     "ok": true,
+     "expect": [
+      "s.2(b)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.15",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.2(b)",
+      "MSMED Act 2006, s.18"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Where can I file a case against a buyer who doesn't pay?",
+     "ok": true,
+     "expect": [
+      "s.18"
+     ],
+     "top": [
+      "MSMED Act 2006, s.18",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.21",
+      "MSMED Act 2006, s.19"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Can the facilitation council do arbitration?",
+     "ok": true,
+     "expect": [
+      "s.18"
+     ],
+     "top": [
+      "MSMED Act 2006, s.18",
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "MSMED Act 2006, s.20",
+      "MSMED Act 2006, s.21"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "How long does the council take to decide a reference?",
+     "ok": true,
+     "expect": [
+      "s.18"
+     ],
+     "top": [
+      "MSMED Act 2006, s.18",
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "MSMED Act 2006, s.19",
+      "RBI FAQs on MSMEs (delayed payments)"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Can the buyer appeal the council's award without paying?",
+     "ok": true,
+     "expect": [
+      "s.19"
+     ],
+     "top": [
+      "MSMED Act 2006, s.19",
+      "MSMED Act 2006, s.18",
+      "MSMED Act 2006, s.20",
+      "MSMED Act 2006, s.22"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Does the buyer have to disclose unpaid MSME dues in its accounts?",
+     "ok": true,
+     "expect": [
+      "s.22"
+     ],
+     "top": [
+      "MSMED Act 2006, s.22",
+      "MSMED Act 2006, s.20",
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "RBI FAQs on MSMEs (delayed payments)"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Can the buyer claim the MSME interest as a tax deduction?",
+     "ok": true,
+     "expect": [
+      "s.23"
+     ],
+     "top": [
+      "Income-tax Act 2025, s.37(2)",
+      "MSMED Act 2006, s.23",
+      "Income-tax Act 2025, s.37(2)(g) and (3)",
+      "MSMED Act 2006, s.16"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Does a late-paying buyer lose its income tax deduction for the purchase?",
+     "ok": true,
+     "expect": [
+      "37(2)",
+      "37(2)(g)"
+     ],
+     "top": [
+      "Income-tax Act 2025, s.37(2)",
+      "Income-tax Act 2025, s.37(2)(g) and (3)",
+      "MSMED Act 2006, s.23",
+      "MSMED Act 2006, s.22"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Can a buyer get the deduction if it pays after the year ends but before filing the return?",
+     "ok": true,
+     "expect": [
+      "37(2)(g) and (3)",
+      "37(2)"
+     ],
+     "top": [
+      "Income-tax Act 2025, s.37(2)(g) and (3)",
+      "Income-tax Act 2025, s.37(2)",
+      "MSMED Act 2006, s.22",
+      "MSMED Act 2006, s.23"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "What is the current RBI bank rate?",
+     "ok": true,
+     "expect": [
+      "RBI Monetary Policy"
+     ],
+     "top": [
+      "RBI Monetary Policy Statement, 4 Dec 2026",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.16",
+      "MSMED Act 2006, s.2(n)"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Who counts as a supplier under the MSMED Act?",
+     "ok": true,
+     "expect": [
+      "s.2(n)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.2(n)",
+      "MSMED Act 2006, s.17",
+      "RBI circular 7 Jul 2021 / MSME OM 2 Jul 2021",
+      "MSMED Act 2006, s.18"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Are retail and wholesale traders treated as MSMEs?",
+     "ok": true,
+     "expect": [
+      "RBI circular"
+     ],
+     "top": [
+      "RBI circular 7 Jul 2021 / MSME OM 2 Jul 2021",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.21",
+      "PIB (Ministry of MSME), 25 Aug 2026"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Do the delayed payment provisions override other laws?",
+     "ok": true,
+     "expect": [
+      "s.24"
+     ],
+     "top": [
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "MSMED Act 2006, s.24",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.18"
+     ],
+     "found": true,
+     "best": 0.98
+    },
+    {
+     "q": "Is the buyer liable to pay the amount with interest?",
+     "ok": true,
+     "expect": [
+      "s.17",
+      "s.16"
+     ],
+     "top": [
+      "MSMED Act 2006, s.16",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.17",
+      "RBI Monetary Policy Statement, 4 Dec 2026"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "What is the appointed day?",
+     "ok": true,
+     "expect": [
+      "s.2(b)"
+     ],
+     "top": [
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.2(b)",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.16"
+     ],
+     "found": true,
+     "best": 0.825
+    },
+    {
+     "q": "How is the facilitation council constituted?",
+     "ok": true,
+     "expect": [
+      "s.21"
+     ],
+     "top": [
+      "MSMED Act 2006, s.20",
+      "MSMED Act 2006, s.21",
+      "MSMED Act 2006, s.18",
+      "RBI FAQs on MSMEs (delayed payments)"
+     ],
+     "found": true,
+     "best": 0.721
+    },
+    {
+     "q": "Who sets up the Micro and Small Enterprises Facilitation Council?",
+     "ok": true,
+     "expect": [
+      "s.20"
+     ],
+     "top": [
+      "MSMED Act 2006, s.20",
+      "MSMED Act 2006, s.18",
+      "MSMED Act 2006, s.21",
+      "PIB (Ministry of MSME), 25 Aug 2026"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "Does compound interest apply even if our contract says no interest?",
+     "ok": true,
+     "expect": [
+      "s.16"
+     ],
+     "top": [
+      "MSMED Act 2006, s.16",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "RBI Monetary Policy Statement, 4 Dec 2026",
+      "MSMED Act 2006, s.22"
+     ],
+     "found": true,
+     "best": 1.0
+    },
+    {
+     "q": "What is a micro enterprise?",
+     "ok": true,
+     "expect": [
+      "s.2(h)"
+     ],
+     "top": [
+      "RBI FAQs on MSMEs (delayed payments)",
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "MSMED Act 2006, s.2(h)",
+      "MSMED Act 2006, s.21"
+     ],
+     "found": true,
+     "best": 0.457
+    },
+    {
+     "q": "What is a medium enterprise?",
+     "ok": true,
+     "expect": [
+      "s.2(g)"
+     ],
+     "top": [
+      "RBI FAQs on MSMEs (delayed payments)",
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "MSMED Act 2006, s.2(g)",
+      "RBI circular 7 Jul 2021 / MSME OM 2 Jul 2021"
+     ],
+     "found": true,
+     "best": 0.5
+    },
+    {
+     "q": "What is the GST rate on corrugated boxes?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "How do I register a private limited company?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "What is the penalty for late filing of GSTR-3B?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "Can I get a bank loan under the Mudra scheme?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "What is the capital of Tamil Nadu?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "How do I apply for an import export code?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "What is the minimum wage in Chennai?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "How do I file an income tax return online?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    }
+   ]
+  },
+  {
+   "name": "Law retrieval HELD-OUT, never tuned on (Pinecone + rerank)",
+   "passed": 13,
+   "total": 16,
+   "score": 0.8125,
+   "recall_at_4": 0.75,
+   "refusal": 1.0,
+   "target": 0.9,
+   "detail": [
+    {
+     "q": "My customer is 3 months late. How much extra can I legally ask for?",
+     "ok": false,
+     "expect": [
+      "s.16"
+     ],
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "Is there a maximum credit period the law allows?",
+     "ok": true,
+     "expect": [
+      "s.15"
+     ],
+     "top": [
+      "MSMED Act 2006, s.15",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.16",
+      "Income-tax Act 2025, s.37(2)"
+     ],
+     "found": true,
+     "best": 0.016
+    },
+    {
+     "q": "The buyer rejected part of the goods in writing within a week. When does the payment clock start?",
+     "ok": true,
+     "expect": [
+      "s.2(b)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.2(b)",
+      "MSMED Act 2006, s.15",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.16"
+     ],
+     "found": true,
+     "best": 0.001
+    },
+    {
+     "q": "Which body can I approach for unpaid dues as a small enterprise?",
+     "ok": true,
+     "expect": [
+      "s.18",
+      "s.20"
+     ],
+     "top": [
+      "MSMED Act 2006, s.18",
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.20"
+     ],
+     "found": true,
+     "best": 0.05
+    },
+    {
+     "q": "Will the council try conciliation first?",
+     "ok": true,
+     "expect": [
+      "s.18"
+     ],
+     "top": [
+      "MSMED Act 2006, s.18",
+      "PIB (Ministry of MSME), 25 Aug 2026",
+      "MSMED Act 2006, s.19",
+      "RBI FAQs on MSMEs (delayed payments)"
+     ],
+     "found": true,
+     "best": 0.114
+    },
+    {
+     "q": "Must the buyer deposit money before challenging the council's decision?",
+     "ok": true,
+     "expect": [
+      "s.19"
+     ],
+     "top": [
+      "MSMED Act 2006, s.19",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.18",
+      "PIB (Ministry of MSME), 25 Aug 2026"
+     ],
+     "found": true,
+     "best": 0.003
+    },
+    {
+     "q": "Does my buyer have to report what it owes me in its audited accounts?",
+     "ok": true,
+     "expect": [
+      "s.22"
+     ],
+     "top": [
+      "MSMED Act 2006, s.22",
+      "MSMED Act 2006, s.23",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.17"
+     ],
+     "found": true,
+     "best": 0.019
+    },
+    {
+     "q": "Is the delayed payment interest tax deductible for the buyer?",
+     "ok": false,
+     "expect": [
+      "s.23"
+     ],
+     "top": [
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.16",
+      "MSMED Act 2006, s.22",
+      "PIB (Ministry of MSME), 25 Aug 2026"
+     ],
+     "found": true,
+     "best": 0.045
+    },
+    {
+     "q": "If the buyer pays me only next year, when can it claim the expense?",
+     "ok": true,
+     "expect": [
+      "37(2)",
+      "37(2)(g)"
+     ],
+     "top": [
+      "Income-tax Act 2025, s.37(2)(g) and (3)",
+      "MSMED Act 2006, s.22",
+      "Income-tax Act 2025, s.37(2)",
+      "RBI FAQs on MSMEs (delayed payments)"
+     ],
+     "found": true,
+     "best": 0.001
+    },
+    {
+     "q": "Is interest payable even if the purchase order says interest-free credit?",
+     "ok": true,
+     "expect": [
+      "s.16"
+     ],
+     "top": [
+      "MSMED Act 2006, s.16",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.22"
+     ],
+     "found": true,
+     "best": 0.002
+    },
+    {
+     "q": "Who is a buyer under the MSMED Act?",
+     "ok": true,
+     "expect": [
+      "s.2(d)"
+     ],
+     "top": [
+      "MSMED Act 2006, s.2(d)",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.17",
+      "MSMED Act 2006, s.2(b)"
+     ],
+     "found": true,
+     "best": 0.901
+    },
+    {
+     "q": "Does the MSMED Act protect wholesale traders against late payment?",
+     "ok": false,
+     "expect": [
+      "RBI circular"
+     ],
+     "top": [
+      "MSMED Act 2006, s.16",
+      "RBI FAQs on MSMEs (delayed payments)",
+      "MSMED Act 2006, s.15",
+      "MSMED Act 2006, s.2(b)"
+     ],
+     "found": true,
+     "best": 0.085
+    },
+    {
+     "q": "How do I trademark my brand name?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "What documents do I need for a GST refund?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "How much is the EPF contribution for employees?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    },
+    {
+     "q": "Which bank gives the cheapest working capital loan?",
+     "ok": true,
+     "expect": null,
+     "top": [],
+     "found": false,
+     "best": 0.0
+    }
+   ]
+  },
+  {
+   "name": "Robustness & error handling",
+   "passed": 10,
+   "total": 10,
+   "score": 1.0,
+   "target": 1.0,
+   "detail": [
+    {
+     "check": "non-Excel upload -> friendly fatal message",
+     "ok": true
+    },
+    {
+     "check": "missing Parties sheet -> fatal message",
+     "ok": true
+    },
+    {
+     "check": "missing column -> fatal message",
+     "ok": true
+    },
+    {
+     "check": "unknown party row quarantined",
+     "ok": true
+    },
+    {
+     "check": "negative amount quarantined",
+     "ok": true
+    },
+    {
+     "check": "bad date quarantined",
+     "ok": true
+    },
+    {
+     "check": "orphan receipt reported",
+     "ok": true
+    },
+    {
+     "check": "AI unavailable -> LLMUnavailable raised (callers use safe templates)",
+     "ok": true
+    },
+    {
+     "check": "Pinecone down -> local BM25 search still answers",
+     "ok": true
+    },
+    {
+     "check": "budget reached -> paid model refused",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "name": "Message drafts (AI writer \u2192 code critic \u2192 independent AI judge)",
+   "passed": 15,
+   "total": 40,
+   "score": 0.375,
+   "target": 0.95,
+   "critic_first_try": 1.0,
+   "critic_final": 1.0,
+   "judge_pass_ai_drafts": 0.358974358974359,
+   "template_fallbacks": 1,
+   "detail": [
+    {
+     "buyer": "Kaveri Fresh Foods Pvt Ltd",
+     "as_of": "2026-12-28",
+     "step": 4,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Claims compound interest at monthly rests (not stated in MSMED Act; uses simple interest)",
+       "References to sections 16 and 17 imply penalties/charges not clearly supported by the text; ensure exact legal basis",
+       "Total claim formatting uses lakh notation but amounts are correct; ensure consistent formatting across document",
+       "Draft status note at top (DRAFT) should be removed in final version and signatory details verified"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 278
+    },
+    {
+     "buyer": "Kaveri Fresh Foods Pvt Ltd",
+     "as_of": "2026-12-28",
+     "step": 3,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": []
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 199
+    },
+    {
+     "buyer": "Kaveri Fresh Foods Pvt Ltd",
+     "as_of": "2026-12-28",
+     "step": 3,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Legal claims about tax deductions may be inaccurate (s.37(2)(g) reference and MSMED Act s.16/s.23 interpretation unclear)",
+       "Need to verify tax treatment of MSMED Act interest for deductible purposes with updated Act year",
+       "Minor formatting: ensure consistent use of \u20b9 symbol and spacing"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 133
+    },
+    {
+     "buyer": "Nilgiri Home Care Ltd",
+     "as_of": "2026-12-28",
+     "step": 2,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Rounding difference: statutory interest for 0406 shown as \u20b935,616 in draft vs \u20b935,615.85 in facts",
+       "Mention of waiver conditional on payment by 07 Jan 2027; ensure this date is realistic and aligns with internal policy"
+      ]
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 180
+    },
+    {
+     "buyer": "Nilgiri Home Care Ltd",
+     "as_of": "2026-12-28",
+     "step": 2,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": false,
+      "issues": [
+       "Interest calculation method wrongly described as 'compound interest with monthly rests' (MSMED s16 uses simple interest);",
+       "Paise are present in FACTS but draft rounds amounts to \u20b9 and mismatches (\u20b935,616 vs \u20b935,615.85; \u20b918,576 vs \u20b918,576.20; \u20b93,997 vs \u20b93,997.39; total \u20b958,189 vs \u20b958,189.44);",
+       "Total outstanding/interest/total in draft do not exactly match FACTS;",
+       "Draft does not reflect waiver (STEP 2: waiver offered: False) and may need explicit statement of waiver stance;",
+       "Some line-items show zero outstanding for SLP/26-27/0408 though interest accrues; ensure consistency with facts."
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 165
+    },
+    {
+     "buyer": "Nilgiri Home Care Ltd",
+     "as_of": "2026-12-28",
+     "step": 1,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 5,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Draft omits interest component and total including interest (\u20b958,189.44 interest; \u20b91,763,289.44 total).",
+       "Could optionally state payment deadline or next step if not received; currently asks for expected payment date only."
+      ]
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 121
+    },
+    {
+     "buyer": "Marina Pharma Distributors LLP",
+     "as_of": "2026-12-28",
+     "step": 3,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "\u20b921,489.17 vs \u20b921,489 (rounded) in body"
+      ]
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 167
+    },
+    {
+     "buyer": "Marina Pharma Distributors LLP",
+     "as_of": "2026-12-28",
+     "step": 3,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": []
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 136
+    },
+    {
+     "buyer": "Marina Pharma Distributors LLP",
+     "as_of": "2026-12-28",
+     "step": 2,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": []
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 170
+    },
+    {
+     "buyer": "Marina Pharma Distributors LLP",
+     "as_of": "2026-12-28",
+     "step": 2,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": []
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 133
+    },
+    {
+     "buyer": "Adyar Electronics Assembly Pvt Ltd",
+     "as_of": "2026-12-28",
+     "step": 1,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Total outstanding ignores interest (should reflect \u20b954,75,82.30 per facts)",
+       "Interest amounts not shown on individual invoices",
+       "Invoices/dates in draft may need confirmation to ensure accuracy"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 126
+    },
+    {
+     "buyer": "Coimbatore Spinning Mills Ltd",
+     "as_of": "2026-12-28",
+     "step": 3,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Total claim amount shown as \u20b915,00,150 vs actual \u20b915,00,150.37 (paise mismatch).",
+       "Total/interest rounding: include paise to match totals exactly (\u20b944,610.37 and \u20b91,500,150.37).",
+       "Consider consistent numeral formatting for readability (\u20b91,455,540.00 vs \u20b914,55,540).",
+       "Date and deadline should be clearly stated in standard format (07 Jan 2027)."
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 137
+    },
+    {
+     "buyer": "Coimbatore Spinning Mills Ltd",
+     "as_of": "2026-12-28",
+     "step": 3,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Interest per invoice sums to \u20b944,611 vs \u20b944,610.37 (paise mismatch)",
+       "Total interest/overall total shown without paise (\u20b91,500,150 vs \u20b91,500,150.37)",
+       "Minor rounding in line-item figures (\u20b920,135; \u20b915,838; \u20b98,638) vs precise \u20b920,134.65; \u20b915,837.69; \u20b98,638.03",
+       "Inconsistent formatting of rupee figures (use of comma placements)"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 179
+    },
+    {
+     "buyer": "Coimbatore Spinning Mills Ltd",
+     "as_of": "2026-12-28",
+     "step": 2,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Total/interest figures do not exactly match (\u20b90.37 discrepancy in total)",
+       "Statement about 'compound interest with monthly rests' not aligned with MSMED Act wording",
+       "Total outstanding formatting uses lakh/comat inconsistent with local practice (\u20b914,55,540) but numeric value should be 1,455,540.00 and 1,500,150.37 as per FACTS"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 150
+    },
+    {
+     "buyer": "Coimbatore Spinning Mills Ltd",
+     "as_of": "2026-12-28",
+     "step": 2,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Interest figure inconsistency: stated statutory interest \u20b944,610.37 in facts vs \u20b944,610 in draft total.",
+       "Total interest and total claim require exact alignment with the line items (44,611 vs 44,610.37 sum discrepancy).",
+       "Consider standardizing rupee formatting for consistency (\u20b9 symbols and spacing)."
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 173
+    },
+    {
+     "buyer": "Madurai Sweets & Savouries Pvt Ltd",
+     "as_of": "2026-12-28",
+     "step": 2,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Per-invoice interest amounts do not match FACTS exactly (6,517 vs 6,516.53; 5,629 vs 5,629.03; 4,612 vs 4,611.69).",
+       "Total statutory interest stated as \u20b916,757 vs FACTS  \u20b916,757.25 (rounding mismatch).",
+       "Total outstanding principal shown as \u20b90 is correct, but the line-item aggregation and the total claim should align exactly with the provided figures (\u20b916,757.25).",
+       "Statement attributing interest rate/compounding to MSMED Act s.16 as 'three times the RBI Bank Rate' may be inaccurate; MSMED s.16 prescribes interest on delayed payments but the exact rate/compounding mechanism is not consistently defined as 'three times RBI Bank Rate' in the Act. Needs precise, compliant phrasing or citation to the applicable rule.",
+       "The reference to 'As a registered small enterprise' and the use of UDYAM registration is fine, but ensure it matches the claimant's status and registered details; otherwise may appear boilerplate.",
+       "Overall wording could be tightened to reflect exact figures and avoid potential misstatement of statutory interest terms."
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 173
+    },
+    {
+     "buyer": "Madurai Sweets & Savouries Pvt Ltd",
+     "as_of": "2026-12-28",
+     "step": 2,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Total statutory interest amount roundings do not match FACTS (16757.25 vs 16758)",
+       "Per-invoice interest amounts rounded to whole rupees (6517, 5629, 4612) do not sum to 16757.25",
+       "Statement that Section 16 provides for compound interest with monthly rests is inaccurate (MSMED Act s.16 specifies interest at three times the RBI Bank Rate; generally simple interest)"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 169
+    },
+    {
+     "buyer": "Pondy Organics Pvt Ltd",
+     "as_of": "2026-12-28",
+     "step": 1,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 5,
+      "sendable": true,
+      "issues": []
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 136
+    },
+    {
+     "buyer": "Salem Steel Fabricators Pvt Ltd",
+     "as_of": "2026-12-28",
+     "step": 5,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Waiver status not explicitly stated as False in the draft",
+       "Ensure explicit reference to MSMED Act, 2006 sections 17 and 18 in body (though cited, ensure consistency in wording)"
+      ]
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 123
+    },
+    {
+     "buyer": "Salem Steel Fabricators Pvt Ltd",
+     "as_of": "2026-12-28",
+     "step": 4,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "nvidia/nemotron-3.5-super-vl:free",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Interest calculation uses 'compound interest with monthly rests' which is not clearly supported by MSMED Act provisions cited (s.16, s.17); consider stating simple interest or RBI rate with monthly rests if permissible",
+       "Dates of payment due (30 June 2026; 28 July 2026; 24 August 2026) should align with invoice terms and be clearly specified as due dates for each invoice",
+       "No waiver offered in draft; if waiver is not intended, ensure language reflects that clearly"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 227
+    },
+    {
+     "buyer": "Kaveri Fresh Foods Pvt Ltd",
+     "as_of": "2027-01-18",
+     "step": 4,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": true,
+     "by": "safe template",
+     "judge": null,
+     "judge_ok": false,
+     "ok": true,
+     "words": 284
+    },
+    {
+     "buyer": "Kaveri Fresh Foods Pvt Ltd",
+     "as_of": "2027-01-18",
+     "step": 3,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Interest figure rounded in text (\u20b975,974 vs \u20b975,973.87) in the body",
+       "Date format and deadline should be explicit (28 Jan 2027) with year consistency",
+       "Consider aligning 'Udyam' reference formatting for consistency"
+      ]
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 145
+    },
+    {
+     "buyer": "Kaveri Fresh Foods Pvt Ltd",
+     "as_of": "2027-01-18",
+     "step": 3,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Rounding: total \u20b915,33,274 vs \u20b915,33,273.87; \u20b914,57,300 + \u20b975,974 would equal \u20b915,33,274 (rounded)",
+       "Assertion on deductibility of interest may be legally uncertain; avoid stating not deductible without precise interpretation of MSMED Act s.23",
+       "Minor formatting: align numbers with Indian numbering consistently (lakhs/crores)"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 141
+    },
+    {
+     "buyer": "Nilgiri Home Care Ltd",
+     "as_of": "2027-01-18",
+     "step": 2,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": false,
+      "issues": [
+       "Amounts show 77,107.18 vs 77,107.00 discrepancy; total reflects 17,82,207.18 vs 17,82,207.00",
+       "Statement that MSMED s.16 allows 'compound interest with monthly rests' is incorrect; MSMED provides simple interest (no compounding) at a rate three times RBI bank rate",
+       "Draft uses \u20b977,107 as statutory interest without decimals; minor rounding inconsistency"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 151
+    },
+    {
+     "buyer": "Nilgiri Home Care Ltd",
+     "as_of": "2027-01-18",
+     "step": 2,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Rounding: individual interest/principals do not match FACTS exactly (e.g., 46,209 vs 46,208.58; 26,901 vs 26,901.21; 3,997 vs 3,997.39).",
+       "Total statutory interest to date rounded to \u20b977,107 versus \u20b977,107.18 in FACTS.",
+       "Interest calculation method described as 'compound interest with monthly rests' (MSMED Act s.16) whereas the Act provides simple interest at three times RBI rate; wording inaccurate.",
+       "Statement of due date period lacks precise statutory phrasing (MSMED Act s.15 typically 45 days) and could be clarified."
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 162
+    },
+    {
+     "buyer": "Nilgiri Home Care Ltd",
+     "as_of": "2027-01-18",
+     "step": 1,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": []
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 113
+    },
+    {
+     "buyer": "Marina Pharma Distributors LLP",
+     "as_of": "2027-01-18",
+     "step": 3,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Interest figure rounded: 28,751.56 vs 28,752; discrepancy 0.44",
+       "Total outstanding not stated as 684,391.56 in draft (only 6,55,640 and 28,752 mentioned)",
+       "Waiver deadline uses 28 Jan 2027 without context (future date relative to draft)"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 141
+    },
+    {
+     "buyer": "Marina Pharma Distributors LLP",
+     "as_of": "2027-01-18",
+     "step": 3,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "paise-level inconsistency: total 684391.56 vs 684392.00 in draft",
+       "rounding of amounts (\u20b928,751.56 vs \u20b928,752.00)",
+       "total claim formatting inconsistent with facts (paise omitted/rounded)",
+       "statutory deduction statement may not be legally accurate (MSMED Act s.16 and s.23 implications)",
+       "draft does not reflect waiver status (STEP says waiver offered: False)",
+       "formatting of figures (Rs vs \u20b9) inconsistent with facts"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 134
+    },
+    {
+     "buyer": "Marina Pharma Distributors LLP",
+     "as_of": "2027-01-18",
+     "step": 2,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Statutory interest total rounded to \u20b928,752 vs sanctioned \u20b928,751.56 (not exact match).",
+       "Total claim rounded to \u20b96,84,392 vs \u20b96,84,391.56 (0.44 rupee discrepancy).",
+       "Statutory interest figures in body use rounded rupees for individual items (\u20b915,290; \u20b99,501; \u20b93,960) instead of exact \u20b915,290.13; \u20b99,501.21; \u20b93,960.22.",
+       "No explicit reconciliation note for rounding differences; could confuse precise accounting."
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 175
+    },
+    {
+     "buyer": "Marina Pharma Distributors LLP",
+     "as_of": "2027-01-18",
+     "step": 2,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Total statutory interest and total claim rounded/ mismatched totals (\u20b928,752 vs \u20b928,751.56)",
+       "Total claim \u20b9684,392 vs \u20b9684,391.56",
+       "Ensure exact reference to payment due period under MSMED Act s.15 (45 days) for accuracy"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 163
+    },
+    {
+     "buyer": "Adyar Electronics Assembly Pvt Ltd",
+     "as_of": "2027-01-18",
+     "step": 1,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": []
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 109
+    },
+    {
+     "buyer": "Vellore Agro Exports",
+     "as_of": "2027-01-18",
+     "step": 1,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Outstanding total omits accrued interest (\u20b91,215.97) and overall total (\u20b9140,455.97) per FACTS",
+       "Date references may be inconsistent with STEP (date shown and due date may not align with facts)",
+       "Total outstanding should reflect \u20b91,39,240 + \u20b91,215.97 = \u20b91,40,455.97",
+       "No explicit waiver offered in STEP; ensure no waivers stated in the message"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 114
+    },
+    {
+     "buyer": "Coimbatore Spinning Mills Ltd",
+     "as_of": "2027-01-18",
+     "step": 3,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Legal interpretation of tax deductions (s.37(2)(g) and MSMED s.16, s.23) may be incorrect or overstated; verify with tax counsel",
+       "Claim that MSMED s.23 renders interest non-deductible could be inaccurate; needs precise statutory language",
+       "Date of waiver (by 28 Jan 2027) should be clearly linked to settlement mechanics and payment timelines",
+       "Consider adding a line on how waiver affects the total liability and any consequences if payment is not made"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 172
+    },
+    {
+     "buyer": "Coimbatore Spinning Mills Ltd",
+     "as_of": "2027-01-18",
+     "step": 3,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Interest and total amounts show a .30 discrepancy (60,738.30 vs 60,738; 1,516,278.30 vs 1,516,278).",
+       "Tax deduction claim may not be accurately supported by MSMED Act / Income-tax Act citations provided.",
+       "Statement about deductibility of MSME statutory interest could be legally incorrect."
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 150
+    },
+    {
+     "buyer": "Coimbatore Spinning Mills Ltd",
+     "as_of": "2027-01-18",
+     "step": 2,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 5,
+      "sendable": true,
+      "issues": []
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 181
+    },
+    {
+     "buyer": "Coimbatore Spinning Mills Ltd",
+     "as_of": "2027-01-18",
+     "step": 2,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": true,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Potential legal wording risk: exact interest calculation method under MSMED Act s.16 should be verified"
+      ]
+     },
+     "judge_ok": true,
+     "ok": true,
+     "words": 171
+    },
+    {
+     "buyer": "Madurai Sweets & Savouries Pvt Ltd",
+     "as_of": "2027-01-18",
+     "step": 2,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Per-invoice interest amounts do not match the defined totals (6516.53, 5629.03, 4611.69 vs 6517, 5629, 4612)",
+       "Total statutory interest should be \u20b916,757.25 as per facts, but draft uses rounded values",
+       "Statement on 'three times the RBI Bank Rate' under s.16 may be legally inaccurate; rate detail not supported by allowed citations",
+       "No outstanding amount (\u20b90) aligns with the claimed total of interest (\u20b916,757.25) in a single claim without reconciliation"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 183
+    },
+    {
+     "buyer": "Madurai Sweets & Savouries Pvt Ltd",
+     "as_of": "2027-01-18",
+     "step": 2,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Total interest figure mismatch: given \u20b916,757 in body vs \u20b916,757.25 in facts.",
+       "Per-invoice interest figures do not exactly match the facts (\u20b96,517 vs \u20b96,516.53; \u20b95,629 vs \u20b95,629.03; \u20b94,612 vs \u20b94,611.69).",
+       "Sum of per-invoice interests in body (\u20b96,517 + \u20b95,629 + \u20b94,612 = \u20b916,758) does not equal \u20b916,757.25.",
+       "Date references and due dates in body should align with facts (12 Jun 2026, due 14 Jul 2026; etc.) to avoid inconsistency."
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 185
+    },
+    {
+     "buyer": "Hosur Auto Components Pvt Ltd",
+     "as_of": "2027-01-18",
+     "step": 2,
+     "waiver": true,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": true,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Total interest mismatch: 6,733.92 vs 6,734 in draft",
+       "Total claim mismatch: 575,493.92 vs 575,494 in draft"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 148
+    },
+    {
+     "buyer": "Hosur Auto Components Pvt Ltd",
+     "as_of": "2027-01-18",
+     "step": 2,
+     "waiver": false,
+     "critic_first_try": true,
+     "critic_final": true,
+     "attempts": 1,
+     "used_template": false,
+     "by": "deepseek/deepseek-v4.1-flash",
+     "judge": {
+      "amounts_consistent": false,
+      "legally_accurate": false,
+      "tone_score": 4,
+      "clarity_score": 4,
+      "sendable": true,
+      "issues": [
+       "Total claim amount rounds 575,493.92 to 575,494; mismatch with exact figure",
+       "Interest amounts for individual invoices rounded/edited (5,696.17 to 5,696; 1,037.75 to 1,038)",
+       "Total statutory interest to date presented as 6,734 vs exact 6,733.92",
+       "Statement on MSMED Act s.16 as 'compound interest with monthly rests at three times RBI Bank Rate' may be incorrect/misstated"
+      ]
+     },
+     "judge_ok": false,
+     "ok": false,
+     "words": 134
+    }
+   ]
+  }
+ ]
+}

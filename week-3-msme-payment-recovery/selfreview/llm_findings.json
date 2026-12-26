@@ -1,0 +1,177 @@
+[
+ {
+  "persona": "AI engineer",
+  "severity": "High",
+  "file": "duespilot/workflow.py (advocate_approve)",
+  "issue": "When the advocate approves with edits, `subject` and `body` are written straight to the message and delivered. Nothing re-runs the critic checks (`K.check`) that the owner-edit path in `graph.approval` and the `outbox` guard enforce. An advocate can therefore send a notice that drops the required MSMED citations, makes an unauthorised interest-waiver offer, or states wrong amounts, and the safety gate is bypassed on the step with the most legal weight.",
+  "fix": "Run `K.check(Step(m['step']), new_subject, new_body, facts, offer_waiver=...)` inside `advocate_approve` before delivery. Reject with a ValueError listing the issues if it fails. Store the check result on the message, and load the facts from the case record rather than assuming the original ones."
+ },
+ {
+  "persona": "AI engineer",
+  "severity": "Medium",
+  "file": "duespilot/agent/graph.py (approval, edit branch) and outbox",
+  "issue": "When an owner edit fails the checks, `upd['draft']` is already set to the failing draft before `Command(goto='approval')`. If the owner then clicks 'approve' without fixing it, the approve branch never re-checks, so `outbox` raises `ValueError('Blocked at outbox...')`. The graph run crashes instead of showing a usable error, and the owner has no clear path back.",
+  "fix": "Keep the last valid draft in state and store the rejected edit separately (e.g. `pending_edit`). Re-run the check on the approve path too, and return a recoverable status to the UI instead of raising from the outbox."
+ },
+ {
+  "persona": "AI engineer",
+  "severity": "Medium",
+  "file": "duespilot/agent/graph.py (outbox, step 5 block)",
+  "issue": "If `build_pack` or `rel` raises, the exception is caught and `pack` is set to the string 'error: ...'. The flow then calls `route_approved` and marks the case 'ready_to_file'. The owner is asked to file an ODR case with no usable pack, and the error is only visible in the audit log.",
+  "fix": "Do not route to 'ready_to_file' when the pack fails. Keep the message in 'pending_approval' or a 'pack_failed' state, surface the error in the UI, and make retry possible. The idempotency check should cover this case."
+ },
+ {
+  "persona": "AI engineer",
+  "severity": "Medium",
+  "file": "duespilot/workflow.py (advocate_approve, DRAFT banner removal)",
+  "issue": "The regex `(?im)^\\s*DRAFT\\b[^\\n]*\\n?` is case-insensitive and `\\s*` can match newlines. Any body line that starts with the word 'draft' (e.g. 'Draft invoice attached...' or 'Draft of the payment schedule') is deleted from the legal notice. The buyer then receives text with a missing sentence.",
+  "fix": "Remove only a known banner: match the exact banner string the template emits (case-sensitive, at the start of the body or as its own line) and drop the `re.I` flag. Do not strip arbitrary lines."
+ },
+ {
+  "persona": "AI engineer",
+  "severity": "Medium",
+  "file": "data/build_demo_seed.py (main, B19 block)",
+  "issue": "`paid` sums every historical payment on B19's invoices, not the amount paid after the 21 Dec reminder. The seed also never calls `add_payment` or `log_outcome`, so the invoices stay unpaid while the message shows 'closed / Paid'. The demo dashboard and ledger disagree, and the snapshot may show a wrong amount.",
+  "fix": "Record the payment through the real path: call `workflow.log_outcome(m19, 'paid', on=date(2026,12,24), amount=<agreed amount>)`. Use that return value for the reply text and do not sum all historical payments."
+ },
+ {
+  "persona": "AI engineer",
+  "severity": "Low",
+  "file": "duespilot/workflow.py (log_outcome, kind == 'paid')",
+  "issue": "If the buyer pays more than the overdue total, `left` stays positive after the loop. The excess is silently dropped, but the function still reports `fully_paid=True` with `amount` set to the full overpayment. Nothing records the unapplied credit, so the books can't reconcile.",
+  "fix": "Record the unapplied remainder as a credit or advance on the buyer account (or return it in `result`). Make the reply and audit line state the applied amount and the excess separately."
+ },
+ {
+  "persona": "CA / MSME-law specialist",
+  "severity": "Medium",
+  "file": "duespilot/agent/templates.py (render, Step.FIRM and Step.TAX_NOTE)",
+  "issue": "The `waiver` sentence offers to waive the statutory interest of MSMED s.16 if principal is paid by the waiver deadline. Nothing in the code restricts who may approve this, and the letter is delivered as-is. A waiver offer in a statutory demand can be read as a binding concession and can undercut the later s.18 facilitation-council reference. The offer is also computed from `as_of` plus WAIVER_WINDOW_DAYS, which is not tied to any stated legal basis.",
+  "fix": "Gate the waiver sentence behind an explicit per-buyer owner approval flag, label it as a voluntary commercial concession ('without prejudice'), and require the owner to confirm the waiver window before the letter is rendered."
+ },
+ {
+  "persona": "CA / MSME-law specialist",
+  "severity": "Medium",
+  "file": "duespilot/agent/templates.py (render, Step.LEGAL_NOTICE)",
+  "issue": "The notice states that payment was due 'not exceeding 45 days from acceptance' and that 'you are liable... with interest continuing until payment'. It also gives a 15-day deadline and threatens an s.18 reference, but it does not state the statutory basis for the 15-day window. The Step.ODR body then asserts that 'the 15-day period has passed' based only on `last_step_on`, with no check that the notice was actually delivered or received.",
+  "fix": "Compute the 15-day expiry from the verified delivery timestamp (the .eml Date), not the step date. Keep the notice marked DRAFT until a CA or advocate signs off, and make the ODR template refuse to render unless that delivery is confirmed."
+ },
+ {
+  "persona": "CA / MSME-law specialist",
+  "severity": "Low",
+  "file": "duespilot/delivery.py (resolve)",
+  "issue": "`resolve()` returns any absolute path unchanged. A tampered or imported stored path such as '/etc/...' or another user's file can therefore be read by any caller that serves the resolved path, for example the document download handler. The docstring says paths are relative to the runtime folder, so absolute paths should not be accepted.",
+  "fix": "Reject absolute paths and any path that escapes C.RUNTIME_DIR after `resolve()`, e.g. `q.resolve().is_relative_to(C.RUNTIME_DIR.resolve())`, and raise ValueError otherwise."
+ },
+ {
+  "persona": "CA / MSME-law specialist",
+  "severity": "Low",
+  "file": "duespilot/law/sources.py (render_page / highlight_position)",
+  "issue": "`render_page` returns early from the disk cache without writing the `.pos` sidecar. If the .jpg exists but the .pos file was removed or never written (for example, the first render found no highlighted lines), `highlight_position` silently returns 0.0. The highlight then appears at the top of the page, with no error to the user and no hint that the citation location is wrong.",
+  "fix": "Write the .pos file together with the .jpg, or treat a missing .pos as a cache miss and re-render. Return None rather than 0.0 when no highlight is located, so the UI can show a 'passage not located' message."
+ },
+ {
+  "persona": "CA / MSME-law specialist",
+  "severity": "Low",
+  "file": "duespilot/delivery.py (letter_pdf, _UNICODE_FONT)",
+  "issue": "The Unicode font path is hard-coded to a macOS system location. On Linux or Windows the code silently falls back to Helvetica with `_ascii`, which replaces \u20b9 with 'Rs.' and turns any other non-Latin-1 character (such as a Hindi buyer name) into '?'. The letter looks correct in the demo but is corrupted on other machines, and nothing warns the user.",
+  "fix": "Bundle a Unicode TTF (for example, DejaVu or Noto) inside the project, or read the font path from config. Log a warning whenever the ASCII fallback is used."
+ },
+ {
+  "persona": "Product manager",
+  "severity": "High",
+  "file": "app/views/approvals.py",
+  "issue": "In act(), the edit/approve branch only re-enters edit mode when the result has no queue ('not q'), but the 'Yes, approve' legal-step path (step>=4) and the plain approve path both call act() with decision action 'approve' without any re-validation, so a legal step (step 4 advocate referral / step 5 ODR pack) can be routed after a bare click with no pending-state check. More concretely: when resume_case fails or returns no result, res is {} and q is None, so the flash reports success ('Approved: ...') and advances to the next buyer even though nothing was routed, misleading the owner into believing a legal notice was sent.",
+  "fix": "Check that resume_case returned a successful result (e.g. out.get('ok') or a non-empty result with a queue) before showing success; on failure show st.error, keep the card selected, and do not advance _next_sel."
+ },
+ {
+  "persona": "Product manager",
+  "severity": "High",
+  "file": "app/views/approvals.py",
+  "issue": "The 'Edit' path for buyer letters: to = (b.get('finance_email') or b['email']) if step == 3 else b['email'] is displayed as the recipient, but for step 3 the approval/send uses the finance email while the 'Approve with my edits' edit flow passes no recipient, so the on-screen 'To' address can differ from where the edited letter is actually routed, and the displayed footer is built from unescaped-then-escaped inputs inconsistently.",
+  "fix": "Pass the resolved recipient explicitly in the decision payload and render the same value that is used for routing; ensure a single source of truth for the recipient address."
+ },
+ {
+  "persona": "Product manager",
+  "severity": "High",
+  "file": "app/views/followups.py",
+  "issue": "paid_month hardcodes the month filter to '2026-12' instead of the current month, so the 'Paid this month' KPI will show incorrect figures in every other month, misreporting recovered money to the owner.",
+  "fix": "Derive the month from the current date (e.g. datetime.now().strftime('%Y-%m')) or from the cycle's period, and compare against that value."
+ },
+ {
+  "persona": "Product manager",
+  "severity": "Medium",
+  "file": "app/views/approvals.py",
+  "issue": "The time-barred warning is only shown as a generic st.warning when f.get('time_barred_risk') is set, but the claim total (total_claim) and the Approve button still include the time-barred invoices with no per-invoice exclusion, so the owner can approve a demand that includes invoices likely barred under limitation (Limitation Act s.3 / MSMED interest context) with a single click.",
+  "fix": "Exclude time-barred invoices from the claim total and from the approve payload by default, or require an explicit per-invoice opt-in before approval is enabled."
+ },
+ {
+  "persona": "Product manager",
+  "severity": "Medium",
+  "file": "app/views/law.py",
+  "issue": "_clean() strips the prefix using t.split(': ', 1)[1] when the first 120 chars contain ': ' and the text starts uppercase; for passages like 'Section 16: Interest...' or legal text containing colons early, it can truncate substantive legal wording, so the quoted snippet shown as the citation evidence may not match the actual statute text.",
+  "fix": "Only strip a known heading prefix via an explicit pattern (e.g. regex for the chunk's heading field) rather than a heuristic split, and verify the displayed quote is a verbatim substring of the source chunk."
+ },
+ {
+  "persona": "Product manager",
+  "severity": "Medium",
+  "file": "app/views/law.py",
+  "issue": "The 'View sources' popover opens cp.source_drawer for HTML sources with text=first['text'] taken from the first chunk of the URL, which shows an arbitrary unrelated passage as the 'Relevant section', misleading the user about which provision supports the answer.",
+  "fix": "Show the source document without a fabricated 'Relevant section', or select the chunk most relevant to the library entry rather than the first match."
+ },
+ {
+  "persona": "Product manager",
+  "severity": "Low",
+  "file": "app/views/approvals.py",
+  "issue": "In the error-card Retry handler, the same error-retry path calls start_case(c['payload']) for non-paused cases, which can create a duplicate case for a buyer whose earlier run already partially persisted, with no idempotency key, causing duplicate letters to enter the queue.",
+  "fix": "Pass the existing case_id to start_case or make the call idempotent keyed on cycle_id and buyer_id."
+ },
+ {
+  "persona": "Security reviewer",
+  "severity": "High",
+  "file": "app/components.py",
+  "issue": "advocate_desk() 'Sign & issue notice' builds the signed notice from st.session_state edits, but the review checklist (_checks) only does substring checks like 'due' in body and 'slp/' in low; 'slp/' is a hard-coded invoice-prefix assumption and 'without prejudice'/'15 days' are satisfied by any mention anywhere, so a notice can be marked compliant while s.15/s.16/s.18 content is absent. The checklist is advisory only and does not block issuance.",
+  "fix": "Make required checks blocking (disable Sign & issue until all pass), verify per-invoice due dates and interest amounts structurally from the payload rather than substring matching, and check the 'Udyam' value is non-placeholder (prof.get('udyam_number','~') returns '~' when missing, which would never match and silently fail rather than flag missing registration)."
+ },
+ {
+  "persona": "Security reviewer",
+  "severity": "High",
+  "file": "app/components.py",
+  "issue": "advocate_desk() issues the notice via workflow.advocate_approve() and store.update_message() with the signed text, but the 'Sign & issue' flow authorises dispatch by email/registered post on the client's behalf without re-validating that the buyer is still MSMED-covered or that the supplier's Udyam registration predates the supply (coverage check is only in the dashboard). Notices can be issued for not_covered buyers.",
+  "fix": "Re-run the coverage/eligibility check (COVERAGE_STYLE states) inside the issue path and refuse dispatch for not_covered_* cases, recording the result in the audit log."
+ },
+ {
+  "persona": "Security reviewer",
+  "severity": "Medium",
+  "file": "app/components.py",
+  "issue": "advocate_desk() derives the notice reference from mid: int(mid[:6],16) % 900 + 100 and rpad from int(mid[:8],16) % 10**9. These are non-unique (mod collisions) and not sequential, so two notices can carry the same 'Ref. No.' and the RPAD tracking number is not a valid India Post format, which can make statutory notices unverifiable.",
+  "fix": "Generate references from a persisted sequence per business/year (stored in the DB with a UNIQUE constraint) and obtain RPAD numbers from the real India Post booking, not a synthetic hash."
+ },
+ {
+  "persona": "Security reviewer",
+  "severity": "Medium",
+  "file": "app/components.py",
+  "issue": "case_dialog() 'Paid' button calls workflow.log_outcome(mid,'paid',amount=due) where due = due_now(buyer_id) sums outstanding across all overdue invoices, so one click marks the whole buyer's overdue balance as paid even when the buyer paid only part; the 'Part paid' popover exists for that case, creating an inconsistent recording path and possible overstatement of collections.",
+  "fix": "Set the primary button to paid only for the exact outstanding total and route any other amount through the part-paid flow with explicit allocation to invoices."
+ },
+ {
+  "persona": "Security reviewer",
+  "severity": "Medium",
+  "file": "app/components.py",
+  "issue": "run_prepare() renders the failure message as f\"...failed,: {type(err).__name__}\" (stray comma/colon) and shows only the exception class name; the user gets no actionable reason, and the failed case is claimed to be 'Kept for retry in Approvals' without verifying it was persisted.",
+  "fix": "Fix the message text, surface a sanitised error reason, and confirm the case was stored with a retry status before claiming it is kept."
+ },
+ {
+  "persona": "Security reviewer",
+  "severity": "Medium",
+  "file": "app/components.py",
+  "issue": "upload_dialog() calls store.replace_ledger() which deletes and reinserts all buyers and invoices, and then run_prepare() without any transaction spanning both steps; if run_prepare fails mid-way the ledger is replaced but no cycle exists, and the audit line 'upload_ledger' is written before drafting succeeds. Also the uploaded file is passed to load_excel without size or type validation beyond the extension.",
+  "fix": "Wrap replace_ledger, audit and cycle creation in one transaction, write the audit entry after success, and validate file size and that it is a real xlsx (zip signature) before parsing."
+ },
+ {
+  "persona": "Security reviewer",
+  "severity": "Low",
+  "file": "duespilot/store.py",
+  "issue": "reset_demo() and _restore_seed() copy the live database to a .bak.db file and overwrite it on every reset, deleting the previous backup; and save_seed() copies the working DB and mailbox including any real buyer PII into data/demo_seed, which is committed artefact content with no check that only synthetic data is present.",
+  "fix": "Keep timestamped backups instead of one overwritten file, and add a guard in save_seed() that refuses to snapshot a database containing non-synthetic business records."
+ }
+]

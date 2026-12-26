@@ -1,0 +1,255 @@
+{
+  "messages": [
+    {
+      "buyer_id": "B01",
+      "step": 1,
+      "sent_on": "2026-10-12",
+      "channel": "email",
+      "summary": "Friendly reminder for 2 invoices"
+    },
+    {
+      "buyer_id": "B01",
+      "step": 2,
+      "sent_on": "2026-11-09",
+      "channel": "email",
+      "summary": "Firm reminder with statutory interest"
+    },
+    {
+      "buyer_id": "B01",
+      "step": 3,
+      "sent_on": "2026-12-07",
+      "channel": "email",
+      "summary": "Tax-deduction note to finance team"
+    },
+    {
+      "buyer_id": "B02",
+      "step": 1,
+      "sent_on": "2026-11-30",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B03",
+      "step": 1,
+      "sent_on": "2026-11-02",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B03",
+      "step": 2,
+      "sent_on": "2026-12-01",
+      "channel": "email",
+      "summary": "Firm reminder"
+    },
+    {
+      "buyer_id": "B06",
+      "step": 1,
+      "sent_on": "2026-11-05",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B06",
+      "step": 2,
+      "sent_on": "2026-12-03",
+      "channel": "email",
+      "summary": "Firm reminder"
+    },
+    {
+      "buyer_id": "B08",
+      "step": 1,
+      "sent_on": "2026-12-25",
+      "channel": "whatsapp",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B10",
+      "step": 1,
+      "sent_on": "2026-09-01",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B10",
+      "step": 2,
+      "sent_on": "2026-10-01",
+      "channel": "email",
+      "summary": "Firm reminder"
+    },
+    {
+      "buyer_id": "B10",
+      "step": 3,
+      "sent_on": "2026-11-03",
+      "channel": "email",
+      "summary": "Tax-deduction note"
+    },
+    {
+      "buyer_id": "B10",
+      "step": 4,
+      "sent_on": "2026-12-18",
+      "channel": "email",
+      "summary": "Legal notice (s.15-17)"
+    },
+    {
+      "buyer_id": "B13",
+      "step": 1,
+      "sent_on": "2026-11-25",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B14",
+      "step": 1,
+      "sent_on": "2026-10-20",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B14",
+      "step": 2,
+      "sent_on": "2026-11-24",
+      "channel": "email",
+      "summary": "Firm reminder"
+    },
+    {
+      "buyer_id": "B16",
+      "step": 1,
+      "sent_on": "2026-08-25",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B16",
+      "step": 2,
+      "sent_on": "2026-09-28",
+      "channel": "email",
+      "summary": "Firm reminder"
+    },
+    {
+      "buyer_id": "B16",
+      "step": 3,
+      "sent_on": "2026-11-02",
+      "channel": "email",
+      "summary": "Tax-deduction note"
+    },
+    {
+      "buyer_id": "B17",
+      "step": 1,
+      "sent_on": "2026-07-28",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B17",
+      "step": 2,
+      "sent_on": "2026-08-27",
+      "channel": "email",
+      "summary": "Firm reminder"
+    },
+    {
+      "buyer_id": "B17",
+      "step": 3,
+      "sent_on": "2026-09-29",
+      "channel": "email",
+      "summary": "Tax-deduction note"
+    },
+    {
+      "buyer_id": "B17",
+      "step": 4,
+      "sent_on": "2026-11-25",
+      "channel": "email",
+      "summary": "Legal notice (s.15-17)"
+    },
+    {
+      "buyer_id": "B18",
+      "step": 1,
+      "sent_on": "2026-06-30",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B18",
+      "step": 2,
+      "sent_on": "2026-07-30",
+      "channel": "email",
+      "summary": "Firm reminder"
+    },
+    {
+      "buyer_id": "B18",
+      "step": 3,
+      "sent_on": "2026-08-31",
+      "channel": "email",
+      "summary": "Tax-deduction note"
+    },
+    {
+      "buyer_id": "B18",
+      "step": 4,
+      "sent_on": "2026-10-26",
+      "channel": "email",
+      "summary": "Legal notice (s.15-17)"
+    },
+    {
+      "buyer_id": "B19",
+      "step": 1,
+      "sent_on": "2026-11-23",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B11",
+      "step": 1,
+      "sent_on": "2026-08-10",
+      "channel": "email",
+      "summary": "Friendly reminder"
+    },
+    {
+      "buyer_id": "B11",
+      "step": 2,
+      "sent_on": "2026-09-08",
+      "channel": "email",
+      "summary": "Firm reminder"
+    },
+    {
+      "buyer_id": "B11",
+      "step": 3,
+      "sent_on": "2026-10-12",
+      "channel": "email",
+      "summary": "Tax-deduction note"
+    },
+    {
+      "buyer_id": "B11",
+      "step": 4,
+      "sent_on": "2026-11-20",
+      "channel": "email",
+      "summary": "Legal notice (s.15-17)"
+    }
+  ],
+  "replies": [
+    {
+      "buyer_id": "B03",
+      "on": "2026-12-04",
+      "kind": "promise",
+      "promise_date": "2026-12-20",
+      "text": "Payment run delayed due to stock audit. Will clear all dues by 20th Dec."
+    },
+    {
+      "buyer_id": "B01",
+      "on": "2026-11-12",
+      "kind": "note",
+      "text": "Ramesh: 'Approval pending with our MD, will update.'"
+    },
+    {
+      "buyer_id": "B11",
+      "on": "2026-11-28",
+      "kind": "note",
+      "text": "No response to legal notice; phone calls not answered."
+    },
+    {
+      "buyer_id": "B02",
+      "on": "2026-12-02",
+      "kind": "note",
+      "text": "Priya: 'Quarter-end rush, will prioritise in January.'"
+    }
+  ]
+}

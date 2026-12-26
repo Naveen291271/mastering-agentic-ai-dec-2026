@@ -1,0 +1,30 @@
+[theme]
+font = "sans serif"
+baseRadius = "10px"
+showWidgetBorder = true
+
+[theme.light]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F8F9FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+borderColor = "#E5E7EB"
+
+[theme.dark]
+base = "dark"
+primaryColor = "#14B8A6"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111827"
+textColor = "#E5E7EB"
+borderColor = "#1F2937"
+
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
