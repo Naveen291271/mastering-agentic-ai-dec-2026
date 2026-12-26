@@ -2,3 +2,7 @@
 runtime/
 .streamlit/secrets.toml
 data/law/index_manifest.json
+
+# test reports
+.coverage
+htmlcov/
