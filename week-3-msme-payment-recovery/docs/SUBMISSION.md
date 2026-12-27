@@ -2,8 +2,9 @@
 
 **Mastering Agentic AI · Week 3 · Build your AI agent** · Code track (LangChain + LangGraph) · Naveen Chokkalingam
 
-- GitHub: *(added after push)*
-- Demo video (≤ 5 min): *(added after recording)*
+- **GitHub:** https://github.com/Naveen291271/mastering-agentic-ai-dec-2026/tree/main/week-3-msme-payment-recovery
+- **Demo video (4 min 20 s):** https://drive.google.com/file/d/1qPyr9hyGxZfuD0Y3o43irI6OP52rMlPm/view?usp=sharing
+- **Run it:** `uv sync && uv run streamlit run app/app.py` (opens on a demo business mid-week; no AI keys needed to explore)
 
 ---
 
@@ -26,6 +27,8 @@
 4. Messages grounded in the official law text and checked by a code critic.
 5. Memory of promises and replies.
 6. An automatic ODR complaint pack.
+7. A complete workflow after approval: reminders delivered as email + PDF letter, legal notices reviewed and signed on an advocate's desk (checklist, notice number, registered post), ODR cases tracked to filing, buyer replies logged until paid.
+8. "Ask the law": every answer cites the section and opens the exact page of the official Gazette PDF, with the passage highlighted.
 
 **Business value / income.** ₹999–2,999 per business per month, or 5–10% of money recovered after escalation. Channel: CA firms that serve many small businesses.
 
@@ -46,13 +49,25 @@
 
 ## 3. Architecture
 
-See `docs/ARCHITECTURE.md` for the diagram. A deterministic core (rules, interest, ladder) feeds a **LangGraph case agent**, one thread per buyer: strategist → law lookup (Pinecone + reranker, BM25 fallback) → writer → code critic → `interrupt` for owner approval → outbox. Memory is SQLite; models come through OpenRouter (DeepSeek v4.1 Flash, free fallbacks); tracing is LangSmith.
+See `docs/ARCHITECTURE.md` for the diagram (renders on GitHub). A deterministic core (rules, interest, ladder) feeds a **LangGraph case agent**, one thread per buyer: strategist → law lookup (Pinecone + reranker, BM25 fallback) → writer → code critic → `interrupt` for owner approval → outbox. Memory is SQLite; models come through OpenRouter (DeepSeek v4.1 Flash, free fallbacks); tracing is LangSmith.
+
+**After approval** (`duespilot/workflow.py`, `duespilot/delivery.py`):
+- steps 1–3 are delivered to a local mailbox as a real `.eml` with the PDF letter attached;
+- step 4 goes to the advocate's review desk, then is delivered;
+- step 5 builds the ODR filing pack, which is marked filed with the portal reference.
+
+Replies (paid / promised / part-paid / disputed) move each item to the next queue and update the dashboard.
+
+**Product UI** (Streamlit):
+- left navigation; Home (what needs you today); Approvals inbox (AI letter on letterhead, escalation tracker, "why this step", 4 safety checks, one-click approve / edit / rewrite-with-AI); Follow-ups board; Buyers; Invoices; Ask the law with a source drawer; Activity; Settings;
+- notification bell, and a light/dark theme.
 
 ## 4. Datasets used
 
 | Dataset | Type | Size |
 |---|---|---|
-| Sri Lakshmi Packaging Industries (fictional Chennai box maker) | Synthetic Tally-style ledger: Bills, Receipts, Parties + message and reply history | 12 buyers, 51 invoices, 28 receipts |
+| Sri Lakshmi Packaging Industries (fictional Chennai box maker) | Synthetic Tally-style ledger: Bills, Receipts, Parties + message and reply history | 19 buyers, 65 invoices, 32 receipts |
+| Demo snapshot (`data/demo_seed/`) | Built once by the real agent: 9 AI-drafted letters covering every step and edge case, plus buyers in every stage after approval | restores instantly, no AI cost |
 | Official law texts | MSMED Act 2006 (Gazette copy), Income-tax Act 2025 s.37, RBI policy (4 Dec 2026, Bank Rate 6.25%), RBI circular on traders, RBI FAQ, PIB note on ODR | 25 citable chunks |
 | Eval sets (labelled, synthetic) | Eligibility (60 random + 12 golden), interest (40 + 2), ladder (40), law retrieval (32 + 16 held-out), robustness (10), AI drafts (40) | 252 cases |
 
@@ -62,26 +77,30 @@ See `docs/PROMPTS_USED.md` (key prompts to Claude Code, in order, plus the agent
 
 ## 6. Iterations
 
-See `docs/ITERATIONS.md` (17 iterations) and `docs/BUILD_JOURNAL.md` (the full story). Highlights:
+See `docs/ITERATIONS.md` (18 iterations) and `docs/BUILD_JOURNAL.md` (the full story). Highlights:
 - **Plan v1 → v2** after a 4-expert review: one thread per buyer, rules-bounded strategist, strategic-buyer setting, exact acceptance rules.
 - **AI drafts:** silent fallbacks traced to the reasoning model running out of output tokens; fixed.
 - **Interest-only buyers** got a "₹0" reminder; the ladder and critic were fixed.
 - **Law retrieval 87.5% → 100%:** gate tuned on data, hybrid search, legal query rewriting; a held-out set checks for overfitting.
 - **Reliability:** network timeout, rerank cache, idempotent outbox, 3× faster parallel preparation.
+- **From prototype to product:** after "approve" the letter now goes somewhere (mailbox, advocate desk, ODR pack), and replies move it to the next queue. The app opens on a business mid-week, not empty.
+- **Trust:** citations open the exact Gazette page, highlighted. Legal notices are signed by counsel on a review desk; signing is blocked if an edit changes the claim.
+- **Design:** a senior-UX review (12 fixes), then a move from playful to professional: one icon set, colour only for meaning, consistent cards, left navigation, light/dark mode.
 
 ## 7. Evaluation results
 
 | Check | Result |
 |---|---|
 | Production-readiness score (self-review agent, threshold 95) | **99.7 / 100** |
-| Automated tests | **54/54** |
+| Automated tests | **68/68** (81% coverage) |
+| Click-everything check (every button on every page, then every button inside dialogs) | **59 clicked, 0 failures** |
 | Eligibility & due dates (independent oracle + hand-checked) | **100%** (72/72) |
 | Statutory interest (day-by-day oracle ±₹1 + hand calcs) | **100%** (42/42) |
 | Escalation ladder (hand-labelled) | **100%** (40/40) |
 | Law retrieval: tuned / offline / held-out | **97% / 100% / 81%** |
 | Robustness | **100%** (10/10) |
 | AI drafts (critic + independent judge) | **100%** (40/40); judge v1 gave 37.5% because it believed s.16 is simple interest; fixed by giving the judge the law text |
-| Expert reviews | 55 findings (5 personas + 4 AI reviewers): 47 fixed, 10 accepted |
+| Expert reviews | 80 findings over 4 rounds (expert personas, AI reviewers, senior UX): all triaged, 0 high/medium open |
 | Total AI cost (build + all evals) | about $0.10 of the $10 course credit |
 
 Details: `docs/EVALS.md`, `docs/SELF_REVIEW.md`, `docs/REVIEWS.md`.
@@ -94,3 +113,8 @@ Details: `docs/EVALS.md`, `docs/SELF_REVIEW.md`, `docs/REVIEWS.md`.
 4. **Evaluate the right way.** Use an independent oracle for numbers, a different model as the judge for writing, and a held-out set for anything you tuned.
 5. **Human-in-the-loop is a product feature.** "Nothing leaves without your approval" is what makes an owner trust an agent that writes to their biggest customers.
 6. **Free-tier limits are real.** Rerank quotas and slow calls need caches, timeouts and fallbacks from day one.
+7. **"Approve" is not the end of an agent.** Real value comes from what happens next: delivery, a professional reviewing the legal step, and closing the loop when money arrives.
+8. **Proof beats claims.** Showing the exact page of the law did more for trust than any wording.
+9. **How I used AI coding tools:**
+   - Claude Code was my pair-programmer for planning, building, testing and reviewing.
+   - I acted as the product manager: I set the problem, the legal rules and the quality bar, approved each plan, and asked for expert reviews and a self-review gate before calling anything done.
