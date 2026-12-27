@@ -4,33 +4,36 @@
 
 ```mermaid
 flowchart TD
-    U[Owner: Streamlit web app] -->|Monday: Prepare this week's follow-ups| P
-    subgraph Deterministic core: plain code, exact, tested
-      P[Cycle planner] --> L[Ledger loader + validation]
-      P --> R[rules.py: is it protected by the MSMED Act? from which date?]
-      P --> I[interest.py: s.16 compound interest, monthly rests, 3x RBI Bank Rate]
-      P --> D[ladder.py: which steps are ALLOWED for this buyer]
+    U["Owner: Streamlit web app"] -->|"Monday: prepare this week's follow-ups"| P
+    subgraph core["Deterministic core: plain code, exact, tested"]
+      P["Cycle planner"] --> L["Ledger loader + validation"]
+      P --> R["rules.py: protected by the MSMED Act? from which date?"]
+      P --> I["interest.py: s.16 compound interest, monthly rests, 3x RBI Bank Rate"]
+      P --> D["ladder.py: which steps are ALLOWED for this buyer"]
     end
-    P -->|one case per buyer| G
-    subgraph Case agent: LangGraph, one thread per buyer, SQLite checkpointer
-      G[strategist: AI picks within allowed steps] --> LL[law_lookup: RAG tool]
-      LL --> W[writer: AI drafts]
-      W --> K[critic: code checks every ₹, section, tone]
-      K -->|fail, 1 retry| W
-      K -->|fail twice| T[safe template]
-      K -->|pass| A{{approval: interrupt ⏸}}
+    P -->|"one case per buyer"| G
+    subgraph agent["Case agent: LangGraph, one thread per buyer, SQLite checkpointer"]
+      G["strategist: AI picks within allowed steps"] --> LL["law_lookup: RAG tool"]
+      LL --> W["writer: AI drafts"]
+      W --> K["critic: code checks every rupee, section, tone"]
+      K -->|"fail, 1 retry"| W
+      K -->|"fail twice"| T["safe template"]
+      K -->|"pass"| A{{"approval: human-in-the-loop pause"}}
       T --> A
-      A -->|approve / edit| O[outbox: simulated send + memory + next follow-up]
-      A -->|regenerate + feedback| W
-      A -->|skip| E((end))
+      A -->|"approve / edit"| O["outbox: route + deliver + memory"]
+      A -->|"regenerate + feedback"| W
+      A -->|"skip"| E(("end"))
       O --> E
     end
-    LL --> PC[(Pinecone: duespilot-law index, llama-text-embed-v2 + bge reranker)]
-    LL --> BM[(BM25 keyword fallback)]
-    G & W --> OR[OpenRouter: DeepSeek v4.1 Flash, free fallbacks, cache, budget stop]
-    O --> DB[(SQLite memory: buyers, invoices, messages, replies/promises, cases, audit)]
-    O -->|step 5| ODR[ODR pack PDF + Markdown]
-    G & W -.trace.-> LS[LangSmith tracing]
+    O -->|"steps 1-3"| MB["Mailbox: email + PDF letter"]
+    O -->|"step 4"| ADV["Advocate desk: review, sign, issue"]
+    O -->|"step 5"| ODR["ODR filing pack"]
+    LL --> PC[("Pinecone: official law index + reranker")]
+    LL --> BM[("BM25 keyword fallback")]
+    G --> OR["OpenRouter: DeepSeek v4.1 Flash, free fallbacks, cache, budget stop"]
+    W --> OR
+    O --> DB[("SQLite memory: buyers, invoices, messages, replies, cases, audit")]
+    G -.->|"trace"| LS["LangSmith tracing"]
 ```
 
 ## The workflow after approval (routing between queues)
